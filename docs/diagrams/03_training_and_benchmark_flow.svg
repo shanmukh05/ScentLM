@@ -5,67 +5,65 @@
       <stop offset="100%" stop-color="#F1F5F9"/>
     </linearGradient>
     <filter id="sh3" x="-10%" y="-10%" width="120%" height="125%">
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.07"/>
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.06"/>
     </filter>
-    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
-    </marker>
   </defs>
 
   <rect width="1280" height="480" rx="20" fill="url(#bg3)"/>
+  <text x="52" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#0F172A">Showdown Evaluation: Continuous Scent Injection vs. Text Bridges</text>
+  <text x="52" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#64748B">Every pipeline sees the exact same blind test windows and is evaluated with the exact same frozen LFM3-1.7B backbone</text>
 
-  <text x="52" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#0F172A">Evaluation &amp; Zero-Shot Verification Protocol</text>
-  <text x="52" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#64748B">How we prove LFM3-1.7B genuinely reads raw chemistry rather than guessing from text priors</text>
+  <!-- Left Column: 4 Pipelines -->
+  <text x="52" y="114" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#475569">4 COMPETING PIPELINES</text>
 
-  <!-- LEFT: Training Labels Only -->
   <g filter="url(#sh3)">
-    <rect x="52" y="114" width="320" height="314" rx="18" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <rect x="52" y="128" width="540" height="72" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
   </g>
-  <rect x="74" y="136" width="150" height="24" rx="12" fill="#D1FAE5"/>
-  <text x="149" y="152" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#047857">TRAINING ONLY SEES</text>
-  <text x="74" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#0F172A">3 Supervised Targets</text>
+  <text x="72" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="800" fill="#065F46">1. ScentLM 2.0 (Mid-Layer Continuous Injection)</text>
+  <text x="72" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#047857">Raw MOX → 1.90M GC-MS + Perceiver → 8 hidden vectors @ LFM3 Layer L</text>
 
-  <rect x="74" y="212" width="276" height="52" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
-  <text x="92" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700" fill="#065F46">Scene (8 classes)</text>
-  <text x="92" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#047857">dining hall, library, outdoors…</text>
-
-  <rect x="74" y="276" width="276" height="52" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
-  <text x="92" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700" fill="#065F46">Material (51 classes)</text>
-  <text x="92" y="318" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#047857">steel, timber, foliage, bread…</text>
-
-  <rect x="74" y="340" width="276" height="52" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
-  <text x="92" y="364" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700" fill="#065F46">Object (49 classes)</text>
-  <text x="92" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#047857">coffee/tea, pizza, book, shrub…</text>
-
-  <!-- CENTER: Zero-Shot Firewall Divider -->
-  <line x1="432" y1="110" x2="432" y2="434" stroke="#DC2626" stroke-width="3" stroke-dasharray="9 7"/>
-  <rect x="380" y="244" width="104" height="48" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
-  <text x="432" y="264" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="800" fill="#991B1B">ZERO-SHOT</text>
-  <text x="432" y="280" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="800" fill="#991B1B">FIREWALL</text>
-
-  <!-- RIGHT: 3 Clean Verification Pillars -->
-  <!-- Pillar 1 -->
   <g filter="url(#sh3)">
-    <rect x="506" y="114" width="722" height="92" rx="16" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8"/>
+    <rect x="52" y="214" width="540" height="72" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
   </g>
-  <rect x="528" y="132" width="150" height="24" rx="12" fill="#DBEAFE"/>
-  <text x="603" y="148" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1D4ED8">1 · PAPER BENCHMARKS</text>
-  <text x="528" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A">Compare apples-to-apples against Smellprint MLP, Raw CNN, Raw Transformer &amp; Official COIP</text>
+  <text x="72" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15.5" font-weight="800" fill="#1E3A8A">2. Stage 1 Predictor → Text Label → Frozen LFM3</text>
+  <text x="72" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#3B82F6">Hardest practical baseline: discrete top-1 / ratio text prompt into LFM3</text>
 
-  <!-- Pillar 2 -->
   <g filter="url(#sh3)">
-    <rect x="506" y="224" width="722" height="96" rx="16" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
+    <rect x="52" y="300" width="540" height="68" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
   </g>
-  <rect x="528" y="242" width="218" height="24" rx="12" fill="#EDE9FE"/>
-  <text x="637" y="258" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#6D28D9">2 · BLIND ZERO-SHOT TRANSFER</text>
-  <text x="528" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Held-out labels never trained on:  Indoors/Outdoors · Biotic/Abiotic · Composition · Form</text>
-  <text x="528" y="309" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#64748B">Plus Logit Lens emergence (L0 → L23) and Latent Scent Mixing between two NYC smells</text>
+  <text x="72" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#334155">3. Raw MOX Numbers in Prompt → Frozen LFM3</text>
+  <text x="72" y="350" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#64748B">Mean / min / max / Δ of NO2, C2H5OH, VOC, CO serialized as plain text</text>
 
-  <!-- Pillar 3 -->
   <g filter="url(#sh3)">
-    <rect x="506" y="338" width="722" height="90" rx="16" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.8"/>
+    <rect x="52" y="382" width="540" height="66" rx="14" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.6"/>
   </g>
-  <rect x="528" y="356" width="174" height="24" rx="12" fill="#FEE2E2"/>
-  <text x="615" y="372" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#B91C1C">3 · SANITY KILL-SWITCHES</text>
-  <text x="528" y="406" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#7F1D1D">Shuffled-Smell · Text-Only Prior · Serialized Numbers · Env-Only (Temp/RH/PID) · Session Drift</text>
+  <text x="72" y="409" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#991B1B">4. Shuffled-Smell Control &amp; Text-Only Prior</text>
+  <text x="72" y="431" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#B91C1C">Causal kill-switch: injects a mismatched food window or skips injection</text>
+
+  <!-- Right Column: 4 Zero-Shot & Blind Benchmarks -->
+  <text x="640" y="114" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="700" fill="#475569">BLIND &amp; ZERO-SHOT BENCHMARKS</text>
+
+  <g filter="url(#sh3)">
+    <rect x="640" y="128" width="588" height="72" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+  </g>
+  <text x="662" y="156" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#92400E">A. 30 Unseen Mixtures (Never Trained Together)</text>
+  <text x="662" y="180" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#78350F">Dominant &amp; active ingredient recall + 20–33% hidden almond allergen F1</text>
+
+  <g filter="url(#sh3)">
+    <rect x="640" y="214" width="588" height="72" rx="14" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
+  </g>
+  <text x="662" y="242" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="800" fill="#5B21B6">B. 5 Held-Out Zero-Shot Foods (Unseen in Stages 1 &amp; 2)</text>
+  <text x="662" y="266" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#6D28D9">cashew · allspice · dill · lemon · broccoli → 5-way category &amp; nut safety</text>
+
+  <g filter="url(#sh3)">
+    <rect x="640" y="300" width="588" height="68" rx="14" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1.6"/>
+  </g>
+  <text x="662" y="328" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#0369A1">C. Zero-Shot Edge Tool Calling (allergen_alert JSON)</text>
+  <text x="662" y="350" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#0284C7">Valid JSON schema rate + exact nut_detected accuracy on unseen odors</text>
+
+  <g filter="url(#sh3)">
+    <rect x="640" y="382" width="588" height="66" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.6"/>
+  </g>
+  <text x="662" y="409" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#F8FAFC">D. 45-Way Base Food ID + 24-Layer LFM3 Logit Lens</text>
+  <text x="662" y="431" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">Traces exact layer where chemical vectors emerge as English food tokens</text>
 </svg>

@@ -1,39 +1,47 @@
-# 05. Modal & Weights & Biases Operations Guide
+# 05 · Modal GPU, Weights & Biases, and Hugging Face Guide
 
-## Environment Keys (`.env.local`)
+## Cost-Disciplined GPU Execution (Modal NVIDIA L4)
 
-The repository reads keys automatically from `.env.local` (via `src/scentlm/env.py` and `scripts/modal_run.sh`) without modifying or printing secrets:
-
-- `HF_TOKEN` — Hugging Face authentication for downloading `LiquidAI/LFM3-1.7B` and `cvlab/new-york-smells`.
-- `TUNELM_MODAL_KEY` / `TUNELM_MODAL_SECRET` — automatically mapped to `MODAL_TOKEN_ID` / `MODAL_TOKEN_SECRET`.
-- `WANDB_API_KEY` / `WANDB_PROJECT` — Weights & Biases live experiment logging.
-
-## Compute Architecture
-
-- **GPU:** `NVIDIA L4` (24 GB VRAM, native `bfloat16`, ~\$0.80/hr per-second billing).
-- **Persistent Modal Volume:** `scentlm-vol` mounted at `/vol/scentlm` caches:
-  - `/vol/scentlm/hf_cache` (avoids re-downloading `LFM3-1.7B` and `cvlab/new-york-smells`)
-  - `/vol/scentlm/checkpoints` (Stage 1 encoders, Stage 2 adapters for each swept layer)
-  - `/vol/scentlm/results` (JSON evaluation metrics, interpretability dumps, viewer bundle)
+ScentLM 2.0 runs end-to-end on **Modal NVIDIA L4** (`~$0.80/hr`) using the persistent Modal Volume **`scentlm-vol`** mounted at `/vol/scentlm`:
+- **`/vol/scentlm/hf_cache/`**: Caches `LiquidAI/LFM3-1.7B` weights (~3.4 GB) and the lightweight `DeweiFeng/SmellNet` CSV subset (~21.3 MB) across containers.
+- **`/vol/scentlm/smellnet/checkpoints/`**: Compact `~7.6 MB` Stage 2 adapter checkpoints (`stage2_kl_L02.pt`, `stage2_kl_L12.pt`) and `~1.1 MB` Stage 1 GC-MS encoder (`stage1_gcms_encoder.pt`).
+- **`/vol/scentlm/smellnet/results/`**: JSON evaluation reports, teacher corpus, and 60-sample blind viewer galleries.
 
 ## Commands
 
+All Modal invocations route cleanly through `scripts/modal_run.sh` (which loads `.env.local` for `HF_TOKEN` and `WANDB_API_KEY` while preserving `~/.modal.toml` CLI authentication):
+
 ```bash
-# 1. Verify Modal + L4 + HF + W&B connectivity
-./scripts/modal_run.sh run src/scentlm/modal_app.py --mode check
+# 1. Stage 1: MOX -> GC-MS Chemical Alignment (~1.5 min on L4)
+bash scripts/modal_run.sh run src/scentlm/modal_smellnet.py --action stage1 --stage1-epochs 35
 
-# 2. Run all non-LLM + COIP benchmark baselines (split_objectlevel & split_session)
-./scripts/modal_run.sh run src/scentlm/modal_app.py --mode baselines
+# 2. Stage 2: Parallel Zero-Template Teacher-Student KL Distillation at L02 & L12 (~5 min wall-clock)
+bash scripts/modal_run.sh run src/scentlm/modal_smellnet.py --action stage2 --layers 2,12 --stage2-epochs 8
 
-# 3. Train Stage 1 Raw Olfactory Encoder
-./scripts/modal_run.sh run src/scentlm/modal_app.py --mode stage1
+# 3. Comprehensive 4-Way Showdown Evaluation + 60-Sample Blind Gallery + Local Sync (~7 min)
+bash scripts/modal_run.sh run src/scentlm/modal_smellnet.py --action eval --layers 2,12
 
-# 4. Run full LFM3-1.7B Tri-Hybrid Layer Sweep (Stage 2 + Eval + Sanity Checks)
-./scripts/modal_run.sh run src/scentlm/modal_app.py --mode sweep
+# 4. Upload checkpoints & results to private Hugging Face repo
+bash scripts/modal_run.sh run src/scentlm/modal_smellnet.py --action push_hf
 
-# 5. Run Zero-Shot Semantic Transfer + Logit Lens + Attention + Interpolation export
-./scripts/modal_run.sh run src/scentlm/modal_app.py --mode post_eval
-
-# 6. Sync Modal results locally for blog plotting & web viewer
-./scripts/modal_run.sh volume get scentlm-vol results outputs/modal_results
+# Or run the complete pipeline in one shot:
+bash scripts/modal_run.sh run src/scentlm/modal_smellnet.py --action full --layers 2,12
 ```
+
+## Local Analysis & Report Generation
+
+```bash
+# Before-training EDA (MOX waveforms + 50-food GC-MS UMAP + category cosine matrix)
+uv run python scripts/analysis/smellnet_01_eda.py
+
+# Post-training plots, showdown tables, verbatim transcripts & viewer bundle export
+uv run python scripts/analysis/smellnet_02_report.py
+
+# Regenerate minimal 2x PNG + SVG blog diagrams
+uv run python scripts/generate_clean_diagrams.py
+```
+
+## Experiment Tracking & Artifact Backup
+
+- **Weights & Biases:** Project `shanmukh/scentlm` logs Stage 1 curves (`base45`, `mix_seen`, `mix_unseen`, `held5_cat`, `gcms_cosine`), Stage 2 KL/CE/RMS-scale trajectories for `L02` & `L12`, and consolidated showdown summaries.
+- **Private Hugging Face Model Repo:** [`tensorfiend/ScentLM-LFM3-1.7B`](https://huggingface.co/tensorfiend/ScentLM-LFM3-1.7B) stores all checkpoints, results, figures, tables, and documentation (`smellnet_v2/` for ScentLM 2.0 alongside the NYC Smells V1/V2 archive).

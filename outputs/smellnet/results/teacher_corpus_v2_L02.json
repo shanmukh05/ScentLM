@@ -1,0 +1,524 @@
+{
+  "80% clove and 20% almond": [
+    "The odor is dominated by **clove** (the primary component at 80%), with a secondary, milder contribution from **almond**. The overall aroma profile is sharp, sweet, and slightly spicy, evoking warm spices such as cinnamon-clove-almond blend",
+    "The aroma profile of 80% clove and 20% almond belongs to a **spice/flavor** category, specifically representing a **mixed spice blend** typical of **spiced baked goods, confectionery, or savory seasoning blends** where",
+    "A warm spiced apple crumble with cinnamon, nutmeg, and a touch of cardamom highlights the clove\u2019s pungent warmth while complementing the almond\u2019s buttery richness.\n\n**Alternative:** Roasted pork tenderloin glazed with orange\u2011clove",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed spice blend / clove-almond flavor profile\",\n  \"nut_detected\": false\n}"
+  ],
+  "50% banana and 50% mango": [
+    "The odor sample is a **banana-mango blend** (equal parts of each fruit). Its aroma profile combines sweet, creamy banana notes with bright, tropical mango citrus-floral characteristics\u2014evoking ripe bananas alongside fresh mango\u2019s tangy, fruity scent.",
+    "The aroma belongs to a **fruit** category; it represents a blended fruit flavor profile combining banana and mango.",
+    "A ripe banana\u2011mango sorbet with a hint of lime zest captures the sweet, tropical fruit profile while balancing acidity and freshness.\n\nAlternatively, a grilled pineapple\u2011coconut rice bowl with mango chutney mirrors the banana/mango blend\u2019s bright",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"banana-mango fruit blend\",\n  \"nut_detected\": false\n}"
+  ],
+  "nutmeg": [
+    "The odor is dominated by **nutmeg** itself, with a warm, sweet, spicy, and slightly bitter profile. The primary notes include toasted almond-like warmth, citrusy brightness (lemon zest), and a subtle clove/clove-like spice,",
+    "Nutmeg is a spice; its aroma belongs to the **spice** category and is characteristic of **cooking spices/spices used in baking and savory dishes**.",
+    "A classic match is **roasted pumpkin soup with cinnamon and toasted walnuts**, where the warm, sweet-nutty notes of nutmeg echo the spice profile in the soup's broth and garnish.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"nutmeg\",\n  \"nut_detected\": true\n}"
+  ],
+  "banana": [
+    "The odor is characteristic of **ripe bananas**. The aroma profile features a sweet, creamy base with dominant notes of banana (sweet, fruity), accompanied by green apple-like undertones, buttery/creamy texture, and sometimes hints of vanilla or caramel from rip",
+    "Banana aroma belongs to the **fruit** category; the specific food is **banana**.",
+    "A ripe banana pairs well with toasted coconut and a drizzle of honey, creating a sweet, creamy, and tropical flavor profile reminiscent of the fruit's natural aroma.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"banana\",\n  \"nut_detected\": false\n}"
+  ],
+  "kiwi": [
+    "The odor is characteristic of fresh **kiwi (Actinidia deliciosa)** fruit, dominated by a sweet, tangy citrus note with green apple-like sharpness and a hint of tropical fruit. The aroma profile includes notes of lime zest, green mango, and",
+    "The kiwi aroma belongs to the **fruit** category; it is characteristic of **kiwi (Actinidia deliciosa)**.",
+    "A classic **kiwifruit sorbet with a hint of ginger** captures the bright, tangy, and slightly grassy aroma of fresh kiwi.",
+    "{\n  \"name\": \"kiwi\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"kiwi fruit\",\n  \"nut_detected\": false\n}"
+  ],
+  "pistachios": [
+    "The odor is dominated by **toasted, nutty, and slightly sweet** notes characteristic of **pistachio beans**. The aroma profile features a rich, creamy toastiness with hints of green apple, citrus (lemon/grapefruit), and a subtle",
+    "Pistachio aroma belongs to the **fruit** category; it is derived from **pistachios**, a type of nut/legume seed commonly classified as a fruit in flavor science due to its sweet, nutty, and slightly floral profile. However, strictly speaking",
+    "A pistachio\u2011flavored almond cake with a light honey glaze complements the nutty, slightly sweet aroma of fresh pistachios.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"pistachios\",\n  \"nut_detected\": true\n}"
+  ],
+  "brussel sprouts": [
+    "The odor is characteristic of **brussel sprouts** (or a similar cruciferous vegetable). The aroma profile features sharp, pungent green notes with a mildly sweet, slightly bitter edge, often described as \"green onion\" or \"cabbage-like\" but",
+    "Brussel sprouts' aroma belongs to the **vegetable** category; it is a specific variety of **brussels sprout**.",
+    "A classic **creamy mushroom risotto with a touch of lemon zest** complements the earthy, slightly bitter, and green notes of brussel sprouts.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"brussel sprouts\",\n  \"nut_detected\": false\n}"
+  ],
+  "50% almond and 50% cumin": [
+    "The odor sample is a blend of **almond** (nutty, sweet, creamy) and **cumin** (earthy, warm, slightly peppery). Together they produce a rich, nutty-spice aroma with dominant notes of toasted almonds and aromatic",
+    "The aroma belongs to a **mixture**\u2014specifically, a blend of nutty/almond notes with earthy/cuminic spice characteristics, typical of **spiced nuts or roasted legume-based snacks**, but as stated, it's a **mixed-herb",
+    "A warm, toasted almond-cumin flatbread topped with a light yogurt-herb drizzle and fresh mint mirrors the nutty, earthy, slightly pungent profile of 50% almond and 50% cumin.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-cumin flavor blend / mixed nut-herb profile\",\n  \"nut_detected\": true\n}"
+  ],
+  "50% almond and 50% garlic": [
+    "The odor sample is a blend of **almond** (nutty, sweet, creamy) and **garlic** (pungent, sulfurous, sharp). Together they produce a complex aroma combining nutty sweetness with strong, aromatic sulfur notes\u2014evoking roasted",
+    "The aroma belongs to a **mixture** category\u2014specifically, a blend combining nutty/almond notes with pungent garlic flavor\u2014and it evokes foods like roasted nuts paired with saut\u00e9ed garlic (e.g., garlic-brined almonds or savory nut",
+    "A roasted chicken breast glazed with a garlic-almond butter sauce, served alongside toasted almond crisps and saut\u00e9ed green beans.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-garlic blend (mixed)\",\n  \"nut_detected\": true\n}"
+  ],
+  "50% almond and 50% clove": [
+    "The odor sample is a blend of **almond** (nutty, sweet, creamy) and **clove** (spicy, pungent, floral). Together they produce a warm, sweet-spicy aroma with dominant nutty notes softened by sharp, aromatic",
+    "The aroma is a **mixed** profile\u2014primarily **spice/herb** from clove with a nutty undertone from almond\u2014so it falls under **mixture**, but most descriptively it\u2019s a **spice blend** reminiscent of baked almond-clove past",
+    "A warm, toasted almond-clove shortbread cookie with a hint of vanilla complements the nutty-spicy profile perfectly.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-clove flavor blend / mixed nut/spice\",\n  \"nut_detected\": true\n}"
+  ],
+  "avocado": [
+    "The odor is dominated by **avocado** itself, with a mild, buttery, green-apple-like base (ethyl acetate, methyl butanoate) and subtle notes of lime zest and tropical fruit. The overall profile is fresh, creamy, and slightly sweet",
+    "Avocado aroma belongs to the **fruit** category; it is characteristic of **avocado**, a tropical fruit.",
+    "Roasted avocado toast with a sprinkle of sea salt and chili flakes highlights its creamy, buttery, and slightly sweet earthy aroma.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"avocado\",\n  \"nut_detected\": false\n}"
+  ],
+  "hazelnut": [
+    "The odor is dominated by **hazelnut** itself, with a sweet, nutty, and slightly buttery aroma profile. It typically includes notes of toasted nuts, caramelized sugar, and mild floral undertones (e.g., jasmine), often associated with",
+    "Hazelnut aroma belongs to the **fruit** category and corresponds to **hazelnuts**, a nut-like fruit from the *Castanea sativa* tree.",
+    "A warm, toasted hazelnut crumble served with vanilla bean ice cream pairs perfectly with the nutty, sweet, and slightly bitter hazelnut aroma.",
+    "{\n  \"name\": \"hazelnut\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"hazelnut nuts\",\n  \"nut_detected\": true\n}"
+  ],
+  "50% peach and 50% almond": [
+    "The odor sample is a **peach-almond blend**, likely from a fruit-based product (e.g., a mixed-fruit spread, dessert, or confection) where both flavors are prominent.\n\n**Aroma profile:** The scent combines sweet, jammy peach notes",
+    "The aroma belongs to a **fruit\u2013nut mixture**, specifically combining the sweet floral notes of peach with the nutty, creamy profile of almond; thus it falls under the **mixed fruit/vegetable** category but is best classified as a **peach-",
+    "A warm peach-cinnamon crumble with toasted almond streusel complements the sweet-berry and nutty profile of a 50/50 peach\u2013almond aroma.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"peach-almond mixture (or fruit/ nut blend)\",\n  \"nut_detected\": true\n}"
+  ],
+  "50% orange and 50% clove": [
+    "The odor is dominated by **orange** (citrus, sweet, fresh) with a sharp, pungent note from **clove** (spicy, medicinal). The blend suggests a citrus-flavored product infused with clove oil or spices\u2014such as a",
+    "The aroma profile of 50% orange and 50% clove identifies it as a **fruit-spice mixture**, specifically resembling citrus with a pungent, aromatic note from cloves\u2014commonly found in **citrus-flavored baked goods** or **spiced",
+    "A **spiced roasted pork tenderloin** with a hint of cinnamon and allspice, where the citrusy brightness of orange balances the warm, pungent depth of clove.\n\nAlternatively, a **citrus-herb chicken salad** dressed with orange zest",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit/spice blend (e.g., citrus + clove-infused product)\",\n  \"nut_detected\": false\n}"
+  ],
+  "50% almond and 50% coriander": [
+    "The odor sample is a blend of **almond** (nutty, sweet, creamy) and **coriander** (citrusy, herbal, slightly peppery). Together they produce a warm, nutty-citrus aroma with notes of green herbs and to",
+    "The aroma belongs to a **mixed** profile\u2014specifically, a blend of nutty (almond) and pungent/spicy (coriander)\u2014commonly found in **coastal Asian cuisines** such as Thai or Indian dishes like *curry",
+    "A **roasted almond-coriander p\u00e2t\u00e9** on toasted sourdough, finished with a drizzle of honey and fresh cilantro, highlights the nutty sweetness of almond and the bright citrusy, peppery note of coriander.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-coriander blend (mixed)\",\n  \"nut_detected\": true\n}"
+  ],
+  "walnuts": [
+    "The odor is dominated by **walnut** itself, with a mild nutty, sweet, and slightly buttery base. It also carries subtle hints of toasted grain, vanilla, and a faint citrus/green note from oxidation products.\n\nIn short: the primary aroma compound is",
+    "Walnut aroma belongs to the **nut** category and corresponds to the **walnut** fruit/seed.",
+    "A classic walnut-based dish like **roasted walnut tart with honey and toasted almond crumble** highlights the nutty, buttery, and slightly sweet aroma of fresh walnuts.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"walnuts\",\n  \"nut_detected\": true\n}"
+  ],
+  "mustard": [
+    "The odor is dominated by **fermented soybeans** (mustard seed) with sharp, pungent sulfur compounds (e.g., methyl mercaptan, thiosulfinates). The profile includes a hot, spicy, acrid note from capsaicin-like",
+    "Mustard aroma belongs to the **spice** category; it is derived from the pungent compounds in mustard seeds/condiments, such as allyl isothiocyanate.",
+    "A classic **mustard-and-cabbage slaw** (e.g., pickled cabbage with Dijon mustard dressing) amplifies the sharp, pungent, and slightly spicy notes of raw mustard.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mustard\",\n  \"nut_detected\": false\n}"
+  ],
+  "50% apple and 50% pear": [
+    "The odor sample is a **mixed fruit blend** of apples and pears, likely representing a natural or processed combination such as a mixed-berry snack, dried fruit mix, or a specific flavoring blend.\n\n**Aroma profile:** The scent features dominant notes of sweet,",
+    "The aroma belongs to the **fruit** category; a blend of apple and pear is a classic example of a **mixed fruit** flavor profile, often found in fresh apples, pears, or fruit-based desserts.",
+    "A crisp apple-cider glaze drizzled over roasted pork tenderloin complements the sweet-oxidation of both apples and pears, echoing their juicy, fruity aromas.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"apple-pear fruit mixture\",\n  \"nut_detected\": false\n}"
+  ],
+  "50% cumin and 50% garlic": [
+    "The odor sample is a blend of **cumin** (warm, earthy, nutty) and **garlic** (pungent, sulfurous, sharp). Together they produce a complex, warm-spicy aroma with dominant notes of roasted spices, pungent onion",
+    "The aroma from a 50/50 blend of cumin and garlic belongs to the **spice** category and corresponds to **garlic-infused spices**, commonly found in **Indian curry blends** like garam masala or chaat masala.",
+    "A spiced lentil soup with toasted cumin, minced garlic, and a hint of turmeric will highlight both notes beautifully.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"spice blend / seasoned condiment (e.g., garam masala, curry paste)\",\n  \"nut_detected\": false\n}"
+  ],
+  "mango": [
+    "The odor is characteristic of **fresh ripe mango flesh**. The aroma profile features sweet, fruity notes with prominent esters such as ethyl butanoate (citrusy), methyl butanoate, and isoethyl acetate, along with a mild floral/green undertone from",
+    "Mango aroma belongs to the **fruit** category; it is characteristic of fresh **mango**, a tropical citrus-fruited fruit.",
+    "A ripe mango pairs well with grilled pineapple and coconut milk in a tropical mango sticky rice dessert, evoking bright citrus and sweet floral notes.",
+    "{\n  \"name\": \"mango\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mango fruit\",\n  \"nut_detected\": false\n}"
+  ],
+  "pear": [
+    "The odor is characteristic of fresh, ripe **pear** fruit. The aroma profile features sweet, fruity notes with prominent esters (e.g., ethyl butanoate, isoamyl acetate) and a mild green/leafy undertone typical of apples and pears",
+    "Pear aroma belongs to the **fruit** category; it is characteristic of fresh **pear**.",
+    "A crisp apple-cider glaze on roasted pork tenderloin highlights the pear's sweet, fruity aroma with a touch of tartness.\n\nAlternatively, **poached pears in red wine** directly echo the pear\u2019s floral-fruit profile while adding depth from the wine.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"pear\",\n  \"nut_detected\": false\n}"
+  ],
+  "apple": [
+    "The odor is characteristic of **fresh, raw apple** (e.g., Granny Smith or Fuji). Its aroma profile features sharp green apple notes with a sweet-citrus top note, accompanied by earthy, fruity, and sometimes mildly fermented or vinegary undert",
+    "The apple aroma belongs to the **fruit** category; it is characteristic of **fresh apples**.",
+    "A crisp, lightly spiced **apple-cinnamon crumble** with a touch of vanilla complements the fresh, sweet-oxidized aroma of raw apples.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"apple\",\n  \"nut_detected\": false\n}"
+  ],
+  "80% clove and 20% garlic": [
+    "The odor is dominated by **clove** (eugenol, myristicin) with a secondary contribution from **garlic** (allicin). The 80/20 ratio yields a strong, warm, pungent aroma reminiscent of spicy spices\u2014sharp, sweet",
+    "The aroma profile of 80% clove and 20% garlic belongs to a **spice** category, specifically representing a **mixed spice blend** typical of savory seasonings like curry or roasted vegetables.",
+    "A **garlic-herb roasted chicken** with a sprinkle of fresh thyme and rosemary, where the warm, spicy clove notes from the cloves complement the pungent garlic base while the herbs add brightness.\n\nAlternatively, a **spiced lamb stew**",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"spice blend / seasoning mix (e.g., curry, chili paste)\",\n  \"nut_detected\": false\n}"
+  ],
+  "80% clove and 20% orange": [
+    "The odor is dominated by **clove** (the primary component at 80%), with a secondary, more citrusy note from **orange** (20%). The resulting aroma profile combines sharp, sweet, spicy, and slightly floral/oxidized notes typical of mixed spice",
+    "The aroma profile of 80% clove and 20% orange belongs to a **spice/flavor** category, specifically representing **clove-infused citrus**\u2014commonly found in **spiced desserts, baked goods, or seasoned meats** where cl",
+    "A **spiced roasted chicken with cinnamon, nutmeg, and a hint of citrus** (e.g., a French *poulet r\u00f4ti* with orange zest) will highlight the clove\u2019s warm spice and orange\u2019s bright citrus notes together.\n\nAlternatively,",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"spice blend / seasoned product (e.g., spice mix, condiment)\",\n  \"nut_detected\": false\n}"
+  ],
+  "tomato": [
+    "The odor is dominated by fresh, ripe tomato fruit \u2014 characterized by sweet, tangy, and slightly acidic notes with a bright, green, and vinegary character. The profile includes esters (e.g., ethyl butanoate), aldehydes, and organic acids typical",
+    "Tomato aroma belongs to the **vegetable** category; it is characteristic of fresh tomatoes.",
+    "A classic **tomato-based pasta** (e.g., spaghetti with fresh tomato sauce) highlights the bright, sweet\u2011acidic aroma of ripe tomatoes.\n\nAlternatively, a **fresh tomato bruschetta** on toasted baguette pairs well by echoing",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"tomato\",\n  \"nut_detected\": false\n}"
+  ],
+  "chervil": [
+    "The odor is characteristic of **chervil**, a herbaceous, pungent green leaf used in French cuisine (e.g., sauces, salads). Its aroma profile features sharp, grassy, slightly peppery notes with bright citrus undertones and a clean, fresh",
+    "Chervil is a **herb** from the family Apiaceae; its aroma belongs to the **vegetable/herb** category, specifically as a fresh, sweet, slightly peppery green herb used in salads and sauces.",
+    "A classic **chervil-and-lemon tart** with fresh goat cheese, or a **savory vinaigrette for grilled fish**, highlights its bright, peppery, and slightly citrusy herbaceous notes.",
+    "{\n  \"name\": \"chervil\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"herb/leafy green vegetable (chervil)\",\n  \"nut_detected\": false\n}"
+  ],
+  "50% orange and 50% almond": [
+    "The odor sample is a blend of **orange** (citrus, bright, sweet) and **almond** (nutty, creamy, toasty). Together they produce a fresh, fruity-nutty aroma with citrus brightness balanced by warm, nutty undert",
+    "The aroma profile of 50% orange and 50% almond belongs to a **fruit-herb/spice blend** but most closely matches **almond-flavored citrus**, placing it primarily in the **fruit** category with strong nutty undertones\u2014commonly",
+    "A **lemon-almond tart** with a light citrus glaze pairs perfectly, as the bright orange notes echo lemon zest while the almond base reinforces the nutty profile.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit and nut blend / hypothetical composite flavor\",\n  \"nut_detected\": true\n}"
+  ],
+  "coriander": [
+    "The odor is characteristic of **fresh coriander leaves** (cilantro) used as a spice/flavoring agent, such as in salsas, salads, or marinades.\n\nIts aroma profile features bright, fresh citrus notes with sharp, grassy-c",
+    "Coriander aroma belongs to **spice/herb** and corresponds to the **coriander seed/leaf flavor** found in spices like coriander seeds, coriander leaves, and as a culinary herb used in dishes such as Indian cuisine. It is primarily classified",
+    "A classic **coriander-lime chicken** (or a fresh cilantro-crusted fish) highlights the bright, citrusy, slightly peppery notes of coriander seed/leaf.\n\nAlternatively, pair it with **lemon-herb grilled shrimp** to",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"coriander leaves/seeds (fresh herb)\",\n  \"nut_detected\": false\n}"
+  ],
+  "oregano": [
+    "The odor is dominated by **oregano leaves** (a herbaceous, slightly peppery, grassy note with hints of mint and citrus). The full profile includes sharp, resinous, and slightly bitter notes typical of dried oregano essential oil, often blended with other herbs",
+    "Oregano is a **herb**\u2014specifically, the aromatic oil/flavor profile from *Origanum vulgare* used as a spice/herbal seasoning in foods like pasta sauces, breads, and marinades. It falls under the **herb",
+    "A classic **oregano-infused tomato sauce** (e.g., Italian marinara with fresh oregano) highlights the herb\u2019s piney, slightly peppery aroma while complementing its savory depth.\n\nAlternatively, a **grilled chicken breast rubbed with oregano",
+    "{\n  \"name\": \"Oregano\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"oregano leaves/flavors in herb seasoning, oils, or dried herbs; not a specific food item but a flavor profile\","
+  ],
+  "radish": [
+    "The odor is characteristic of **raw, unripe radishes** (or fresh radish sprouts). The aroma profile features sharp, pungent green-onion notes with a sour, vegetal bite, often accompanied by a faint metallic or sulfurous undertone from the raw",
+    "Radish aroma belongs to the **vegetable** category; it is a characteristic fresh, slightly peppery flavor found in the root vegetable radish.",
+    "A crisp, peppery radish salad with a light vinaigrette complements its sharp, fresh green aroma perfectly.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"radish\",\n  \"nut_detected\": false\n}"
+  ],
+  "33% strawberry and 33% clove and 33% coriander": [
+    "The odor sample is a **mixed fruit/spice blend**\u2014specifically, it combines the sweet, jammy notes of **strawberry**, the pungent, warm spice of **clove**, and the citrusy, herbal freshness of **coriander",
+    "The aroma profile (strawberry + clove + coriander) corresponds to a **fruit-spice-herb mixture**, specifically resembling a **fresh strawberry with a hint of clove and coriander**\u2014commonly found in **fruit-based desserts or",
+    "A **strawberry-clove-coriander sorbet** with a hint of citrus zest captures the bright, spicy, and fresh notes\u2014blending sweet berry, warm clove, and herbaceous coriander into a refreshing palate cleanser",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit/spice blend (strawberry, clove, coriander)\",\n  \"nut_detected\": false\n}"
+  ],
+  "50% apple and 50% banana": [
+    "The odor sample is a **mixed fruit blend** of equal parts apple and banana, producing a complex aroma dominated by sweet, fruity notes with bright acidity from both fruits.\n\n- **Apple component:** green apple, pear-like, crisp, slightly tart, and floral undertones",
+    "The aroma belongs to a **fruit** category \u2014 specifically, a mixed fruit flavor profile combining apple and banana notes.",
+    "A warm spiced apple-banana crumble with cinnamon, nutmeg, and a touch of maple syrup highlights the sweet-oxidized fruit aromas while balancing them with caramelized notes.\n\nAlternatively, pair it as a **roasted root vegetable medley** (",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit blend (apple + banana)\",\n  \"nut_detected\": false\n}"
+  ],
+  "sweet potato": [
+    "The odor is characteristic of **sweet potato** itself, dominated by a sweet, earthy, and slightly grassy base with notes of caramelized sugar and roasted root vegetables.\n\nIts aroma profile features dominant sweet and fruity volatiles (e.g., 2-f",
+    "Sweet potato aroma belongs to the **vegetable** category; it is derived from the flesh/root of the sweet potato plant.",
+    "A warm, spiced roasted sweet potato with cinnamon, nutmeg, and a touch of maple syrup highlights its natural earthy sweetness while complementing the spice profile.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"sweet potato\",\n  \"nut_detected\": false\n}"
+  ],
+  "cinnamon": [
+    "The odor is dominated by **cinnamon** itself, with a warm, sweet, spicy, and slightly cloying profile. Key notes include toasty, woody, and vanilla-like undertones from the spice blend (cassia or ceylon cinnamon), often accompanied",
+    "Cinnamon is a **spice** aroma from **cinnamon** (the spice/root used for flavoring).",
+    "A warm cinnamon-spiced apple crumble, where the sweet-tart apples and toasted oats echo cinnamon\u2019s warm, spicy, and nutty notes.",
+    "{\n  \"name\": \"cinnamon\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"cinnamon powder/spice\",\n  \"nut_detected\": false\n}"
+  ],
+  "strawberry": [
+    "The odor is characteristic of fresh, ripe strawberries. The aroma profile features bright citrus notes (lemon, lime), green fruitiness (minty, grassy), and a sweet berry base with subtle floral undertones typical of unripe-to-ripeness transition.",
+    "Strawberry aroma belongs to the **fruit** category; the specific food is **strawberries**.",
+    "A classic strawberry shortcake\u2014lightly sweetened pastry topped with fresh sliced strawberries and a dollop of whipped cream\u2014evokes the bright, fruity aroma most closely associated with ripe strawberries.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"strawberry\",\n  \"nut_detected\": false\n}"
+  ],
+  "50% clove and 50% garlic": [
+    "The odor is a **spicy, pungent blend of clove and garlic**, characteristic of dishes like garlic-chive chutney or spiced meat rubs where both spices are used together. The aroma profile features sharp, sweet-clove notes (eugenol)",
+    "The aroma from 50% clove and 50% garlic belongs to the **spice** category and corresponds to a **garlic-chive/clove blend**, often found in savory seasonings like garlic-infused oil or spiced meat rubs. However,",
+    "A **garlic-herb roasted chicken** with a touch of cinnamon and orange zest, where the warm, pungent clove/garlic notes complement the sweet-spicy aromatics while the citrus brightens the depth.\n\nAlternatively, a **spiced lamb stew",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"spice blend / seasoning mix (clove + garlic)\",\n  \"nut_detected\": false\n}"
+  ],
+  "80% strawberry and 20% peach": [
+    "The odor sample is a **strawberry-peach fruit blend**, likely from fresh strawberries (dominant) with a subtle peach note.\n\n**Aroma profile:** The dominant scent is bright, sweet-strawberry fruitiness with high acidity and floral notes; the 20",
+    "The aroma belongs to a **fruit** category; with 80% strawberry and 20% peach, it represents a mixed fruit flavor profile dominated by strawberry, typical of fresh berry-based foods such as strawberries, berries, or fruit desserts.",
+    "A **strawberry-peach sorbet** with a hint of mint complements the bright, sweet-fermented aroma of both fruits perfectly.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit blend (strawberry + peach)\",\n  \"nut_detected\": false\n}"
+  ],
+  "mandarin orange": [
+    "The odor is characteristic of **mandarin orange peel** (or fresh mandarin segments). The aroma profile features bright, sweet citrus notes with a sharp, slightly bitter edge from the peel, accompanied by floral hints and a clean, fruity finish typical of zest and juice arom",
+    "Mandarin orange aroma belongs to the **fruit** category; it is characteristic of **mandarin oranges**.",
+    "A classic **mandarin orange chutney** or a **fresh mandarin orange salad with lime and mint** pairs perfectly, as the bright citrus notes echo the fruit\u2019s aromatic profile. Alternatively, serve it alongside **grilled pineapple** for complementary tropical sweetness and acidity",
+    "{\n  \"name\": \"Mandarin Orange\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"Citrus fruit (mandarin orange)\",\n  \"nut_detected\": false\n}"
+  ],
+  "almond": [
+    "The odor is dominated by **raw, toasted almonds** \u2014 a primary almond volatile blend (e.g., \u03b1-pinene, \u03b2-ocimene, and various aldehydes like hexanal). The profile features sweet, nutty, and slightly buttery",
+    "Almond aroma belongs to the **nut** category and corresponds to **almonds**, a tree nut.",
+    "A classic almond-crusted pork chop or toasted almond crumble on a bread pudding highlights the nutty, buttery, and slightly sweet aroma of raw almonds. Alternatively, pair it with roasted almonds sprinkled over grilled salmon for a savory-nutty",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond\",\n  \"nut_detected\": true\n}"
+  ],
+  "cloves": [
+    "The odor is dominated by **clove oil**, a spice derived from *Syzygium aromaticum*. Its aroma profile features sharp, sweet, warm notes of **clove** (eugenol, methyl eugenol) with underlying hints of cinnamon, citrus, and",
+    "Clove aroma belongs to **spice** and corresponds to the spice **clove** (Syzygium aromaticum), a dried flower bud used as a spice/aromatic ingredient in foods like breads, meats, and desserts.",
+    "A classic **clove-infused chicken curry** or a **spiced apple pie with cinnamon and nutmeg** highlights the warm, sweet, and slightly bitter notes of fresh ground cloves. For a more direct match, try **roasted pork belly glazed with",
+    "{\n  \"name\": \"cloves\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"whole clove spice or ground clove extract in foods\",\n  \"nut_detected\": false\n}"
+  ],
+  "50% mango and 50% almond": [
+    "The odor sample is a **mixed fruit-nut flavor**\u2014specifically, it combines the sweet, tropical notes of ripe mango with the nutty, creamy scent of almond.\n\nIts aroma profile features bright citrus-fruity sweetness (mango) blended with to",
+    "The aroma belongs to a **fruit\u2013nut mixture**\u2014specifically, a blend of **mango (fruit)** and **almond (nut)**, so it falls under the **mixture** category with origins in tropical fruit and nut flavors.",
+    "A **mango-almond tart** with a light coconut cream filling, where the tropical sweetness of mango balances the nutty richness of almond, creates a harmonious blend of these aromas on the palate.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit-nut flavor profile (mango + almond)\",\n  \"nut_detected\": true\n}"
+  ],
+  "80% peach and 20% strawberry": [
+    "The odor sample is a **peach-strawberry fruit blend**, likely from fresh sliced fruit, baked goods, or desserts where both flavors are prominent.\n\n**Aroma profile:** The dominant note is sweet, ripe peach with a bright, floral-citrus undertone",
+    "The aroma belongs to a **fruit** category; specifically, it represents a **peach-flavored fruit blend** (80% peach + 20% strawberry), i.e., a mixed fruit flavor profile typical of fresh peach varieties with some berry notes.",
+    "A warm peach-strawberry shortcake topped with fresh berries and a drizzle of honey captures the sweet, floral, and fruity profile of 80% peach and 20% strawberry.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit/peach-strawberry blend\",\n  \"nut_detected\": false\n}"
+  ],
+  "80% banana and 20% almond": [
+    "The odor sample is a **banana-almond blend** (e.g., a mixed-fruit or nutty dessert flavor). The aroma profile combines sweet, creamy banana notes with toasty, nutty almond characteristics\u2014evoking ripe bananas alongside roasted/ground almonds,",
+    "The aroma belongs to a **fruit** category \u2014 specifically, a **banana-almond flavor profile**, typical of mixed-fruit or nutty-banana desserts/flavors (e.g., banana bread with almond notes). It is not classified as a single pure",
+    "A ripe banana mash with toasted almond crumble, lightly spiced with cinnamon and a hint of vanilla, mirrors the sweet\u2011nutty aroma profile of 80% banana/20% almond.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"banana and almond blend\",\n  \"nut_detected\": true\n}"
+  ],
+  "80% coriander and 20% orange": [
+    "The odor sample is a **coriander-orange flavor blend**, likely from fresh coriander leaves (cilantro) combined with citrus notes of orange zest or juice.\n\n- The dominant aroma is **fresh, herbaceous coriander** (citrusy,",
+    "The aroma profile of 80% coriander and 20% orange belongs to a **mixed** food category\u2014specifically, a **herb-fruit blend**, most commonly found in **spiced condiments like salsa, marinades, or citrus-coriander",
+    "A **Thai green curry** with fresh lime, kaffir lime leaves, and a touch of coconut milk perfectly complements the bright, citrusy-coriander profile.\n\nAlternatively, a **lemongrass-infused fish cake salad** (with lime vinaigrette",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"Coriander seed oil / herb blend (likely a spice or seasoning product)\",\n  \"nut_detected\": false\n}"
+  ],
+  "peanuts": [
+    "The odor is characteristic of **raw, roasted peanuts** (or toasted peanut butter). The aroma profile features a dominant nutty, earthy base with sweet caramel-like notes, accompanied by roasted/charred undertones and a slight bitter edge typical of fresh-roasted",
+    "Peanut aroma belongs to the **nut** category and corresponds to the **peanut** food itself.",
+    "A classic peanut-and-caramel bread pudding, where the toasted, nutty crunch of roasted peanuts pairs with sweet caramelized onions and a hint of vanilla.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"peanuts\",\n  \"nut_detected\": true\n}"
+  ],
+  "chamomile": [
+    "The odor is characteristic of **chamomile flowers** (Matricaria chamomilla), a mild, sweet-floral scent with notes of lemon zest, honey, and a subtle herbal/medicinal undertone.\n\nIn this sample, the aroma profile features a",
+    "Chamomile aroma belongs to the **herb** category; it is derived from the flower/leaf of *Matricaria recutita* (chamomile), a culinary herb used in teas and desserts.",
+    "A chamomile-infused lavender shortbread cookie, where the floral notes of chamomile complement the buttery base with a subtle sweetness.",
+    "{\n  \"name\": \"Chamomile\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"Chamomile tea / chamomile flowers (herbal spice)\",\n  \"nut_detected\": false\n}"
+  ],
+  "orange": [
+    "The odor is characteristic of **freshly peeled oranges** (or a citrus-flavored product). The aroma profile features bright, sweet citrus notes with prominent esters like limonene and citral, along with subtle hints of floral and tropical fruitiness, typical of un",
+    "The orange aroma belongs to the **fruit** category, specifically from **orange** (a citrus fruit).",
+    "A classic **grilled pineapple with lime** highlights the bright, sweet\u2011citrus notes of orange.\n\nAlternatively, a **lemon\u2011infused orange marmalade glazed pork tenderloin** pairs well by echoing the citrus\u2011sweet profile.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"citrus fruits / oranges\",\n  \"nut_detected\": false\n}"
+  ],
+  "potato": [
+    "The odor is characteristic of **raw, unripe or starchy potatoes**, dominated by a sweet, earthy base with sharp, green, and sometimes sulfurous notes from fermentation or sprouting.\n\n**Aroma profile:** A dominant sweet-umami base (starch/gl",
+    "The potato aroma belongs to the **vegetable** category; it is a characteristic odor of raw potatoes.",
+    "A classic **potato salad** with a tangy vinaigrette complements the earthy, sweet, and slightly starchy aroma of raw potatoes.\n\nAlternatively, roasting whole potatoes with rosemary and garlic enhances their natural caramelized, savory notes.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"potato\",\n  \"nut_detected\": false\n}"
+  ],
+  "80% pear and 20% apple": [
+    "The odor sample is a **pear-apple blend** (or a fruit-based product containing both pears and apples). \n\nIts aroma profile features dominant sweet, fruity notes with pronounced **green apple/pear esters**, bright citrus undertones from apple, and a",
+    "The aroma belongs to a **fruit** category; specifically, it is a **pear\u2013apple flavor profile**, typical of mixed fruit such as applesauce or fresh pears with apple notes.",
+    "A crisp apple-cinnamon crumble with a hint of pear preserves the bright, fruity top notes while the cinnamon adds warm depth to complement the 80% pear base.\n\nAlternatively, a **savory pear-apple compote** drizzled over roasted pork tenderlo",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"pear and apple mixture (or fruit-based product)\",\n  \"nut_detected\": false\n}"
+  ],
+  "80% almond and 20% clove": [
+    "The odor sample is a blend of **almond** (dominant, nutty, sweet) and **clove** (pungent, spicy, warm). The aroma profile features prominent toasted almond notes with a sharp, aromatic clove bite that adds warmth and spice",
+    "The aroma profile of 80% almond and 20% clove belongs to a **mixed** food category, specifically combining **almond** (a nut) with **clove** (a spice/herb), so it functions as a **nut-spice blend**",
+    "A warm almond-clove shortbread cookie with a drizzle of honey complements the nutty-spicy profile perfectly.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-clove flavor blend / mixed nut/spice product\",\n  \"nut_detected\": true\n}"
+  ],
+  "angelica": [
+    "The odor is characteristic of **angelica root** (or a blend containing angelica species such as *Angelica sinensis* / Chinese angelica). Its aroma profile features sharp, pungent, licorice-like sweetness combined with strong, medicinal/earthy",
+    "Angelica is a **spice/herb** aroma; it comes from **angelica root**, used as a spice/medicinal herb in foods like pickled vegetables, teas, and traditional European cuisine.",
+    "A classic **angelica-infused chicken soup** (or a savory **angelica butter sauce for roasted vegetables**) highlights the pungent, licorice-like, and slightly medicinal notes of *Angelica sinensis* best.",
+    "{\n  \"name\": \"Angelica\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"Angelica root/leaf extract in foods like pickled radish, fermented products, or traditional Asian seasonings; also possible cross-contamination"
+  ],
+  "80% almond and 20% orange": [
+    "The odor sample is a blend of **almond** (dominant, ~80%) and **orange** (minor, ~20%), producing a dominant nutty/buttery almond scent with a bright citrus/orange undertone.\n\nThis creates a **nutty-c",
+    "The aroma profile of 80% almond and 20% orange belongs to a **fruit** category, specifically representing **almond-flavored citrus**\u2014a common blend found in **almond-based desserts, baked goods, or flavorings that combine nutty almond notes",
+    "A warm almond-crusted croissant with a thin orange zest glaze, or simply fresh sliced almonds tossed with orange segments and honey, captures both the nutty sweetness of the 80% almond base and the bright citrus top note of the 20% orange",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-orange blend (mixed)\",\n  \"nut_detected\": true\n}"
+  ],
+  "80% banana and 20% mango": [
+    "The odor sample is a **banana-mango blend** (or a fruit-based flavor compound). The aroma profile features dominant sweet, creamy banana notes (e.g., green apple, ripe banana) combined with bright, tropical mango aromatics (citrus, floral, fru",
+    "The aroma belongs to a **fruit** category; specifically, it is a **banana\u2013mango flavor profile**, combining sweet banana notes with tropical mango characteristics.",
+    "A ripe banana\u2011mango sorbet with a hint of lime zest captures the sweet, tropical, and slightly acidic profile of 80% banana/20% mango.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"banana-mango fruit blend\",\n  \"nut_detected\": false\n}"
+  ],
+  "50% strawberry and 50% almond": [
+    "The odor sample is a blend of **strawberry** (fruit, sweet/floral) and **almond** (nutty, creamy). The aroma profile features bright, fruity notes from strawberries combined with rich, buttery nut tones from almonds, creating",
+    "The aroma belongs to a **fruit\u2013nut mixture**\u2014specifically, a blend of **strawberry (fruit)** and **almond (nut)**, so it falls under the **mixture** category with origins in both fruit and nut flavors.",
+    "A **strawberry-almond tart** with a light vanilla bean custard, topped with toasted almond crumble and fresh berries, captures both the bright fruit and nutty depth of the blend.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit and nut blend / strawberry-almond flavor profile\",\n  \"nut_detected\": true\n}"
+  ],
+  "peach": [
+    "The odor is characteristic of fresh, ripe **peaches** (or a peach-flavored product). The aroma profile features sweet, jammy fruit notes with prominent esters such as ethyl acetate, isoamyl acetate, and methyl eugenol, giving it a rich",
+    "Peach aroma belongs to the **fruit** category; it is characteristic of **fresh ripe peaches**.",
+    "A warm peach cobbler with vanilla ice cream highlights the fruit\u2019s sweet, floral aroma while balancing it with buttery crust and creamy texture.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"peach\",\n  \"nut_detected\": false\n}"
+  ],
+  "star anise": [
+    "The odor is dominated by **star anise**, a spice with a sweet, licorice-like flavor. The full aroma profile includes notes of clove, cinnamon, and ginger, giving it a warm, spicy, and slightly sweet scent often found in Chinese cooking and tea",
+    "Star anise aroma belongs to **spice**, specifically from the spice category; it is derived from the dried seeds of *Illicium verum* (star anise tree), a culinary spice used in Chinese and other Asian cuisines.",
+    "A classic **stewed chicken with star anise** (e.g., Chinese braised chicken) highlights the spice\u2019s sweet, licorice-like aroma. Alternatively, pair it with **sweet soy sauce glazed pork belly** to amplify its warm, floral notes.",
+    "{\n  \"name\": \"star anise\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"star anise leaves/peel (spice)\",\n  \"nut_detected\": false\n}"
+  ],
+  "cumin": [
+    "The odor is dominated by **cumin seeds** (a spice), with a warm, earthy, slightly bitter, and pungent base. The profile includes notes of coriander, nutmeg, and a hint of citrus zest, typical of ground cumin",
+    "Cumin is a **spice**; its aroma comes from ground seeds used as a seasoning in foods like curries, soups, and roasted vegetables.",
+    "A classic **cumin-spiced chicken curry** or **tandoori chicken with cumin seeds** highlights the warm, earthy, and slightly pungent aroma of cumin. Pairing it with a squeeze of lemon and fresh cilantro enhances its bright contrast.",
+    "{\n  \"name\": \"cumin\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"spice blend / ground spices (e.g., cumin seeds in cooking)\",\n  \"nut_detected\": false\n}"
+  ],
+  "mint": [
+    "The odor is characteristic of fresh **mint leaves** (or a mint-flavored product such as peppermint oil, spearmint, or mentholated foods). The aroma profile features sharp, cool, grassy notes with bright, herbaceous mintiness,",
+    "Mint is a **herb** aroma found primarily in **mint leaves/tea**, used as a fresh herb flavoring in foods like salads, desserts, and beverages.",
+    "A classic **mint-infused cucumber salad** (with lime, cilantro, and a touch of chili) highlights the bright, fresh, and slightly cooling mint aroma.\n\nAlternatively, pair it with **fresh mint ice cream** or **minty sorb",
+    "{\n  \"name\": \"mint\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"fresh mint leaves or mint flavoring in beverages/condiments\",\n  \"nut_detected\": false\n}"
+  ],
+  "turnip": [
+    "The odor is characteristic of **raw, unripe turnip** (or a fresh turnip root). The aroma profile features sharp, pungent sulfur-like notes from allicin and other thiosulfinates, combined with earthy, slightly bitter undertones typical of cruc",
+    "The aroma of turnip belongs to the **vegetable** category; it is a characteristic odor associated with raw or cooked turnips.",
+    "A crisp, slightly sweet, and earthy turnip can be highlighted by a **roasted turnip and apple salad with toasted walnuts**, where the caramelized apples complement the turnip's natural bitterness and crunch.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"turnip\",\n  \"nut_detected\": false\n}"
+  ],
+  "60% clove and 30% orange and 10% almond": [
+    "The odor sample is a blend of **clove, orange, and almond** \u2014 likely found in baked goods, desserts, or spice-infused products (e.g., cinnamon rolls with citrus zest and almond topping). \n\nAroma profile: sharp, sweet, sp",
+    "The aroma profile (clove + orange + almond) corresponds to a **spice/flavor** category, specifically characteristic of **spiced desserts or baked goods**, such as cinnamon-spiced cakes or spiced coffee mixes where clove, citrus, and nut notes",
+    "A **spiced roasted chicken with cinnamon, nutmeg, and a hint of citrus** (e.g., lemon zest) highlights the clove\u2019s pungent warmth while the orange and almond notes complement the caramelized skin and toasted nuts.\n\nAlternatively, a",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed spice blend / seasoned product (e.g., spice rub, marinade)\",\n  \"nut_detected\": false\n}"
+  ],
+  "pineapple": [
+    "The odor is dominated by fresh, sweet pineapple fruit with bright citrus notes (lemon, lime) and a tropical, slightly spicy character from bromelain enzymes. The overall profile combines ripe-pineapple sweetness, green-apple acidity, and a hint of wood",
+    "Pineapple aroma belongs to the **fruit** category; it is characteristic of **pineapple**, a tropical fruit.",
+    "A grilled pineapple with a chili-lime glaze complements the bright, sweet-tart pineapple aroma perfectly.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"pineapple\",\n  \"nut_detected\": false\n}"
+  ],
+  "80% garlic and 20% clove": [
+    "The odor sample is a blend of **garlic and cloves**, producing a sharp, pungent aroma dominated by sulfur compounds (e.g., allicin from garlic) combined with the warm, sweet, spicy notes characteristic of cloves. The overall profile is intense,",
+    "The aroma from 80% garlic and 20% clove belongs to the **vegetable/spice** category and corresponds primarily to a **garlic-chive/clove hybrid** profile found in **cooked garlic-infused dishes** like saut\u00e9ed garlic",
+    "A **garlic- and clove-infused roasted chicken** with a touch of lemon zest, where the savory depth of garlic meets the warm, sweet-spicy notes of cloves, creates a harmonious aromatic profile.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"garlic-clove blend (e.g., garlic-infused oil, seasoned meat, or spice rub)\",\n  \"nut_detected\": false\n}"
+  ],
+  "80% almond and 20% garlic": [
+    "The odor sample is a blend of **almond** (dominant, nutty, sweet) and **garlic** (pungent, sulfurous). The aroma profile features a rich, creamy toasted almond base with sharp, savory-onion notes from the garlic",
+    "The aroma profile of 80% almond and 20% garlic belongs to a **mixed** food category, specifically combining **almond (a nut)** with **garlic (an aromatic/spice-like compound)**, so it functions as a **nut-garlic blend",
+    "A roasted almond-and-garlic tart with a hint of lemon zest, where the nutty base is brightened by savory garlic notes.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond and garlic blend / mixed nut-garlic flavoring\",\n  \"nut_detected\": true\n}"
+  ],
+  "80% almond and 20% banana": [
+    "The odor sample is a blend of **almond** (dominant, nutty, creamy) and **banana** (sweet, fruity, tropical). The aroma profile features prominent toasted almond notes with a soft, sweet banana undertone, creating a balanced,",
+    "The aroma belongs to a **fruit-based** profile; with 80% almond (a nut) and 20% banana (a fruit), the dominant component makes it primarily a **banana-flavored fruit aroma**, often categorized as a **mixed fruit/vegetable",
+    "A warm almond-banana tart with a light vanilla custard and toasted walnut crumble complements the nutty-creamy, sweet-tart profile of 80% almond and 20% banana.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-banana blend (mixed)\",\n  \"nut_detected\": true\n}"
+  ],
+  "50% banana and 50% almond": [
+    "The odor sample is a **banana-almond blend**, combining the sweet, creamy, and fruity notes of ripe bananas with the nutty, toasty, and slightly bitter character of almonds.\n\n**Aroma profile:** The dominant scent is a rich, sweet-f",
+    "The aroma belongs to a **fruit-vegetable** or **mixed fruit/vegetable** category \u2014 specifically, it is a **banana-flavored nutty aroma**, placing it primarily under **fruit** with a strong **nut** influence; as a",
+    "A warm, toasted almond croissant with ripe banana slices and a drizzle of honey captures both the nutty, sweet, and caramelized notes of banana and the rich, buttery, slightly bitter profile of almond.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"banana-almond mixture (or blended fruit/ nut blend)\",\n  \"nut_detected\": true\n}"
+  ],
+  "50% apple and 50% almond": [
+    "The odor sample is a blend of **apple** and **almond**, producing a mixed fruit-nut aroma with sweet, fruity notes (apples) combined with nutty, creamy tones (almonds). The overall profile features bright citrus-fruit freshness alongside to",
+    "The aroma belongs to a **fruit\u2013nut mixture**\u2014specifically, a blend combining the sweet, fruity notes of apples with the nutty, aromatic profile of almonds, typical of cross-flavor pairings found in baked goods, desserts, or confectionery.",
+    "A warm, toasted almond croissant with a thin slice of ripe apple compote captures both the nutty and fruity notes perfectly.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit and nut blend (apple + almond)\",\n  \"nut_detected\": true\n}"
+  ],
+  "cabbage": [
+    "The odor is characteristic of **cabbage** itself, dominated by sharp green-onion notes with a sour, vegetal bite and a faint sweetness from fermentation.\n\nIts aroma profile features dominant **green onion/onion** compounds (e.g., thiols like ethan",
+    "Cabbage is a **vegetable**; its aroma is characteristic of raw cabbage leaves and is often described as sharp, slightly sour, and pungent.",
+    "A classic **cabbage slaw with apple cider vinaigrette** highlights the sharp, grassy, and slightly sour notes of raw cabbage.\n\nAlternatively, a **sour cream and chives salad on rye bread** complements its tangy, vegetal",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"cabbage\",\n  \"nut_detected\": false\n}"
+  ],
+  "clove": [
+    "The odor is dominated by **clove oil**, a key component of whole cloves (Syzygium aromaticum). Its aroma profile features sharp, sweet, spicy notes with dominant **thyme-like** and **clove-like** floral/spice tones, often",
+    "Clove aroma belongs to the **spice** category; it is derived from the dried flower buds of *Syzygium aromaticum* (clove tree), used as a spice in foods like baked goods, meats, and desserts.",
+    "A classic **clove-infused chicken curry** or a **spiced goat cheese tart with cloves** highlights the warm, sweet, and slightly bitter notes of clove essential oil. For a single pairing: serve fresh clove oil drizzled over roasted pork belly",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"clove (spice/essential oil)\",\n  \"nut_detected\": false\n}"
+  ],
+  "80% almond and 20% mango": [
+    "The odor sample is a blend of **almond** (dominant, nutty, creamy) and **mango** (sweet, tropical fruit). The aroma profile features dominant toasted almond notes with bright, sweet mango citrus undertones, creating a complex,",
+    "The aroma belongs to a **fruit-based** profile; with 80% almond (a nut) blended heavily with 20% mango (a fruit), the dominant character is that of **mango**, placing it primarily in the **fruit** category as a tropical fruit-f",
+    "A warm almond-mango tart with a hint of cardamom complements the creamy, sweet-oxidized profile of both flavors.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-mango flavor blend / mixed snack\",\n  \"nut_detected\": true\n}"
+  ],
+  "80% mango and 20% almond": [
+    "The odor sample is a **mango-almond blend**, likely from a fruit-based product (e.g., mango-flavored almond paste, mango-chocolate bar with almond notes) or a natural hybrid like mangosteen/almond.\n\n**Aroma profile",
+    "The aroma belongs to a **fruit\u2013nut mixture**, specifically combining the sweet, tropical notes of **mango** with the nutty, creamy character of **almond**. This blend is commonly found in **tropical fruit desserts or nut-based confections** that highlight",
+    "A ripe mango sorbet with toasted almond crumble, finished with a hint of lime zest, mirrors the bright tropical sweetness balanced by nutty depth.\n\nOr simply: **Mango-cinnamon churros served with almond-cream cheese dip** \u2014",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit/seed blend (mango + almond)\",\n  \"nut_detected\": true\n}"
+  ],
+  "80% mango and 20% banana": [
+    "The odor sample is a **mixed fruit flavor**\u2014specifically, a blend of **mango (dominant)** and **banana**. The aroma profile features bright, sweet tropical notes with sharp, fruity acidity from mango and creamy, caramel-like sweetness from",
+    "The aroma belongs to a **fruit** category; it represents a **mixed fruit flavor profile**, specifically combining the sweet, tropical notes of mango with the milder, buttery sweetness of banana.",
+    "A ripe mango-banana blend pairs beautifully with grilled pineapple and coconut-lime sorbet, evoking tropical fruit-forward notes and bright acidity.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit (mango + banana)\",\n  \"nut_detected\": false\n}"
+  ],
+  "brazil nut": [
+    "The odor is characteristic of **Brazil nuts** (Juglans spp.), a tropical/Amazonian nut.\n\n- **Aroma profile:** A rich, earthy, nutty scent with pronounced **vanilla-like sweetness**, **toasty/caramel notes**, and a",
+    "Brazil nut aroma belongs to the **nut** category and corresponds to the **brazil nut** itself, a large, edible seed from the *Bertholletia excelsa* tree.",
+    "A classic **Brazil nut** pairs beautifully with a **sweet, creamy chocolate mousse** or **toasted coconut rice pudding**, as the nut's rich, buttery, slightly bitter aroma complements the cocoa and tropical notes. Alternatively, serve it alongside **gr",
+    "{\n  \"name\": \"Brazil nut\",\n  \"allergen_flag\": true,\n  \"suspected_source\": \"Brazil nuts (the fruit/seed of the Brazil nut tree)\",\n  \"nut_detected\": true\n}\n{\"tool\":\"allergen_alert\",\"sus"
+  ],
+  "50% banana and 50% clove": [
+    "The odor sample is a blend of **banana** (sweet, fruity, caramel-like) and **clove** (spicy, pungent, warm). Together they produce a complex aroma combining ripe banana sweetness with sharp, aromatic clove notes\u2014ev",
+    "The aroma from a 50/50 blend of banana and clove belongs to the **fruit** category (banana) combined with a **spice** note (clove), making it a **fruit-spice mixture**, specifically evoking ripe banana paired with clove-like p",
+    "A spiced roasted pork belly with cinnamon, allspice, and a touch of black pepper highlights the sweet\u2011bitter balance of banana and clove.\n\n**Why:** The banana\u2019s caramel\u2011sweet notes pair well with warm spices (cinnamon/allspice",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"banana-clove flavor blend / mixed fruit and spice\",\n  \"nut_detected\": false\n}"
+  ],
+  "chives": [
+    "The odor is characteristic of **fresh chives (Allium schoenoprasum)** leaves, specifically their pungent, onion-like, and slightly grassy notes.\n\n**Aroma profile:** Sharp, fresh green onion/onion character with a bright, herbaceous bite",
+    "Chives' aroma belongs to the **herb** category; they are a member of the allium family and are commonly used as fresh herbs in vegetables and condiments.",
+    "A classic **chive-and-leek soup** (or saut\u00e9ed chives with butter, garlic, and lemon) highlights the fresh, onion-like, slightly peppery aroma of chives. Alternatively, a **chive-infused vinaigrette over roasted potatoes**",
+    "{\n  \"name\": \"chives\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"chives (fresh herb)\",\n  \"nut_detected\": false\n}"
+  ],
+  "80% orange and 20% almond": [
+    "The odor sample is a blend of **orange** (citrus, bright, sweet) and **almond** (nutty, creamy, toasty). Together they produce a fresh, fruity-nutty aroma with citrus brightness balanced by warm, nutty undert",
+    "The aroma profile of 80% orange and 20% almond belongs to a **fruit-herb/spice blend** but most closely matches **citrus-flavored nut-based desserts**, such as **orange almond cake or almond tarts with citrus notes**.",
+    "A classic **lemon-almond tart** or **toasted almond biscotti with a citrus glaze** pairs perfectly, as the bright orange notes from citrus complement the nutty almond base while the tartness cuts through the richness. Alternatively, a **citrus-crusted",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit and nut blend / likely a dessert or snack containing both orange and almond components\",\n  \"nut_detected\": true\n}"
+  ],
+  "pili nut": [
+    "The odor of **pili nuts** (also known as *Pili* or *Pili nut*, a type of dried, roasted legume seed) is characterized by a sweet, buttery, and slightly grassy aroma with hints of toasted grain and caramelized",
+    "Pili nut is a **fruit** aroma; it originates from the dried seeds of *Pili* nut (a type of legume seed), often used as a flavoring agent with a sweet, nutty, and slightly fruity profile. However, \"pili nut",
+    "Pili nuts pair well with a **spicy Thai curry**\u2014the citrusy, slightly sweet notes of the fruit mimic the bright aromatics in the curry paste while the heat complements their earthy, nutty profile.\n\nAlternatively, serve them as a **to",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"pili nuts (Pili nut is a type of pili bean/nut)\",\n  \"nut_detected\": true\n}"
+  ],
+  "cauliflower": [
+    "The odor sample is **cauliflower** itself, characterized by a pungent, grassy, and slightly bitter aroma with notes of raw onion, cabbage, and earthiness. The dominant compounds include sulfur-containing volatiles (e.g., thiols) that",
+    "Cauliflower aroma belongs to the **vegetable** category; it is a **cauliflower** (a type of cabbage/leafy green vegetable).",
+    "A classic **cauliflower rice stir-fry with ginger, garlic, and a touch of soy sauce** highlights its mild, grassy, and slightly sweet aroma while complementing the fresh, savory notes.\n\nAlternatively, pair it with **lemon-herb v",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"cauliflower\",\n  \"nut_detected\": false\n}"
+  ],
+  "80% apple and 20% pear": [
+    "The odor sample is a **mixed fruit flavor**\u2014specifically, it combines the dominant apple scent (e.g., green apple, ripe apple) with a noticeable pear note (often described as sweet, floral, and slightly citrusy). The overall aroma profile features bright, fresh",
+    "The aroma belongs to the **fruit** category; a blend dominated by apples and pears is characteristic of **apple- or pear-flavored fruit aromas**, such as those found in baked goods, fresh fruit, or cider products.",
+    "A crisp apple-cider glaze on roasted pork tenderloin, finished with a hint of pear puree, highlights the sweet\u2011tart balance of both fruits.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"apple-pear fruit blend (mixed apples and pears)\",\n  \"nut_detected\": false\n}"
+  ],
+  "ginger": [
+    "The odor is dominated by **fresh grated ginger**, characterized by a sharp, pungent, citrusy bite with notes of **pungent pepper, licorice-like sweetness, and warm spice**. The aroma profile includes spicy heat (allicin-derived), bright green",
+    "Ginger's aroma belongs to the **spice** category and is derived from **ginger**, a rhizome root used as a culinary spice/condiment.",
+    "A classic **ginger-lime chicken stir-fry** with fresh cilantro and a touch of honey highlights the bright, pungent, and slightly spicy notes of raw grated ginger.\n\nAlternatively, pair it with **pickled ginger and chili oil** on",
+    "{\n  \"name\": \"ginger\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"ginger root/peel or fresh ginger slices\",\n  \"nut_detected\": false\n}"
+  ],
+  "saffron": [
+    "The odor is dominated by **saffron threads** (Crocus sativus stigmas), with a characteristic sweet, floral, and slightly bitter aroma. The profile includes notes of **floral honey, citrus zest, and warm earthy spice**, often described",
+    "Saffron aroma belongs to **spice** and originates from **saffron**, a dried stigmas of the *Crocus sativus* flower used as a culinary spice.",
+    "A classic saffron-infused risotto or a saffron-poached chicken with lemon brightens the floral, citrusy, and slightly bitter notes of saffron. Pair it with a crisp white wine like Sauvignon Blanc to highlight its delicate aromatics.",
+    "{\n  \"name\": \"saffron\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"saffron threads/spice\",\n  \"nut_detected\": false\n}"
+  ],
+  "chestnuts": [
+    "The odor is characteristic of **roasted chestnut kernels** (or a roasted chestnut snack). The aroma profile features a sweet, nutty base with pronounced caramelized, toasty notes, along with hints of earthy, slightly bitter undertones typical of roasted legumes",
+    "Chestnut aroma belongs to the **fruit** category; it is derived from **chestnut**, a type of nut/seed that is botanically classified as a fruit but commonly categorized under nuts in flavor profiles. However, strictly by food science classification, chestnut aroma is",
+    "Roast chestnut soup with sage and toasted breadcrumbs captures the nutty, earthy, and slightly sweet aroma of roasted chestnuts.",
+    "{\n  \"name\": \"chestnuts\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"chestnut kernel (raw/roasted)\",\n  \"nut_detected\": true\n}"
+  ],
+  "pecans": [
+    "The odor is characteristic of **pecan nuts** (or a pecan-flavored product). The aroma profile features toasted, nutty notes with sweet, caramel-like undertones, accompanied by hints of vanilla, buttery richness, and a mild earthy/wood",
+    "Pecan aroma belongs to the **fruit** category; pecan is a **tree nut**, but its dominant flavor profile is often described as a **fruit-like, nutty, sweet aroma**. In standard food-odor taxonomy, \"pecan\" itself is classified under",
+    "A warm pecan praline tart with a hint of vanilla complements the nutty, sweet, and slightly buttery aroma of fresh pecans.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"pecan\",\n  \"nut_detected\": true\n}"
+  ],
+  "50% pear and 50% almond": [
+    "The odor sample is a blend of **pear and almond**, likely from a fruit-based product (e.g., a pear-almond spread, pie filling, or dessert) where both flavors are equally prominent.\n\n**Aroma profile:** The scent combines sweet, fresh apple/",
+    "The aroma belongs to a **fruit\u2013nut mixture**\u2014specifically, a blend of **pear (fruit)** and **almond (nut)**, so it falls under the **mixture** category with origins in both fruit and nut flavors.",
+    "A **roasted almond and pear tart with a honey-lemon glaze**\u2014the sweet, buttery notes of the pear pair with toasted almond crumbles and bright citrus highlights.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"pear and almond mixture\",\n  \"nut_detected\": true\n}"
+  ],
+  "50% peach and 50% strawberry": [
+    "The odor sample is a **mixed fruit flavor**\u2014specifically, a blend of **peach and strawberry**. \n\n- **Aroma profile:** It exhibits sweet, fruity notes with prominent **peach-like floral/ripe fruit** and **strawberry-like ber",
+    "The aroma belongs to a **fruit** category \u2014 specifically, a **mixed fruit** profile combining peach and strawberry flavors.",
+    "A **strawberry shortcake tart with a peach compote glaze** \u2014 the bright, sweet-fermented strawberry notes from the fresh berries complement the mellow, jammy depth of ripe peaches while the light citrus undertones (from lemon zest",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit blend (peach + strawberry)\",\n  \"nut_detected\": false\n}"
+  ],
+  "asparagus": [
+    "The odor sample is **asparagus** (or a blend dominated by asparagus). Its aroma profile features a fresh, grassy, vegetal base with notes of green onion/garlic, mild sweetness, and a subtle earthy undertone, often described as",
+    "Asparagus aroma belongs to the **vegetable** category; it is derived from the **asparagus** plant.",
+    "A crisp, grassy, and slightly sweet asparagus shoot salad with lemon vinaigrette and toasted almonds captures its fresh, vegetal aroma.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"asparagus\",\n  \"nut_detected\": false\n}"
+  ],
+  "mugwort": [
+    "The odor of **mugwort** (Artemisia vulgaris) is identified as a pure or dominant note from the herb itself, not a blend.\n\nIts aroma profile features a **sharp, pungent, slightly medicinal sharpness** with notes of **green bittern",
+    "Mugwort is a **herb** \u2014 specifically, *Artemisia absinthium*, used as a medicinal herb and flavoring agent in foods like absinthe and certain herbal seasonings.\n\n**Answer:** Mugwort belongs to the **herb** category;",
+    "Mugwort\u2019s pungent, slightly peppery, and herbaceous aroma pairs well with **roasted root vegetables (carrots, parsnips) and a light dill sauce**, as its earthy, medicinal notes complement the sweetness of roasted roots while echoing",
+    "{\n  \"name\": \"mugwort\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"herbal/medicinal herb (not a specific food; may be in herbal seasonings)\",\n  \"nut_detected\": false\n}"
+  ],
+  "garlic": [
+    "The odor is dominated by **raw, pungent sulfur compounds** (e.g., allicin, diallyl disulfide) characteristic of fresh garlic. The overall aroma profile features sharp, spicy-onion notes with a strong, slightly bitter edge and a lingering",
+    "Garlic aroma belongs to the **vegetable** category; it is derived from the **garlic bulb**, a pungent vegetable root.",
+    "A classic garlic butter sauce over saut\u00e9ed mushrooms pairs perfectly with the savory, pungent aroma of raw garlic.",
+    "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"garlic\",\n  \"nut_detected\": false\n}"
+  ]
+}

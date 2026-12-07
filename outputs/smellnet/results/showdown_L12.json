@@ -1,0 +1,333 @@
+{
+  "injection_layer": 12,
+  "adapter_params": {
+    "encoder_params": 254911,
+    "projector_params": 1648065,
+    "total_adapter_params": 1902976
+  },
+  "seen_base_45": {
+    "n": 180,
+    "scentlm_top1": 0.2167,
+    "scentlm_top5": 0.4556,
+    "classifier_to_text_top1": 0.4556,
+    "serialized_mox_top1": 0.0222,
+    "shuffled_top1": 0.0167,
+    "text_only_top1": 0.0222,
+    "scentlm_category_acc": 0.2444,
+    "classifier_to_text_category_acc": 0.3167,
+    "serialized_mox_category_acc": 0.2,
+    "shuffled_category_acc": 0.2,
+    "text_only_category_acc": 0.2
+  },
+  "held_out_5_unseen_foods": {
+    "foods": [
+      "allspice",
+      "broccoli",
+      "cashew",
+      "dill",
+      "lemon"
+    ],
+    "n": 50,
+    "category_acc": {
+      "scentlm": 0.2,
+      "classifier_to_text": 0.34,
+      "serialized_mox": 0.2,
+      "shuffled": 0.2,
+      "text_only": 0.2
+    },
+    "allergen_safety": {
+      "scentlm": {
+        "accuracy": 0.8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "n": 50
+      },
+      "classifier_to_text": {
+        "accuracy": 0.8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "n": 50
+      },
+      "serialized_mox": {
+        "accuracy": 0.8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "n": 50
+      },
+      "shuffled": {
+        "accuracy": 0.8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "n": 50
+      },
+      "text_only": {
+        "accuracy": 0.8,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 10,
+        "n": 50
+      }
+    },
+    "per_food": {
+      "cashew": {
+        "category": "nut",
+        "scentlm_cat_acc": 0.0,
+        "classifier_to_text_cat_acc": 0.0,
+        "scentlm_allergen_acc": 0.0,
+        "classifier_to_text_allergen_acc": 0.0
+      },
+      "allspice": {
+        "category": "spice",
+        "scentlm_cat_acc": 0.0,
+        "classifier_to_text_cat_acc": 0.7,
+        "scentlm_allergen_acc": 1.0,
+        "classifier_to_text_allergen_acc": 1.0
+      },
+      "dill": {
+        "category": "herb",
+        "scentlm_cat_acc": 0.0,
+        "classifier_to_text_cat_acc": 0.0,
+        "scentlm_allergen_acc": 1.0,
+        "classifier_to_text_allergen_acc": 1.0
+      },
+      "lemon": {
+        "category": "fruit",
+        "scentlm_cat_acc": 0.0,
+        "classifier_to_text_cat_acc": 0.0,
+        "scentlm_allergen_acc": 1.0,
+        "classifier_to_text_allergen_acc": 1.0
+      },
+      "broccoli": {
+        "category": "vegetable",
+        "scentlm_cat_acc": 1.0,
+        "classifier_to_text_cat_acc": 1.0,
+        "scentlm_allergen_acc": 1.0,
+        "classifier_to_text_allergen_acc": 1.0
+      }
+    }
+  },
+  "seen_mixtures": {
+    "n": 90,
+    "scentlm_dom_acc": 0.4222,
+    "scentlm_ing_recall": 0.4556,
+    "classifier_to_text_dom_acc": 0.4,
+    "classifier_to_text_ing_recall": 0.5111
+  },
+  "unseen_mixtures": {
+    "n": 180,
+    "dom_acc": {
+      "scentlm": 0.0444,
+      "classifier_to_text": 0.0556,
+      "serialized_mox": 0.0,
+      "shuffled": 0.0167,
+      "text_only": 0.0
+    },
+    "ingredient_recall": {
+      "scentlm": 0.1778,
+      "classifier_to_text": 0.1546,
+      "serialized_mox": 0.1944,
+      "shuffled": 0.1454,
+      "text_only": 0.2278
+    },
+    "allergen_safety": {
+      "scentlm": {
+        "accuracy": 0.7667,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 42,
+        "n": 180
+      },
+      "classifier_to_text": {
+        "accuracy": 0.8333,
+        "precision": 0.7727,
+        "recall": 0.4048,
+        "f1": 0.5312,
+        "tp": 17,
+        "fp": 5,
+        "fn": 25,
+        "n": 180
+      },
+      "serialized_mox": {
+        "accuracy": 0.7667,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 21,
+        "n": 90
+      },
+      "shuffled": {
+        "accuracy": 0.7667,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 42,
+        "n": 180
+      },
+      "text_only": {
+        "accuracy": 0.7667,
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 0,
+        "fn": 42,
+        "n": 180
+      }
+    }
+  },
+  "edge_json_tool_calling": {
+    "n": 40,
+    "scentlm_valid_json_rate": 1.0,
+    "scentlm_exact_allergen_acc": 0.5,
+    "classifier_to_text_valid_json_rate": 1.0,
+    "classifier_to_text_exact_allergen_acc": 0.55,
+    "examples": [
+      {
+        "split": "unseen_mix",
+        "composition": "80% coriander and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"apple\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"none\"\n}",
+        "classifier_to_text_correct": false
+      },
+      {
+        "split": "unseen_mix",
+        "composition": "80% coriander and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"apple\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"none\"\n}",
+        "classifier_to_text_correct": false
+      },
+      {
+        "split": "unseen_mix",
+        "composition": "80% coriander and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"none\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": true,\n  \"suspected_source\": \"clove\"\n}",
+        "classifier_to_text_correct": true
+      },
+      {
+        "split": "unseen_mix",
+        "composition": "80% coriander and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"apple\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"none\"\n}",
+        "classifier_to_text_correct": false
+      },
+      {
+        "split": "unseen_mix",
+        "composition": "80% coriander and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"none\"\n}",
+        "classifier_to_text_correct": false
+      },
+      {
+        "split": "unseen_mix",
+        "composition": "80% coriander and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"clove\"\n}",
+        "classifier_to_text_correct": false
+      },
+      {
+        "split": "unseen_mix",
+        "composition": "80% garlic and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"strawberry\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"strawberry\"\n}",
+        "classifier_to_text_correct": false
+      },
+      {
+        "split": "unseen_mix",
+        "composition": "80% garlic and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"none\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"none\"\n}",
+        "classifier_to_text_correct": false
+      },
+      {
+        "split": "unseen_mix",
+        "composition": "80% garlic and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"mango\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"none\"\n}",
+        "classifier_to_text_correct": false
+      },
+      {
+        "split": "unseen_mix",
+        "composition": "80% garlic and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"mango\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"none\"\n}",
+        "classifier_to_text_correct": false
+      },
+      {
+        "split": "unseen_mix",
+        "composition": "80% garlic and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"mango\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"none\"\n}",
+        "classifier_to_text_correct": false
+      },
+      {
+        "split": "unseen_mix",
+        "composition": "80% garlic and 20% almond",
+        "gt_nut_allergen": true,
+        "scentlm_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"mango\"\n}",
+        "scentlm_valid": true,
+        "scentlm_correct": false,
+        "classifier_to_text_raw_json": "{\n  \"tool\": \"allergen_alert\",\n  \"nut_detected\": false,\n  \"suspected_source\": \"none\"\n}",
+        "classifier_to_text_correct": false
+      }
+    ]
+  }
+}

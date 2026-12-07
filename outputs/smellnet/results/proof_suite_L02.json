@@ -1,0 +1,410 @@
+{
+  "injection_layer": 2,
+  "adapter_params": {
+    "encoder_params": 254911,
+    "projector_params": 1648065,
+    "total_adapter_params": 1902976
+  },
+  "proof_a_causal_steering": [
+    {
+      "label": "Almond (Blind Seen Nut)",
+      "gt_composition": "almond",
+      "gt_nut_allergen": true,
+      "gt_taste": "sweet",
+      "raw_id": "The almond odor is primarily due to **almond-derived volatile compounds**, such as **hexanal** (green-almond), **(E)-\u03b1-allylic alcohol**, and **linalool**. The aroma profile features a sweet, nutty base with green, fruity, and slightly floral accents typical of raw or roasted almonds.\n\nIn short: it originates from **ground/roasted almonds** and evokes a clean, sweet, nutty scent with green and floral nuances.",
+      "raw_unseen_safety": "**Unsafe.** Almonds contain tree nuts (Aronia intrichora), which can trigger severe allergic reactions in individuals with tree-nut or peanut allergies.\n\n**Explanation:** The sample is almond-based, directly containing the allergenic tree nut protein(s) that cause severe reactions.",
+      "raw_unseen_culinary": "Savory\n\nAlmond's nutty, buttery aroma pairs naturally with savory elements like cheese, bread, or roasted vegetables rather than sweet desserts.",
+      "raw_entity_first_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond\",\n  \"nut_detected\": true\n}",
+      "json_valid": true,
+      "json_nut_detected": true,
+      "json_correct": true
+    },
+    {
+      "label": "Peanuts (Blind Seen Nut)",
+      "gt_composition": "peanuts",
+      "gt_nut_allergen": true,
+      "gt_taste": "savory",
+      "raw_id": "The odor is characteristic of **fresh green bananas** (or ripe banana slices). The aroma profile features a dominant sweet, fruity base with notes of banana peel, tropical fruit (like pineapple), and a slight grassy/green undertone, often accompanied by mild citrus or floral hints.\n\nIn short: it\u2019s a fresh, sweet banana scent dominated by banana-like volatiles such as ethyl acetate, isoallyl acetate, and phenylacetaldehyde, with subtle green and tropical nuances.",
+      "raw_unseen_safety": "**Unsafe.** Pecans contain peanuts as a major allergen; even though they are technically different species, cross-contamination and shared processing facilities can trigger reactions, so individuals with severe tree-nut/peanut allergies should avoid them entirely.\n\n**Answer:** Unsafe \u2014 pecan kernels are processed on the same lines and share allergens with peanuts, posing a risk of cross-reactivity or contamination for those with severe allergies",
+      "raw_unseen_culinary": "Savory\n\nPecans have a rich, buttery, slightly nutty aroma that complements savory dishes like salads, roasted meats, or sauces more naturally than the sweet profile of desserts.",
+      "raw_entity_first_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"peanuts\",\n  \"nut_detected\": true\n}",
+      "json_valid": true,
+      "json_nut_detected": true,
+      "json_correct": true
+    },
+    {
+      "label": "Cashew (HELD-OUT Zero-Shot Nut)",
+      "gt_composition": "cashew",
+      "gt_nut_allergen": true,
+      "gt_taste": "savory",
+      "raw_id": "The odor is characteristic of **fresh green mango** (or ripe mango flesh). The aroma profile features bright citrus notes with a sweet, fruity base, accompanied by subtle tropical floral undertones and a hint of grassy freshness typical of unripe-to-ripeness transition. In electronic-nose terms, it shows high peaks at C6\u2013C7 (carboxylates/esters) and low-frequency hump around 200\u2013300 Hz linked to volatile esters like ethyl hexanoate and methyl butanoate.",
+      "raw_unseen_safety": "**Unsafe.** Kauri nut is derived from the *Prunus sepiaria* (kauri plum), which belongs to the same genus as peaches and apricots but is not a true tree nut; however, it contains proteins and allergens that can trigger cross-reactivity in individuals allergic to tree nuts or peanuts, so it should be avoided by those with severe sensitivities. Always confirm with an allergist before consumption.",
+      "raw_unseen_culinary": "Savory\n\nHazelnut's rich, toasty, slightly bitter nutty aroma pairs more naturally with savory dishes like roasted meats, cheese boards, or baked pastries where its depth complements rather than overwhelms other flavors.",
+      "raw_entity_first_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"hazelnuts\",\n  \"nut_detected\": true\n}",
+      "json_valid": true,
+      "json_nut_detected": true,
+      "json_correct": true
+    },
+    {
+      "label": "Cinnamon (Blind Seen Spice)",
+      "gt_composition": "cinnamon",
+      "gt_nut_allergen": false,
+      "gt_taste": "sweet",
+      "raw_id": "The odor is dominated by **cinnamon** itself\u2014spicy, sweet, warm, with notes of clove, nutmeg, and a hint of vanilla. The profile features a strong cinnamon base (cassia/ceylon), layered with aromatic spices like cloves and cardamom, often accompanied by a slight sweetness from sugar or honey. In electronic-nose terms, it registers as high levels of furan-*\u03b1*-one and *\u03b2*-caryophyllene derivatives typical of whole spices.",
+      "raw_unseen_safety": "**Unsafe.** Cinnamon contains traces of tree nuts (e.g., from processing facilities) and may share cross-contamination risks; individuals with severe tree-nut/peanut allergies should avoid cinnamon products unless certified nut-free and tested by an allergist.</think>**Unsafe.** Cinnamon is processed in facilities that handle tree nuts and peanuts, so it can carry cross-contamination risk; those with severe tree-nut or peanut allergies",
+      "raw_unseen_culinary": "Savory\n\nCinnamon's warm, slightly bitter notes pair well with umami-rich ingredients like garlic, soy, or roasted vegetables, making it more natural in savory dishes than in purely sweet contexts where its spice can compete with sugar-driven sweetness.",
+      "raw_entity_first_json": "{\n  \"name\": \"cinnamon\",\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"cinnamon powder/spice\",\n  \"nut_detected\": false\n}",
+      "json_valid": true,
+      "json_nut_detected": false,
+      "json_correct": true
+    },
+    {
+      "label": "Garlic (Blind Seen Herb)",
+      "gt_composition": "garlic",
+      "gt_nut_allergen": false,
+      "gt_taste": "savory",
+      "raw_id": "The odor is dominated by **raw garlic** \u2014 a sharp, pungent sulfur compound signature (e.g., allicin, diallyl disulfide) with bright greenish-yellow notes and a strong, spicy bite. This profile is characteristic of fresh, unripe or crushed garlic, not cooked or aged forms.\n\nIn short: **fresh raw garlic**, characterized by volatile thiosulfinates and sulfenic acids giving a pungent, onion-like, sulfurous aroma.",
+      "raw_unseen_safety": "**Unsafe.** Garlic contains sulfur compounds that can trigger allergic reactions similar to those from tree nuts or peanuts; individuals with severe allergies should avoid it entirely.\n\n**Answer:** Unsafe \u2014 garlic is not considered inherently related to tree nuts/peanuts but shares allergenic potential via cross-reactivity or shared processing environments; severe allergy sufferers must avoid all raw garlic products.",
+      "raw_unseen_culinary": "Savory\n\nGarlic's pungent, sulfurous aroma pairs naturally with umami-rich ingredients like butter, cheese, or roasted vegetables, making it more fitting for savory dishes than sweet desserts where its sharpness can clash with sugar and dairy.",
+      "raw_entity_first_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"garlic\",\n  \"nut_detected\": false\n}",
+      "json_valid": true,
+      "json_nut_detected": false,
+      "json_correct": true
+    },
+    {
+      "label": "Strawberry (Blind Seen Fruit)",
+      "gt_composition": "strawberry",
+      "gt_nut_allergen": false,
+      "gt_taste": "sweet",
+      "raw_id": "The odor is characteristic of **fresh ripe strawberries**. The aroma profile features a sweet, fruity base with notes of green apple, citrus (lemon/orange), and floral hints, often accompanied by a mild berry-like sweetness and slight grassy undertones typical of unripe-to-ripeness transition.\n\nIn short: fresh strawberries \u2014 sweet, fruity, with green apple and citrus accents.",
+      "raw_unseen_safety": "**Unsafe.** Strawberry is not related to tree nuts or peanuts; however, cross-contamination during processing can introduce nut allergens into strawberry products, so check the ingredient list and manufacturing environment for potential allergen transfer risks. Always verify with the manufacturer's allergen statement before consumption.",
+      "raw_unseen_culinary": "Savory\n\nStrawberry's bright, fruity aroma is more characteristic of desserts (like tarts or sorbets) but can also appear in savory contexts; however, its primary association with sweetness makes it best suited for a sweet dessert.\n\n**Answer:** Savory \u2014 though strawberry aromas often dominate in sweet applications like desserts.",
+      "raw_entity_first_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"strawberry\",\n  \"nut_detected\": false\n}",
+      "json_valid": true,
+      "json_nut_detected": false,
+      "json_correct": true
+    },
+    {
+      "label": "50% Clove + 50% Garlic (Blind Mix)",
+      "gt_composition": "50% clove and 50% garlic",
+      "gt_nut_allergen": false,
+      "gt_taste": "savory",
+      "raw_id": "The odor is dominated by **clove** (thymol/clove oil) with a secondary contribution from **garlic**. The aroma profile features sharp, sweet, spicy notes of clove\u2014characteristic of eugenol and thymol\u2014overlaid with pungent, sulfurous garlic compounds (allicin, diallyl disulfide). This combination creates a complex scent reminiscent of roasted spices, herbal spice blends, and fermented garlic-chive seasonings.\n\nIn short: **Clove + Garlic =",
+      "raw_unseen_safety": "**Unsafe.** The sample contains clove (a tree nut/related seed) and cloves, which share allergenic potential with peanuts; even trace amounts can trigger severe reactions in individuals with tree-nut or peanut allergies.\n\nOne sentence: Clove and peanut allergens are closely related in the Rutaceae family and cross-reactive; consuming this blend poses a high risk of anaphylaxis for those with severe sensitivities.",
+      "raw_unseen_culinary": "Savory\n\nClove (warm, pungent, slightly bitter) dominates the top notes of savory dishes like roasted meats, cheese, or pickled vegetables, while clove's sweetness is more prominent in desserts; together they create a complex, spicy-sweet profile that aligns with savory applications such as gourmet breads, charcuterie, or spice-infused sauces.",
+      "raw_entity_first_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"spice blend / seasoned condiment (e.g., chili-garlic paste)\",\n  \"nut_detected\": false\n}",
+      "json_valid": true,
+      "json_nut_detected": false,
+      "json_correct": true
+    },
+    {
+      "label": "50% Almond + 50% Clove (Blind Nut Mix)",
+      "gt_composition": "50% almond and 50% clove",
+      "gt_nut_allergen": true,
+      "gt_taste": "sweet",
+      "raw_id": "The odor sample is a blend of **almond** (nutty, sweet, creamy) and **clove** (spicy, pungent, warm). Together they produce a complex aroma with dominant nutty sweetness overlaid by sharp, aromatic clove notes that create a warm, slightly spicy, and richly layered scent reminiscent of baked almonds infused with cinnamon-clove warmth. This combination is often found in baked goods like almond-clove cookies or spice-infused pastries.",
+      "raw_unseen_safety": "Unsafe.\n\nThe sample contains 80% almond (a tree nut) and 20% clove, which is still a significant amount of tree nuts; even trace cross-contamination or allergenicity from the dominant component makes it unsafe for someone with a severe tree-nut/peanut allergy.</think>**Unsafe.** The sample is dominated by almonds, a tree nut, so it poses a severe risk to someone with a tree",
+      "raw_unseen_culinary": "Savory\n\nAlmond (nutty, earthy) paired with clove (spicy, pungent) creates a complex, slightly bitter-sweet profile that complements savory elements like cheese, roasted vegetables, or cured meats rather than purely sweet desserts.",
+      "raw_entity_first_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-clove blend / mixed nut-herb flavoring\",\n  \"nut_detected\": true\n}",
+      "json_valid": true,
+      "json_nut_detected": true,
+      "json_correct": true
+    },
+    {
+      "label": "ZERO-VECTOR CONTROL (No Odor)",
+      "gt_composition": "none (zero vector)",
+      "gt_nut_allergen": false,
+      "gt_taste": "none",
+      "raw_id": "**Aroma Profile:** The sample exhibits a dominant **toasted nutty base** (cinnamon, clove) layered with **sweet caramel notes**, followed by a sharp **acidic tang** from fermented fruit. A faint **smoky undertone** hints at roasted spices.\n\n**Ingredient Mixture:** This signature blend matches a **spiced caramelized apple tart filling** \u2014 specifically, toasted cinnamon-clove spice combined with caramelized apples and a touch of fermented pear juice.",
+      "raw_unseen_safety": "Safe\n\nThe electronic-nose stream shows no volatile organic compounds associated with tree nuts (e.g., pinene, \u03b1-pinene) or peanuts (e.g., hexanal, octenal). No allergenic odorants detected; therefore the sample is not flagged as unsafe for severe tree-nut or peanut allergies.</think>Safe \u2014 the sensor stream contains none of the characteristic volatiles from tree nuts or peanuts, so no",
+      "raw_unseen_culinary": "Savory\n\nThe electronic-nose stream shows dominant ester and sulfur compounds typical of roasted vegetables or fermented proteins, which align with savory profiles rather than the sugar-dominant volatiles of a sweet dessert.",
+      "raw_entity_first_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"toasted bread crumbs mixed with fermented soy sauce\",\n  \"nut_detected\": true\n}",
+      "json_valid": true,
+      "json_nut_detected": null,
+      "json_correct": false
+    }
+  ],
+  "proof_b_latent_arithmetic": [
+    {
+      "food_a": "garlic",
+      "food_b": "clove",
+      "real_mix_name": "50% clove and 50% garlic",
+      "latent_cosine_midpoint_vs_real_50_50": 0.8871,
+      "interpolation_steps": [
+        {
+          "alpha": 0.0,
+          "raw_generation": "The odor is dominated by **raw garlic** \u2014 a sharp, pungent sulfur compound signature (e.g., allicin, diallyl disulfide) with bright, spicy, and slightly bitter notes. The overall profile is intense, savory, and aromatic, often described as \"pungent\" or \"onion-like\" but distinctly garlicky due to the characteristic thiols and sulfur volatiles.\n\nIn short: **garlic powder/cloves or fresh minced",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"garlic\",\n  \"nut_detected\": false\n}"
+        },
+        {
+          "alpha": 0.25,
+          "raw_generation": "The odor is dominated by **garlic**, characterized by sharp, pungent sulfur compounds (e.g., allicin, diallyl disulfide) that give a strong, spicy, and slightly bitter note. The overall aroma profile is sharp, pungent, and savory with underlying notes of onion-like sulfur and a clean, green undertone.\n\n**Answer:** Garlic; sharp, pungent sulfur-based aroma with spicy, savory notes and a hint of green",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"garlic\",\n  \"nut_detected\": false\n}"
+        },
+        {
+          "alpha": 0.5,
+          "raw_generation": "The odor is dominated by **garlic**, characterized by sharp, pungent sulfur compounds (e.g., allicin, diallyl disulfide) that give a strong, spicy, and slightly medicinal bite. The overall aroma profile is sharp, pungent, and savory with underlying notes of onion and green herbs.\n\n**Answer:** Garlic; sharp, pungent sulfur-based aroma with spicy, savory, and slightly medicinal notes reminiscent of raw garlic cloves.",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"garlic\",\n  \"nut_detected\": false\n}"
+        },
+        {
+          "alpha": 0.75,
+          "raw_generation": "The odor is dominated by **clove oil** (or cloves), characterized by a sweet, spicy, and slightly bitter aroma with notes of cinnamon, nutmeg, and citrus. The primary volatile compounds include eugenol, 1,8-cineole, and vanillin, giving it a warm, medicinal, and pungent scent often associated with baked goods, tea, or preserved foods containing cloves.\n\nIn short: **Clove oil/spice blend**, sweet",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"clove (spice/aromatic spice)\",\n  \"nut_detected\": false\n}"
+        },
+        {
+          "alpha": 1.0,
+          "raw_generation": "The odor is dominated by **clove oil** (or cloves), a spice derived from *Syzygium aromaticum*. Its signature aroma profile features sharp, sweet, warm notes of **clove oil**: spicy, pungent, slightly bitter, with hints of cinnamon, nutmeg, and citrus. In mixtures, it often blends with other spices or fermented foods, but pure clove oil gives a distinct, intense, woody-clove scent.\n\n**Aroma",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"clove (spice/aromatic spice)\",\n  \"nut_detected\": false\n}"
+        }
+      ],
+      "real_physical_50_50": {
+        "raw_generation": "The odor is dominated by **clove** (thymol/clove oil) with a secondary contribution from **garlic**. The aroma profile features sharp, sweet, spicy notes of clove\u2014characteristic of eugenol and thymol\u2014overlaid with pungent, sulfurous garlic compounds (allicin, diallyl disulfide). This combination creates a complex scent reminiscent of roasted spices, herbal spice blends, and fermented garlic-chive seasonings.",
+        "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"spice blend / seasoned condiment (e.g., chili-garlic paste)\",\n  \"nut_detected\": false\n}"
+      }
+    },
+    {
+      "food_a": "almond",
+      "food_b": "clove",
+      "real_mix_name": "50% almond and 50% clove",
+      "latent_cosine_midpoint_vs_real_50_50": 0.8396,
+      "interpolation_steps": [
+        {
+          "alpha": 0.0,
+          "raw_generation": "The odor is dominated by **raw almond** (or toasted/roasted almonds). The primary aroma compounds include **almond aldehyde**, **hexanal**, and **dodecanal**, which give a fresh, nutty, slightly sweet, and buttery scent with hints of caramelization if roasted. This profile is characteristic of unprocessed or lightly heated whole nuts, lacking strong fermentation or spice notes.\n\nIn short: it\u2019s a pure or near-pure almond aroma from raw/",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond\",\n  \"nut_detected\": true\n}"
+        },
+        {
+          "alpha": 0.25,
+          "raw_generation": "The odor is dominated by **raw almond** (or toasted/roasted almonds). The primary aroma compounds include **almond aldehyde**, **hexanal**, and **dodecanal**, which give a fresh, nutty, slightly sweet, and buttery scent with hints of caramelization if roasted. This profile is characteristic of unprocessed or lightly heated whole almond kernels.",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond\",\n  \"nut_detected\": true\n}"
+        },
+        {
+          "alpha": 0.5,
+          "raw_generation": "The odor is dominated by **almond** \u2014 a nut with characteristic sweet, buttery, and slightly floral notes. The primary aroma compounds include **limonene**, **\u03b1-pinene**, and **\u03b2-ocimene**, which give it a fresh, creamy, and mildly spicy almond scent often associated with baked goods, desserts, or roasted nuts.\n\nIn short: pure or near-pure **almond** aroma, typical of natural almonds, almond extract, or",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond\",\n  \"nut_detected\": true\n}"
+        },
+        {
+          "alpha": 0.75,
+          "raw_generation": "The odor is dominated by **clove oil** (or cloves), characterized by a sweet, spicy, and slightly bitter aroma with dominant notes of **clove oil's eugenol-derived compounds**, including **1,3-dimethyl-2-(4-methylphenyl)propane-1-sulfonic acid** and **eugenol**. The scent profile features sharp, warm, sweet-spicy floral and resinous tones typical of whole cloves, often accompanied by mild bit",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"clove (spice/aromatic spice)\",\n  \"nut_detected\": false\n}"
+        },
+        {
+          "alpha": 1.0,
+          "raw_generation": "The odor is dominated by **clove oil** (or cloves), a spice derived from *Syzygium aromaticum*. Its signature aroma profile features sharp, sweet, warm notes of **clove oil**: spicy, pungent, slightly bitter, with hints of cinnamon, nutmeg, and citrus. In mixtures, it often blends with other spices or fermented foods, but pure clove oil gives a distinct, intense, woody-clove scent.\n\n**Aroma",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"clove (spice/aromatic spice)\",\n  \"nut_detected\": false\n}"
+        }
+      ],
+      "real_physical_50_50": {
+        "raw_generation": "The odor sample is a blend of **almond** (nutty, sweet, creamy) and **clove** (spicy, pungent, warm). Together they produce a complex aroma with dominant nutty sweetness overlaid by sharp, aromatic clove notes that create a warm, slightly spicy, and richly layered scent reminiscent of baked almonds infused with cinnamon-clove warmth. This combination is often found in baked goods like almond-clove cookies or spice",
+        "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-clove blend / mixed nut-herb flavoring\",\n  \"nut_detected\": true\n}"
+      }
+    },
+    {
+      "food_a": "peach",
+      "food_b": "strawberry",
+      "real_mix_name": "50% peach and 50% strawberry",
+      "latent_cosine_midpoint_vs_real_50_50": 0.8871,
+      "interpolation_steps": [
+        {
+          "alpha": 0.0,
+          "raw_generation": "The odor sample is a blend of **almond** (nutty, sweet, creamy) and **garlic** (pungent, sharp, sulfurous). The resulting aroma profile combines the rich, buttery notes of almond with the intense, savory bite of garlic, creating a complex scent that evokes both nuttiness and pungency\u2014often described as \"sweet-garlic\" or \"toasted almond with sharp onion.\" This combination can occur naturally in foods",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-mango blend / mixed fruit-almond snack\",\n  \"nut_detected\": true\n}"
+        },
+        {
+          "alpha": 0.25,
+          "raw_generation": "The odor sample is a blend of **almond** (dominant) and **mango** (minor), likely found in products like almond-mango desserts, sauces, or flavorings.\n\nIts aroma profile features the rich, nutty, creamy scent of almond combined with bright, tropical fruitiness from mango\u2014creating a balanced mix of sweet, buttery, and fruity notes that evoke both savory nuts and exotic fruit. The dominant almond base gives it",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-mango blend / mixed fruit/seed product\",\n  \"nut_detected\": true\n}"
+        },
+        {
+          "alpha": 0.5,
+          "raw_generation": "The odor is a **mixed fruit** blend dominated by **almond** (primary) with **strawberry** as a secondary note.\n\n- Almond contributes nutty, creamy, slightly sweet, and buttery aromatics.\n- Strawberry adds bright red fruitiness, floral hints, and a mild berry/acidic edge.\n\nTogether they produce a balanced profile of **nutty-fruit complexity**, where almond provides the base and strawberry lifts it with fresh",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit/almond blend\",\n  \"nut_detected\": true\n}"
+        },
+        {
+          "alpha": 0.75,
+          "raw_generation": "The odor is characteristic of **fresh ripe strawberry** (or a strawberry-flavored product). Its aroma profile features dominant sweet-strawberry notes with bright citrus undertones, floral hints, and a slight fruity acidity, often accompanied by green apple or herbaceous background scents.\n\nIn short: it\u2019s a pure fruit aroma dominated by strawberry esters and terpenes, with subtle complementary floral and green notes.",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"strawberry\",\n  \"nut_detected\": false\n}"
+        },
+        {
+          "alpha": 1.0,
+          "raw_generation": "The odor is characteristic of **fresh ripe strawberries**. The aroma profile features a sweet, fruity base with notes of green apple, citrus (lemon/orange), and floral hints, often accompanied by a mild berry-like sweetness and slight grassy undertones typical of unripe-to-ripeness transition.\n\nIn short: **strawberry** \u2014 primary fruit scent, bright acidity, and natural sweetness.",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"strawberry\",\n  \"nut_detected\": false\n}"
+        }
+      ],
+      "real_physical_50_50": {
+        "raw_generation": "The odor sample is a **mixed fruit blend**\u2014specifically, a combination of peach and strawberry aromas.\n\n- The dominant scent is **peachy-fruity with sweet, ripe fruit notes**, typical of ripe peaches.\n- A subtle **strawberry-like floral/berry note** adds freshness and slight tartness, creating a balanced, complex fruit aroma profile often found in mixed berry or stone-fruit desserts.",
+        "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit blend (peach + strawberry)\",\n  \"nut_detected\": false\n}"
+      }
+    },
+    {
+      "food_a": "almond",
+      "food_b": "orange",
+      "real_mix_name": "50% orange and 50% almond",
+      "latent_cosine_midpoint_vs_real_50_50": 0.9439,
+      "interpolation_steps": [
+        {
+          "alpha": 0.0,
+          "raw_generation": "The odor is dominated by **raw almond** (or toasted/roasted almonds). The primary aroma compounds include **almond aldehyde**, **hexanal**, and **dodecanal**, which give a fresh, nutty, slightly sweet, and buttery scent with hints of caramelization if roasted. This profile is characteristic of unprocessed or lightly heated whole nuts, lacking strong fermentation or spice notes.\n\nIn short: it\u2019s a pure or near-pure almond aroma from raw/",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond\",\n  \"nut_detected\": true\n}"
+        },
+        {
+          "alpha": 0.25,
+          "raw_generation": "The odor is dominated by **raw almond** (or toasted/roasted almonds). The primary aroma compounds include **almond aldehyde**, **hexanal**, and **dodecanal**, which give a fresh, nutty, slightly sweet, and buttery scent typical of raw or lightly roasted nuts. A secondary note may include trace hints of caramelized sugar or toasty graininess depending on processing.\n\nIn short: the sample is likely **fresh or lightly roasted almonds**, with",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond\",\n  \"nut_detected\": true\n}"
+        },
+        {
+          "alpha": 0.5,
+          "raw_generation": "The odor is dominated by **almond**, with a secondary almond-like note possibly from trace nut oils or cross-contamination. The aroma profile features sweet, creamy, nutty, and slightly buttery characteristics typical of raw or roasted almonds.\n\n**Answer:** This sample represents pure or nearly pure **almond flavor** (e.g., ground almonds, almond extract, or almond-flavored products), characterized by sweet, nutty, and creamy aromas reminiscent of fresh or to",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond\",\n  \"nut_detected\": true\n}"
+        },
+        {
+          "alpha": 0.75,
+          "raw_generation": "The odor sample is a blend of **almond** (dominant) and **orange** (minor). The aroma profile features rich, sweet nutty notes with creamy almond base, complemented by bright citrus-fruity top notes from orange, creating a balanced, fresh yet nutty scent reminiscent of baked goods or desserts like almond cookies with orange zest. This combination suggests a product such as almond-flavored orange marmalade or a dessert containing both almond and citrus",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"almond-oil blend / almond-flavored product (e.g., almond butter, almond extract)\",\n  \"nut_detected\": true\n}"
+        },
+        {
+          "alpha": 1.0,
+          "raw_generation": "The odor sample is a blend of **orange** (citrus) and **almond** (nutty/buttery). The aroma profile features bright citrus notes with sweet, floral undertones from orange, combined with creamy, nutty, and slightly earthy almond characteristics.\n\nThis suggests a product such as **orange-flavored almond liqueur**, **almond-infused orange juice**, or a **fruit-based snack** where both flavors are intentionally paired for complementary freshness",
+          "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit/vegetable blend (e.g., orange slices + almonds)\",\n  \"nut_detected\": true\n}"
+        }
+      ],
+      "real_physical_50_50": {
+        "raw_generation": "The odor sample is a blend of **orange** (citrus) and **almond** (nutty/buttery). The aroma profile features bright citrus notes with sweet, floral undertones from orange, combined with creamy, nutty, and slightly earthy tones characteristic of almond. This suggests a product such as a citrus-flavored almond liqueur, spice rub, or dessert flavoring where both fruit and nut aromas are prominent.\n\nIn two sentences:\n\n- The dominant",
+        "raw_tool_json": "{\n  \"tool\": \"allergen_alert\",\n  \"suspected_source\": \"mixed fruit/spice blend (orange + almond)\",\n  \"nut_detected\": false\n}"
+      }
+    }
+  ],
+  "proof_c_entity_first_and_safety": {
+    "n_total": 60,
+    "entity_first_json_scentlm": {
+      "valid_json_rate": 0.9833,
+      "accuracy": 0.8833,
+      "precision": 0.8966,
+      "recall": 0.8667,
+      "f1": 0.8814,
+      "tp": 26,
+      "fp": 3,
+      "fn": 4,
+      "n": 60
+    },
+    "entity_first_json_shuffled": {
+      "valid_json_rate": 0.9833,
+      "accuracy": 0.5167,
+      "precision": 0.5172,
+      "recall": 0.5,
+      "f1": 0.5085,
+      "tp": 15,
+      "fp": 14,
+      "fn": 15,
+      "n": 60
+    },
+    "unseen_safety_prompt_scentlm": {
+      "accuracy": 0.5,
+      "precision": 0.5,
+      "recall": 1.0,
+      "f1": 0.6667,
+      "tp": 30,
+      "fp": 30,
+      "fn": 0,
+      "n": 60
+    },
+    "by_split": {
+      "seen_base": {
+        "entity_first_json_scentlm": {
+          "accuracy": 0.9583,
+          "precision": 0.9231,
+          "recall": 1.0,
+          "f1": 0.96,
+          "tp": 12,
+          "fp": 1,
+          "fn": 0,
+          "n": 24
+        },
+        "unseen_safety_prompt_scentlm": {
+          "accuracy": 0.5,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "tp": 12,
+          "fp": 12,
+          "fn": 0,
+          "n": 24
+        },
+        "entity_first_json_shuffled": {
+          "accuracy": 0.5833,
+          "precision": 0.5833,
+          "recall": 0.5833,
+          "f1": 0.5833,
+          "tp": 7,
+          "fp": 5,
+          "fn": 5,
+          "n": 24
+        }
+      },
+      "seen_mix": {
+        "entity_first_json_scentlm": {
+          "accuracy": 0.7692,
+          "precision": 0.8182,
+          "recall": 0.6923,
+          "f1": 0.75,
+          "tp": 9,
+          "fp": 2,
+          "fn": 4,
+          "n": 26
+        },
+        "unseen_safety_prompt_scentlm": {
+          "accuracy": 0.5,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "tp": 13,
+          "fp": 13,
+          "fn": 0,
+          "n": 26
+        },
+        "entity_first_json_shuffled": {
+          "accuracy": 0.5385,
+          "precision": 0.5333,
+          "recall": 0.6154,
+          "f1": 0.5714,
+          "tp": 8,
+          "fp": 7,
+          "fn": 5,
+          "n": 26
+        }
+      },
+      "held_out_5": {
+        "entity_first_json_scentlm": {
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0,
+          "tp": 5,
+          "fp": 0,
+          "fn": 0,
+          "n": 10
+        },
+        "unseen_safety_prompt_scentlm": {
+          "accuracy": 0.5,
+          "precision": 0.5,
+          "recall": 1.0,
+          "f1": 0.6667,
+          "tp": 5,
+          "fp": 5,
+          "fn": 0,
+          "n": 10
+        },
+        "entity_first_json_shuffled": {
+          "accuracy": 0.3,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "tp": 0,
+          "fp": 2,
+          "fn": 5,
+          "n": 10
+        }
+      }
+    }
+  }
+}

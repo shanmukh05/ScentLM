@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Generate clean, minimal, publication-grade SVG + 2x PNG blog diagrams in docs/diagrams/."""
+"""Generate clean, minimal, publication-grade SVG + 2x PNG blog diagrams for ScentLM 2.0 (SmellNet)."""
 
 from __future__ import annotations
 
@@ -19,20 +19,13 @@ LFM3_TYPES = [
 
 
 def diagram_01_pipeline() -> tuple[str, int, int]:
+    """Clean 4-step end-to-end ScentLM 2.0 pipeline (1.90M adapter + GC-MS + Frozen LFM3-1.7B)."""
     W, H = 1280, 500
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
   <defs>
     <linearGradient id="bg1" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F8FAFC"/>
       <stop offset="100%" stop-color="#F1F5F9"/>
-    </linearGradient>
-    <linearGradient id="gEmerald" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#10B981"/>
-      <stop offset="100%" stop-color="#059669"/>
-    </linearGradient>
-    <linearGradient id="gBlue" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#38BDF8"/>
-      <stop offset="100%" stop-color="#2563EB"/>
     </linearGradient>
     <linearGradient id="gAmber" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F59E0B"/>
@@ -49,269 +42,211 @@ def diagram_01_pipeline() -> tuple[str, int, int]:
     </marker>
   </defs>
 
-  <!-- Canvas -->
   <rect width="{W}" height="{H}" rx="20" fill="url(#bg1)"/>
 
-  <!-- Clean Title -->
-  <text x="52" y="54" font-family="{FONT}" font-size="25" font-weight="800" fill="#0F172A">Scent Transfer: Teaching a Frozen LLM to Smell</text>
-  <text x="52" y="80" font-family="{FONT}" font-size="14" fill="#64748B">Raw 32-channel electronic-nose signals injected directly into an intermediate layer of LiquidAI/LFM3-1.7B</text>
+  <!-- Title -->
+  <text x="52" y="54" font-family="{FONT}" font-size="25" font-weight="800" fill="#0F172A">ScentLM 2.0: Chemistry-Grounded Scent Transfer into Frozen LFM3-1.7B</text>
+  <text x="52" y="80" font-family="{FONT}" font-size="14" fill="#64748B">Raw 4-channel SmellNet MOX streams aligned to GC-MS molecular space and injected via a 1.90M-param adapter (0.11% of LLM)</text>
 
-  <!-- STEP 1: Raw E-Nose -->
+  <!-- STEP 1: Raw MOX -->
   <g filter="url(#shadow)">
-    <rect x="52" y="122" width="248" height="295" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="52" y="120" width="248" height="304" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
   </g>
-  <rect x="72" y="142" width="76" height="24" rx="12" fill="#E0F2FE"/>
-  <text x="110" y="158" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#0369A1">STEP 1</text>
-  <text x="72" y="196" font-family="{FONT}" font-size="19" font-weight="700" fill="#0F172A">Raw E-Nose Sniff</text>
-  <text x="72" y="218" font-family="{FONT}" font-size="12.5" fill="#64748B">Cyranose 320 · 32 polymer sensors</text>
+  <rect x="72" y="140" width="76" height="24" rx="12" fill="#E0F2FE"/>
+  <text x="110" y="156" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#0369A1">STEP 1</text>
+  <text x="72" y="194" font-family="{FONT}" font-size="19" font-weight="700" fill="#0F172A">Raw MOX E-Nose</text>
+  <text x="72" y="216" font-family="{FONT}" font-size="12.5" fill="#64748B">SmellNet · 4 shared gas channels</text>
 
-  <!-- Stylized Mini Waveform Visual -->
-  <rect x="72" y="238" width="208" height="102" rx="12" fill="#0F172A"/>
-  <line x1="126" y1="246" x2="126" y2="332" stroke="#38BDF8" stroke-width="1.2" stroke-dasharray="4 3" opacity="0.7"/>
-  <text x="82" y="256" font-family="{MONO}" font-size="9" fill="#94A3B8">BASE</text>
-  <text x="134" y="256" font-family="{MONO}" font-size="9" fill="#38BDF8">ACTIVE SNIFF</text>
-  <path d="M 80 302 L 122 301 C 142 300 155 262 182 268 C 208 274 235 280 270 282" fill="none" stroke="#34D399" stroke-width="2.6" stroke-linecap="round"/>
-  <path d="M 80 306 L 122 305 C 146 304 162 282 192 288 C 222 294 245 292 270 295" fill="none" stroke="#38BDF8" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
-  <path d="M 80 310 L 122 311 C 145 312 164 326 196 320 C 224 314 246 312 270 310" fill="none" stroke="#FBBF24" stroke-width="2.0" stroke-linecap="round" opacity="0.85"/>
-  <path d="M 80 298 L 122 299 C 144 297 166 274 195 278 C 224 282 246 286 270 288" fill="none" stroke="#A78BFA" stroke-width="1.8" stroke-linecap="round" opacity="0.75"/>
+  <rect x="72" y="236" width="208" height="104" rx="12" fill="#0F172A"/>
+  <text x="84" y="256" font-family="{MONO}" font-size="9.5" fill="#38BDF8">NO2</text>
+  <text x="122" y="256" font-family="{MONO}" font-size="9.5" fill="#FBBF24">C2H5OH</text>
+  <text x="180" y="256" font-family="{MONO}" font-size="9.5" fill="#34D399">VOC</text>
+  <text x="218" y="256" font-family="{MONO}" font-size="9.5" fill="#F87171">CO</text>
+  <path d="M 82 314 C 110 310 135 270 175 276 C 210 282 240 278 270 272" fill="none" stroke="#38BDF8" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 82 320 C 118 318 148 286 184 292 C 218 298 242 290 270 286" fill="none" stroke="#FBBF24" stroke-width="2.2" stroke-linecap="round"/>
+  <path d="M 82 308 C 112 296 144 266 180 268 C 216 270 245 264 270 262" fill="none" stroke="#34D399" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 82 324 C 122 322 155 304 190 306 C 224 308 248 298 270 296" fill="none" stroke="#F87171" stroke-width="2.0" stroke-linecap="round"/>
 
-  <text x="72" y="368" font-family="{MONO}" font-size="11.5" font-weight="600" fill="#334155">Dual-View Signal</text>
-  <text x="72" y="388" font-family="{FONT}" font-size="12" fill="#64748B">Raw absolute + ΔR/R₀ + Δt</text>
+  <text x="72" y="368" font-family="{MONO}" font-size="11.5" font-weight="600" fill="#334155">64 × 12 Temporal Window</text>
+  <text x="72" y="388" font-family="{FONT}" font-size="12" fill="#64748B">4 raw + 4 local dev + 4 Δt</text>
+  <text x="72" y="406" font-family="{FONT}" font-size="11.5" fill="#94A3B8">50 foods · 53 seen · 30 unseen mixes</text>
 
-  <!-- STEP 2: Trainable Adapter -->
+  <!-- STEP 2: Ultra-Compact 1.90M Adapter -->
   <g filter="url(#shadow)">
-    <rect x="358" y="122" width="256" height="295" rx="18" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+    <rect x="356" y="120" width="260" height="304" rx="18" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
   </g>
-  <rect x="378" y="142" width="128" height="24" rx="12" fill="#D1FAE5"/>
-  <text x="442" y="158" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#047857">STEP 2 · TRAINABLE</text>
-  <text x="378" y="196" font-family="{FONT}" font-size="19" font-weight="700" fill="#0F172A">Olfactory Adapter</text>
-  <text x="378" y="218" font-family="{FONT}" font-size="12.5" fill="#64748B">Only ~13M params (~0.75% of LLM)</text>
+  <rect x="376" y="140" width="136" height="24" rx="12" fill="#D1FAE5"/>
+  <text x="444" y="156" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#047857">STEP 2 · TRAINABLE</text>
+  <text x="376" y="194" font-family="{FONT}" font-size="19" font-weight="700" fill="#0F172A">1.90M Scent Adapter</text>
+  <text x="376" y="216" font-family="{FONT}" font-size="12.5" fill="#64748B">Only 0.11% of LFM3 (~6.8× smaller)</text>
 
-  <rect x="378" y="238" width="216" height="62" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.2"/>
-  <text x="394" y="264" font-family="{FONT}" font-size="13.5" font-weight="700" fill="#065F46">Stage 1 · Temporal Encoder</text>
-  <text x="394" y="284" font-family="{FONT}" font-size="11.5" fill="#047857">Multi-scale 1D-CNN + BiGRU</text>
+  <rect x="376" y="236" width="220" height="72" rx="12" fill="#ECFDF5" stroke="#A7F3D0" stroke-width="1.3"/>
+  <text x="392" y="261" font-family="{FONT}" font-size="13.5" font-weight="700" fill="#065F46">Stage 1 · GC-MS Encoder</text>
+  <text x="392" y="280" font-family="{FONT}" font-size="11.5" fill="#047857">0.25M CNN+BiGRU → 48-d GC-MS</text>
+  <text x="392" y="297" font-family="{MONO}" font-size="10.5" fill="#059669">base + ratio-weighted mixtures</text>
 
-  <line x1="486" y1="300" x2="486" y2="322" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
+  <line x1="486" y1="308" x2="486" y2="328" stroke="#059669" stroke-width="2.2" marker-end="url(#arrowSlate)"/>
 
-  <rect x="378" y="326" width="216" height="68" rx="12" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1.5"/>
-  <text x="394" y="352" font-family="{FONT}" font-size="13.5" font-weight="700" fill="#92400E">Stage 2 · Perceiver Projector</text>
-  <text x="394" y="372" font-family="{FONT}" font-size="11.5" fill="#B45309">Cross-Attn → 16 odor vectors</text>
+  <rect x="376" y="332" width="220" height="72" rx="12" fill="#FEF3C7" stroke="#FCD34D" stroke-width="1.5"/>
+  <text x="392" y="357" font-family="{FONT}" font-size="13.5" font-weight="700" fill="#92400E">Stage 2 · Compact Perceiver</text>
+  <text x="392" y="376" font-family="{FONT}" font-size="11.5" fill="#B45309">1.65M · Cross-Attn (MOX + GC-MS)</text>
+  <text x="392" y="393" font-family="{MONO}" font-size="10.5" fill="#D97706">→ K = 8 odor slots (d = 2048)</text>
 
   <!-- STEP 3: Frozen LFM3-1.7B -->
   <g filter="url(#shadow)">
-    <rect x="676" y="122" width="256" height="295" rx="18" fill="#0F172A" stroke="#334155" stroke-width="2"/>
+    <rect x="676" y="120" width="256" height="304" rx="18" fill="#0F172A" stroke="#334155" stroke-width="2"/>
   </g>
-  <rect x="696" y="142" width="128" height="24" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
-  <text x="760" y="158" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#38BDF8">STEP 3 · FROZEN</text>
-  <text x="696" y="196" font-family="{FONT}" font-size="19" font-weight="700" fill="#F8FAFC">LFM3-1.7B</text>
-  <text x="696" y="218" font-family="{FONT}" font-size="12.5" fill="#94A3B8">100% frozen · 24 tri-hybrid layers</text>
+  <rect x="696" y="140" width="128" height="24" rx="12" fill="#1E293B" stroke="#38BDF8" stroke-width="1"/>
+  <text x="760" y="156" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#38BDF8">STEP 3 · FROZEN</text>
+  <text x="696" y="194" font-family="{FONT}" font-size="19" font-weight="700" fill="#F8FAFC">LFM3-1.7B</text>
+  <text x="696" y="216" font-family="{FONT}" font-size="12.5" fill="#94A3B8">100% frozen · 24 tri-hybrid layers</text>
 
-  <!-- Mini Layer Stack inside LFM3 card -->
-  <rect x="696" y="238" width="216" height="44" rx="10" fill="#1E293B" stroke="#475569"/>
-  <text x="804" y="264" text-anchor="middle" font-family="{MONO}" font-size="12" fill="#CBD5E1">Layers 0 … L−1  (Text)</text>
+  <rect x="696" y="236" width="216" height="44" rx="10" fill="#1E293B" stroke="#475569"/>
+  <text x="804" y="262" text-anchor="middle" font-family="{MONO}" font-size="12" fill="#CBD5E1">Layers 0 … L−1  (Text)</text>
 
-  <rect x="696" y="294" width="216" height="46" rx="10" fill="url(#gAmber)"/>
-  <text x="804" y="315" text-anchor="middle" font-family="{MONO}" font-size="12" font-weight="800" fill="#0F172A">HOOK @ LAYER L</text>
-  <text x="804" y="331" text-anchor="middle" font-family="{FONT}" font-size="10.5" font-weight="600" fill="#451A03">Injects 16 odor hidden states</text>
+  <rect x="696" y="294" width="216" height="50" rx="10" fill="url(#gAmber)"/>
+  <text x="804" y="316" text-anchor="middle" font-family="{MONO}" font-size="12" font-weight="800" fill="#0F172A">PRE-HOOK @ LAYER L</text>
+  <text x="804" y="334" text-anchor="middle" font-family="{FONT}" font-size="10.5" font-weight="600" fill="#451A03">Injects 8 RMS-matched odor vectors</text>
 
-  <rect x="696" y="352" width="216" height="44" rx="10" fill="#1D4ED8" fill-opacity="0.35" stroke="#38BDF8" stroke-width="1.4"/>
-  <text x="804" y="378" text-anchor="middle" font-family="{MONO}" font-size="12" font-weight="600" fill="#E0F2FE">Layers L … 23  (Fusion)</text>
+  <rect x="696" y="358" width="216" height="46" rx="10" fill="#1D4ED8" fill-opacity="0.35" stroke="#38BDF8" stroke-width="1.4"/>
+  <text x="804" y="385" text-anchor="middle" font-family="{MONO}" font-size="12" font-weight="600" fill="#E0F2FE">Layers L … 23  (Reasoning)</text>
 
-  <!-- STEP 4: Semantic Reasoning -->
+  <!-- STEP 4: Zero-Shot Capabilities -->
   <g filter="url(#shadow)">
-    <rect x="990" y="122" width="238" height="295" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+    <rect x="990" y="120" width="238" height="304" rx="18" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
   </g>
-  <rect x="1010" y="142" width="84" height="24" rx="12" fill="#EDE9FE"/>
-  <text x="1052" y="158" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#6D28D9">STEP 4</text>
-  <text x="1010" y="196" font-family="{FONT}" font-size="19" font-weight="700" fill="#0F172A">Smell Reasoning</text>
-  <text x="1010" y="218" font-family="{FONT}" font-size="12.5" fill="#64748B">No discrete label bottleneck</text>
+  <rect x="1010" y="140" width="106" height="24" rx="12" fill="#EDE9FE"/>
+  <text x="1063" y="156" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#6D28D9">ZERO-SHOT</text>
+  <text x="1010" y="194" font-family="{FONT}" font-size="19" font-weight="700" fill="#0F172A">Olfactory Output</text>
+  <text x="1010" y="216" font-family="{FONT}" font-size="12.5" fill="#64748B">Unseen mixes &amp; held-out foods</text>
 
-  <rect x="1010" y="238" width="198" height="68" rx="12" fill="#F8FAFC" stroke="#E2E8F0"/>
-  <text x="1024" y="260" font-family="{MONO}" font-size="10" font-weight="700" fill="#0284C7">SUPERVISED BENCHMARKS</text>
-  <text x="1024" y="280" font-family="{FONT}" font-size="12.5" font-weight="600" fill="#0F172A">Scene · Material · Object</text>
-  <text x="1024" y="296" font-family="{FONT}" font-size="11" fill="#64748B">Matches NY Smells COIP</text>
+  <rect x="1010" y="236" width="198" height="44" rx="10" fill="#FEF2F2" stroke="#FECACA"/>
+  <text x="1024" y="256" font-family="{FONT}" font-size="12" font-weight="700" fill="#991B1B">Tree-Nut Allergen Safety</text>
+  <text x="1024" y="272" font-family="{FONT}" font-size="10.5" fill="#B91C1C">20% almond · unseen cashew</text>
 
-  <rect x="1010" y="320" width="198" height="76" rx="12" fill="#F5F3FF" stroke="#C4B5FD" stroke-width="1.4"/>
-  <text x="1024" y="342" font-family="{MONO}" font-size="10" font-weight="700" fill="#7C3AED">ZERO-SHOT TRANSFER</text>
-  <text x="1024" y="362" font-family="{FONT}" font-size="12.5" font-weight="600" fill="#1E1B4B">Indoors? Biotic? Mixture?</text>
-  <text x="1024" y="380" font-family="{FONT}" font-size="11" fill="#6D28D9">Never seen in training!</text>
+  <rect x="1010" y="292" width="198" height="44" rx="10" fill="#F0FDF4" stroke="#BBF7D0"/>
+  <text x="1024" y="312" font-family="{FONT}" font-size="12" font-weight="700" fill="#166534">5-Way Category &amp; Mix ID</text>
+  <text x="1024" y="328" font-family="{FONT}" font-size="10.5" fill="#15803D">Nut · Spice · Herb · Fruit · Veg</text>
 
-  <!-- Clean Connecting Arrows -->
-  <path d="M 300 270 L 350 270" fill="none" stroke="#475569" stroke-width="3" marker-end="url(#arrowSlate)"/>
-  <path d="M 594 360 C 638 360 638 317 688 317" fill="none" stroke="#D97706" stroke-width="3.5" marker-end="url(#arrowAmber)"/>
-  <path d="M 932 270 L 982 270" fill="none" stroke="#475569" stroke-width="3" marker-end="url(#arrowSlate)"/>
+  <rect x="1010" y="348" width="198" height="56" rx="10" fill="#F8FAFC" stroke="#CBD5E1"/>
+  <text x="1024" y="368" font-family="{FONT}" font-size="12" font-weight="700" fill="#0F172A">Edge JSON Tool Calling</text>
+  <text x="1024" y="385" font-family="{MONO}" font-size="9.5" fill="#334155">{{"tool":"allergen_alert",</text>
+  <text x="1024" y="397" font-family="{MONO}" font-size="9.5" fill="#059669"> "nut_detected": true}}</text>
+
+  <!-- Arrows -->
+  <line x1="300" y1="272" x2="348" y2="272" stroke="#475569" stroke-width="2.8" marker-end="url(#arrowSlate)"/>
+  <path d="M 616 368 C 646 368 646 319 668 319" fill="none" stroke="#D97706" stroke-width="3" marker-end="url(#arrowAmber)"/>
+  <line x1="932" y1="272" x2="982" y2="272" stroke="#475569" stroke-width="2.8" marker-end="url(#arrowSlate)"/>
 
   <!-- Footer Strip -->
-  <text x="52" y="464" font-family="{MONO}" font-size="11.5" fill="#64748B">Dataset: cvlab/new-york-smells (6,934 raw recordings)   ·   Compute: Modal NVIDIA L4   ·   Tracking: Weights &amp; Biases</text>
-</svg>
-"""
+  <text x="52" y="468" font-family="{FONT}" font-size="12.5" fill="#64748B">Strictly held out from both stages: cashew, allspice, dill, lemon, broccoli + 30 unseen mixture combinations</text>
+</svg>"""
     return svg, W, H
 
 
-def diagram_02_lfm3_hook() -> tuple[str, int, int]:
-    W, H = 1320, 680
-
-    # Build the 24 crisp layer pills for LFM3-1.7B (bottom=L0 to top=L23, cleanly below LM Head bar)
-    layer_pills = []
-    start_y = 578
-    step_y = 17.4
-    for idx, ltype in enumerate(LFM3_TYPES):
-        y = start_y - idx * step_y
-        if idx == 14:
-            fill, stroke, txt = "#F59E0B", "#B45309", "#0F172A"
-            label = f"L14 · FULL ATTENTION  ←  ODOR INJECTION HOOK"
-        elif ltype == "full":
-            fill, stroke, txt = "#DBEAFE", "#3B82F6", "#1E40AF"
-            label = f"L{idx:02d} · Full Attention"
-        elif ltype == "sliding":
-            fill, stroke, txt = "#EDE9FE", "#8B5CF6", "#5B21B6"
-            label = f"L{idx:02d} · Sliding Attn"
-        else:
-            fill, stroke, txt = "#F1F5F9", "#CBD5E1", "#64748B"
-            label = f"L{idx:02d} · ShortConv"
-
-        h = 16.5 if idx == 14 else 14.0
-        ry = y - (1.2 if idx == 14 else 0)
-        fw = "800" if idx == 14 else ("700" if ltype == "full" else "500")
-        layer_pills.append(
-            f'<rect x="525" y="{ry:.1f}" width="320" height="{h}" rx="4.5" fill="{fill}" stroke="{stroke}" stroke-width="{2 if idx == 14 else 1}"/>'
-            f'<text x="538" y="{ry + h - 3.6:.1f}" font-family="{MONO}" font-size="{10.0 if idx == 14 else 9.0}" font-weight="{fw}" fill="{txt}">{label}</text>'
+def diagram_02_kl_and_lfm3() -> tuple[str, int, int]:
+    """Zero-Template Teacher-Student KL Distillation + 24-layer LFM3 tri-hybrid injection map."""
+    W, H = 1280, 560
+    # Build 24-layer bar at bottom
+    layer_bars = []
+    bar_x0 = 76
+    bar_w = 42
+    gap = 5
+    colors = {"conv": "#64748B", "sliding": "#3B82F6", "full": "#8B5CF6"}
+    for i, lt in enumerate(LFM3_TYPES):
+        x = bar_x0 + i * (bar_w + gap)
+        is_hook = i in (2, 12)
+        fill = "#F59E0B" if is_hook else colors[lt]
+        stroke = "#0F172A" if is_hook else "none"
+        sw = "2.2" if is_hook else "0"
+        layer_bars.append(
+            f'<rect x="{x}" y="446" width="{bar_w}" height="48" rx="7" fill="{fill}" stroke="{stroke}" stroke-width="{sw}"/>'
+            f'<text x="{x + bar_w/2}" y="467" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#FFFFFF">L{i:02d}</text>'
+            f'<text x="{x + bar_w/2}" y="484" text-anchor="middle" font-family="{FONT}" font-size="9" fill="#F8FAFC">{lt[:4]}</text>'
         )
-    layers_svg = "\n  ".join(layer_pills)
-    l14_y = start_y - 14 * step_y + 7
+        if is_hook:
+            layer_bars.append(
+                f'<text x="{x + bar_w/2}" y="436" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="800" fill="#B45309">▼ HOOK</text>'
+            )
 
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
   <defs>
     <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="100%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
     </linearGradient>
     <filter id="sh2" x="-10%" y="-10%" width="120%" height="125%">
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.07"/>
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.06"/>
     </filter>
-    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
-    </marker>
-    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706"/>
-    </marker>
-    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
     </marker>
   </defs>
 
   <rect width="{W}" height="{H}" rx="20" fill="url(#bg2)"/>
+  <text x="52" y="50" font-family="{FONT}" font-size="24" font-weight="800" fill="#0F172A">Stage 2: Zero-Template Teacher–Student KL Distillation</text>
+  <text x="52" y="76" font-family="{FONT}" font-size="14" fill="#64748B">Frozen LFM3-1.7B teaches itself: no hand-written sensory templates, only soft logit alignment + GC-MS anchor</text>
 
-  <!-- Title -->
-  <text x="48" y="48" font-family="{FONT}" font-size="24" font-weight="800" fill="#0F172A">Where &amp; How the Olfactory Adapter Hooks into LFM3-1.7B</text>
-  <text x="48" y="72" font-family="{FONT}" font-size="13.5" fill="#64748B">Forward pre-hook injects 16 odor hidden states directly into LFM3's 24-layer tri-hybrid residual stream (100% frozen LLM)</text>
-
-  <!-- LEFT CARD: Trainable Olfactory Adapter -->
+  <!-- Teacher Card -->
   <g filter="url(#sh2)">
-    <rect x="48" y="106" width="350" height="524" rx="18" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+    <rect x="52" y="106" width="540" height="120" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.8"/>
   </g>
-  <rect x="70" y="126" width="176" height="24" rx="12" fill="#D1FAE5"/>
-  <text x="158" y="142" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#047857">TRAINABLE ADAPTER (~13M)</text>
+  <rect x="72" y="122" width="188" height="24" rx="12" fill="#DBEAFE"/>
+  <text x="166" y="138" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#1D4ED8">TEACHER · FROZEN LFM3</text>
+  <text x="276" y="139" font-family="{MONO}" font-size="11.5" fill="#64748B">torch.no_grad()</text>
+  <text x="72" y="172" font-family="{FONT}" font-size="14.5" font-weight="700" fill="#0F172A">Input: Ground-Truth Composition Text</text>
+  <text x="72" y="196" font-family="{MONO}" font-size="12.5" fill="#2563EB">"80% orange and 20% almond" + Question</text>
+  <text x="72" y="216" font-family="{FONT}" font-size="12" fill="#64748B">Outputs soft next-token distribution p_T(τ = 2.0) on answer tokens</text>
 
-  <!-- Node 1 -->
-  <rect x="70" y="170" width="306" height="74" rx="12" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.3"/>
-  <text x="88" y="198" font-family="{FONT}" font-size="15" font-weight="700" fill="#0C4A6E">1. Raw E-Nose Waveform</text>
-  <text x="88" y="222" font-family="{MONO}" font-size="11.5" fill="#0369A1">[B, 32 steps, 96 ch]  (Abs + ΔR/R₀ + Δt)</text>
-
-  <line x1="223" y1="244" x2="223" y2="274" stroke="#059669" stroke-width="2.5" marker-end="url(#arrE)"/>
-
-  <!-- Node 2 -->
-  <rect x="70" y="280" width="306" height="80" rx="12" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.3"/>
-  <text x="88" y="308" font-family="{FONT}" font-size="15" font-weight="700" fill="#064E3B">2. Temporal Odor Encoder</text>
-  <text x="88" y="330" font-family="{FONT}" font-size="12.5" fill="#047857">Multi-scale 1D-CNN + 2-Layer BiGRU</text>
-  <text x="88" y="348" font-family="{MONO}" font-size="11" fill="#059669">Memory H ∈ ℝ^(B × 32 × 256)</text>
-
-  <line x1="223" y1="360" x2="223" y2="390" stroke="#059669" stroke-width="2.5" marker-end="url(#arrE)"/>
-
-  <!-- Node 3 -->
-  <rect x="70" y="396" width="306" height="86" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6"/>
-  <text x="88" y="424" font-family="{FONT}" font-size="15" font-weight="700" fill="#064E3B">3. Perceiver Cross-Attention</text>
-  <text x="88" y="446" font-family="{FONT}" font-size="12.5" fill="#047857">16 learnable odor queries attend to H</text>
-  <text x="88" y="465" font-family="{MONO}" font-size="11" fill="#059669">Projects to [B, 16, 2048]</text>
-
-  <line x1="223" y1="482" x2="223" y2="512" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrA)"/>
-
-  <!-- Node 4 -->
-  <rect x="70" y="518" width="306" height="86" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
-  <text x="88" y="546" font-family="{FONT}" font-size="15" font-weight="700" fill="#78350F">4. Layer-L RMS Scaling</text>
-  <text x="88" y="568" font-family="{FONT}" font-size="12.5" fill="#92400E">Matches frozen residual stream norm</text>
-  <text x="88" y="587" font-family="{MONO}" font-size="11" font-weight="700" fill="#B45309">e.g. target_rms(L14) = 0.080</text>
-
-  <!-- CENTER CARD: Frozen LFM3-1.7B 24-Layer Tri-Hybrid Stack -->
+  <!-- Student Card -->
   <g filter="url(#sh2)">
-    <rect x="495" y="106" width="380" height="524" rx="18" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+    <rect x="52" y="250" width="540" height="124" rx="16" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
   </g>
-  <text x="525" y="128" font-family="{MONO}" font-size="11.5" font-weight="700" fill="#334155">FROZEN LFM3-1.7B (24 LAYERS · BOTTOM → TOP)</text>
+  <rect x="72" y="266" width="234" height="24" rx="12" fill="#D1FAE5"/>
+  <text x="189" y="282" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#047857">STUDENT · SAME FROZEN LFM3</text>
+  <text x="322" y="283" font-family="{MONO}" font-size="11.5" font-weight="700" fill="#059669">1.90M adapter trainable</text>
+  <text x="72" y="316" font-family="{FONT}" font-size="14.5" font-weight="700" fill="#0F172A">Input: Raw 4-ch MOX Waveform ONLY (Zero Food Text)</text>
+  <text x="72" y="340" font-family="{MONO}" font-size="12.5" fill="#047857">[8 Odor Slots injected @ Layer L] + Same Question</text>
+  <text x="72" y="360" font-family="{FONT}" font-size="12" fill="#64748B">Gradients flow through frozen LFM3 back ONLY into the 1.90M adapter</text>
 
-  <!-- 24 Layer Stack -->
-  {layers_svg}
-
-  <!-- Input token strip at bottom -->
-  <rect x="525" y="601" width="320" height="22" rx="6" fill="#0F172A"/>
-  <text x="685" y="616" text-anchor="middle" font-family="{MONO}" font-size="10" fill="#E2E8F0">Prompt: [User] [16 odor slots] [Question?] ↑</text>
-
-  <!-- Output token bar at top -->
-  <rect x="525" y="138" width="320" height="22" rx="6" fill="#0F172A"/>
-  <text x="685" y="153" text-anchor="middle" font-family="{MONO}" font-size="10" font-weight="700" fill="#34D399">↑ LM Head → "Scene: dining hall · Material: bread"</text>
-
-  <!-- Dramatic Curved Injection Arrow from Adapter Node 4 -> Layer 14 -->
-  <path d="M 376 560 C 452 560 442 {l14_y:.1f} 517 {l14_y:.1f}" fill="none" stroke="#D97706" stroke-width="4" marker-end="url(#arrA)"/>
-  <rect x="394" y="424" width="114" height="36" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
-  <text x="451" y="440" text-anchor="middle" font-family="{MONO}" font-size="10" font-weight="700" fill="#92400E">Pre-Hook</text>
-  <text x="451" y="453" text-anchor="middle" font-family="{MONO}" font-size="9.5" fill="#B45309">[B, 16, 2048]</text>
-
-  <!-- RIGHT COLUMN: 3 Crisp Explanatory Cards -->
-  <!-- Card A: How the Hook Works -->
+  <!-- Loss Card -->
   <g filter="url(#sh2)">
-    <rect x="920" y="106" width="352" height="176" rx="18" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+    <rect x="668" y="136" width="560" height="206" rx="18" fill="#0F172A" stroke="#334155" stroke-width="2"/>
   </g>
-  <text x="944" y="138" font-family="{FONT}" font-size="16" font-weight="700" fill="#0F172A">Inside the Pre-Hook</text>
-  <rect x="944" y="152" width="304" height="72" rx="10" fill="#0F172A"/>
-  <text x="958" y="175" font-family="{MONO}" font-size="11.5" fill="#94A3B8"># Prefill only (seq_len &gt; 1)</text>
-  <text x="958" y="194" font-family="{MONO}" font-size="11.5" fill="#FBBF24">h = hidden_states.clone()</text>
-  <text x="958" y="213" font-family="{MONO}" font-size="11.5" fill="#34D399">h[:, start:start+16] = z_odor</text>
-  <text x="944" y="246" font-family="{FONT}" font-size="12.5" fill="#475569">During decode (seq_len = 1), the hook is a</text>
-  <text x="944" y="264" font-family="{FONT}" font-size="12.5" fill="#475569">no-op — KV cache retains the smell vectors.</text>
+  <rect x="692" y="158" width="166" height="24" rx="12" fill="#1E293B" stroke="#FBBF24" stroke-width="1"/>
+  <text x="775" y="174" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#FBBF24">DISTILLATION LOSS</text>
 
-  <!-- Card B: Why Tri-Hybrid Depth Matters -->
-  <g filter="url(#sh2)">
-    <rect x="920" y="302" width="352" height="164" rx="18" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8"/>
-  </g>
-  <text x="944" y="334" font-family="{FONT}" font-size="16" font-weight="700" fill="#0F172A">Why Injection Depth Matters</text>
+  <text x="692" y="218" font-family="{MONO}" font-size="15.5" font-weight="700" fill="#F8FAFC">L = 0.7 · KL(p_T ‖ p_S) · τ²</text>
+  <text x="716" y="246" font-family="{MONO}" font-size="15.5" font-weight="700" fill="#38BDF8">+ 0.3 · CE(logits_S, y_T)</text>
+  <text x="716" y="274" font-family="{MONO}" font-size="15.5" font-weight="700" fill="#34D399">+ 0.25 · (1 − cos(g_pred, g_GCMS))</text>
+  <text x="692" y="314" font-family="{FONT}" font-size="12.5" fill="#94A3B8">Computed strictly on answer tokens (zero VRAM blowup, zero human templates)</text>
 
-  <circle cx="954" cy="364" r="6" fill="#CBD5E1" stroke="#64748B"/>
-  <text x="970" y="368" font-family="{FONT}" font-size="13" fill="#334155"><tspan font-weight="700">ShortConv (k=7):</tspan> local 7-token reach only</text>
+  <!-- Arrows into Loss -->
+  <path d="M 592 166 C 630 166 630 210 660 210" fill="none" stroke="#2563EB" stroke-width="2.6" marker-end="url(#arB)"/>
+  <path d="M 592 312 C 630 312 630 264 660 264" fill="none" stroke="#059669" stroke-width="2.6" marker-end="url(#arE)"/>
 
-  <circle cx="954" cy="396" r="6" fill="#DDD6FE" stroke="#7C3AED"/>
-  <text x="970" y="400" font-family="{FONT}" font-size="13" fill="#334155"><tspan font-weight="700">Sliding Attn:</tspan> medium-range token mixing</text>
+  <!-- Bottom 24-layer LFM3 Tri-Hybrid Map -->
+  <text x="52" y="416" font-family="{FONT}" font-size="15" font-weight="700" fill="#0F172A">LFM3-1.7B Tri-Hybrid Architecture (24 Layers) — Injection Sites Tested: L02 (Early Full-Attn) &amp; L12 (Mid Sliding-Attn)</text>
+  {''.join(layer_bars)}
 
-  <circle cx="954" cy="428" r="6" fill="#BFDBFE" stroke="#2563EB"/>
-  <text x="970" y="432" font-family="{FONT}" font-size="13" fill="#0F172A"><tspan font-weight="700" fill="#1D4ED8">Full Attention:</tspan> global cross-modal hubs!</text>
-  <text x="970" y="451" font-family="{FONT}" font-size="11.5" fill="#64748B">Answer tokens attend straight back to odor slots.</text>
-
-  <!-- Card C: Frozen Guarantee -->
-  <g filter="url(#sh2)">
-    <rect x="920" y="486" width="352" height="144" rx="18" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
-  </g>
-  <text x="944" y="518" font-family="{FONT}" font-size="16" font-weight="700" fill="#F8FAFC">Zero LLM Fine-Tuning</text>
-  <text x="944" y="544" font-family="{FONT}" font-size="13" fill="#CBD5E1">• All 1.73B LFM3 weights stay frozen</text>
-  <text x="944" y="568" font-family="{FONT}" font-size="13" fill="#CBD5E1">• Gradients flow back through L23 → L</text>
-  <text x="944" y="592" font-family="{FONT}" font-size="13" fill="#34D399">• Preserves 100% of world knowledge</text>
-  <text x="944" y="614" font-family="{FONT}" font-size="12" fill="#94A3B8">  for zero-shot reasoning on unseen prompts</text>
-
-  <!-- Connector from L14 to Card A -->
-  <path d="M 845 {l14_y:.1f} C 885 {l14_y:.1f} 885 190 912 190" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrA)"/>
-</svg>
-"""
+  <!-- Legend -->
+  <rect x="76" y="514" width="14" height="14" rx="3" fill="#64748B"/>
+  <text x="98" y="526" font-family="{FONT}" font-size="12" fill="#475569">ShortConv (13 layers)</text>
+  <rect x="260" y="514" width="14" height="14" rx="3" fill="#3B82F6"/>
+  <text x="282" y="526" font-family="{FONT}" font-size="12" fill="#475569">Sliding Attention W=256 (5 layers)</text>
+  <rect x="520" y="514" width="14" height="14" rx="3" fill="#8B5CF6"/>
+  <text x="542" y="526" font-family="{FONT}" font-size="12" fill="#475569">Full Attention (6 layers)</text>
+  <rect x="730" y="514" width="14" height="14" rx="3" fill="#F59E0B" stroke="#0F172A" stroke-width="1"/>
+  <text x="752" y="526" font-family="{FONT}" font-size="12" font-weight="700" fill="#92400E">Scent Injection Hook (L02, L12)</text>
+</svg>"""
     return svg, W, H
 
 
-def diagram_03_firewall() -> tuple[str, int, int]:
+def diagram_03_showdown() -> tuple[str, int, int]:
+    """4-Way Scientific Showdown & Zero-Shot Generalization Protocol."""
     W, H = 1280, 480
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" width="{W}" height="{H}">
   <defs>
@@ -320,71 +255,68 @@ def diagram_03_firewall() -> tuple[str, int, int]:
       <stop offset="100%" stop-color="#F1F5F9"/>
     </linearGradient>
     <filter id="sh3" x="-10%" y="-10%" width="120%" height="125%">
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.07"/>
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.06"/>
     </filter>
-    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
-    </marker>
   </defs>
 
   <rect width="{W}" height="{H}" rx="20" fill="url(#bg3)"/>
+  <text x="52" y="50" font-family="{FONT}" font-size="24" font-weight="800" fill="#0F172A">Showdown Evaluation: Continuous Scent Injection vs. Text Bridges</text>
+  <text x="52" y="76" font-family="{FONT}" font-size="14" fill="#64748B">Every pipeline sees the exact same blind test windows and is evaluated with the exact same frozen LFM3-1.7B backbone</text>
 
-  <text x="52" y="52" font-family="{FONT}" font-size="24" font-weight="800" fill="#0F172A">Evaluation &amp; Zero-Shot Verification Protocol</text>
-  <text x="52" y="76" font-family="{FONT}" font-size="13.5" fill="#64748B">How we prove LFM3-1.7B genuinely reads raw chemistry rather than guessing from text priors</text>
+  <!-- Left Column: 4 Pipelines -->
+  <text x="52" y="114" font-family="{MONO}" font-size="12" font-weight="700" fill="#475569">4 COMPETING PIPELINES</text>
 
-  <!-- LEFT: Training Labels Only -->
   <g filter="url(#sh3)">
-    <rect x="52" y="114" width="320" height="314" rx="18" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+    <rect x="52" y="128" width="540" height="72" rx="14" fill="#ECFDF5" stroke="#10B981" stroke-width="2"/>
   </g>
-  <rect x="74" y="136" width="150" height="24" rx="12" fill="#D1FAE5"/>
-  <text x="149" y="152" text-anchor="middle" font-family="{MONO}" font-size="11" font-weight="700" fill="#047857">TRAINING ONLY SEES</text>
-  <text x="74" y="190" font-family="{FONT}" font-size="18" font-weight="700" fill="#0F172A">3 Supervised Targets</text>
+  <text x="72" y="156" font-family="{FONT}" font-size="15.5" font-weight="800" fill="#065F46">1. ScentLM 2.0 (Mid-Layer Continuous Injection)</text>
+  <text x="72" y="180" font-family="{FONT}" font-size="12.5" fill="#047857">Raw MOX → 1.90M GC-MS + Perceiver → 8 hidden vectors @ LFM3 Layer L</text>
 
-  <rect x="74" y="212" width="276" height="52" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
-  <text x="92" y="236" font-family="{FONT}" font-size="14.5" font-weight="700" fill="#065F46">Scene (8 classes)</text>
-  <text x="92" y="254" font-family="{FONT}" font-size="11.5" fill="#047857">dining hall, library, outdoors…</text>
-
-  <rect x="74" y="276" width="276" height="52" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
-  <text x="92" y="300" font-family="{FONT}" font-size="14.5" font-weight="700" fill="#065F46">Material (51 classes)</text>
-  <text x="92" y="318" font-family="{FONT}" font-size="11.5" fill="#047857">steel, timber, foliage, bread…</text>
-
-  <rect x="74" y="340" width="276" height="52" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
-  <text x="92" y="364" font-family="{FONT}" font-size="14.5" font-weight="700" fill="#065F46">Object (49 classes)</text>
-  <text x="92" y="382" font-family="{FONT}" font-size="11.5" fill="#047857">coffee/tea, pizza, book, shrub…</text>
-
-  <!-- CENTER: Zero-Shot Firewall Divider -->
-  <line x1="432" y1="110" x2="432" y2="434" stroke="#DC2626" stroke-width="3" stroke-dasharray="9 7"/>
-  <rect x="380" y="244" width="104" height="48" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
-  <text x="432" y="264" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="800" fill="#991B1B">ZERO-SHOT</text>
-  <text x="432" y="280" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="800" fill="#991B1B">FIREWALL</text>
-
-  <!-- RIGHT: 3 Clean Verification Pillars -->
-  <!-- Pillar 1 -->
   <g filter="url(#sh3)">
-    <rect x="506" y="114" width="722" height="92" rx="16" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8"/>
+    <rect x="52" y="214" width="540" height="72" rx="14" fill="#FFFFFF" stroke="#2563EB" stroke-width="1.8"/>
   </g>
-  <rect x="528" y="132" width="150" height="24" rx="12" fill="#DBEAFE"/>
-  <text x="603" y="148" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="#1D4ED8">1 · PAPER BENCHMARKS</text>
-  <text x="528" y="184" font-family="{FONT}" font-size="14.5" font-weight="600" fill="#0F172A">Compare apples-to-apples against Smellprint MLP, Raw CNN, Raw Transformer &amp; Official COIP</text>
+  <text x="72" y="242" font-family="{FONT}" font-size="15.5" font-weight="800" fill="#1E3A8A">2. Stage 1 Predictor → Text Label → Frozen LFM3</text>
+  <text x="72" y="266" font-family="{FONT}" font-size="12.5" fill="#3B82F6">Hardest practical baseline: discrete top-1 / ratio text prompt into LFM3</text>
 
-  <!-- Pillar 2 -->
   <g filter="url(#sh3)">
-    <rect x="506" y="224" width="722" height="96" rx="16" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
+    <rect x="52" y="300" width="540" height="68" rx="14" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
   </g>
-  <rect x="528" y="242" width="218" height="24" rx="12" fill="#EDE9FE"/>
-  <text x="637" y="258" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="#6D28D9">2 · BLIND ZERO-SHOT TRANSFER</text>
-  <text x="528" y="290" font-family="{FONT}" font-size="14" font-weight="600" fill="#0F172A">Held-out labels never trained on:  Indoors/Outdoors · Biotic/Abiotic · Composition · Form</text>
-  <text x="528" y="309" font-family="{FONT}" font-size="12" fill="#64748B">Plus Logit Lens emergence (L0 → L23) and Latent Scent Mixing between two NYC smells</text>
+  <text x="72" y="328" font-family="{FONT}" font-size="15" font-weight="700" fill="#334155">3. Raw MOX Numbers in Prompt → Frozen LFM3</text>
+  <text x="72" y="350" font-family="{FONT}" font-size="12.5" fill="#64748B">Mean / min / max / Δ of NO2, C2H5OH, VOC, CO serialized as plain text</text>
 
-  <!-- Pillar 3 -->
   <g filter="url(#sh3)">
-    <rect x="506" y="338" width="722" height="90" rx="16" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.8"/>
+    <rect x="52" y="382" width="540" height="66" rx="14" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.6"/>
   </g>
-  <rect x="528" y="356" width="174" height="24" rx="12" fill="#FEE2E2"/>
-  <text x="615" y="372" text-anchor="middle" font-family="{MONO}" font-size="10.5" font-weight="700" fill="#B91C1C">3 · SANITY KILL-SWITCHES</text>
-  <text x="528" y="406" font-family="{FONT}" font-size="14.5" font-weight="600" fill="#7F1D1D">Shuffled-Smell · Text-Only Prior · Serialized Numbers · Env-Only (Temp/RH/PID) · Session Drift</text>
-</svg>
-"""
+  <text x="72" y="409" font-family="{FONT}" font-size="15" font-weight="700" fill="#991B1B">4. Shuffled-Smell Control &amp; Text-Only Prior</text>
+  <text x="72" y="431" font-family="{FONT}" font-size="12.5" fill="#B91C1C">Causal kill-switch: injects a mismatched food window or skips injection</text>
+
+  <!-- Right Column: 4 Zero-Shot & Blind Benchmarks -->
+  <text x="640" y="114" font-family="{MONO}" font-size="12" font-weight="700" fill="#475569">BLIND &amp; ZERO-SHOT BENCHMARKS</text>
+
+  <g filter="url(#sh3)">
+    <rect x="640" y="128" width="588" height="72" rx="14" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+  </g>
+  <text x="662" y="156" font-family="{FONT}" font-size="15" font-weight="800" fill="#92400E">A. 30 Unseen Mixtures (Never Trained Together)</text>
+  <text x="662" y="180" font-family="{FONT}" font-size="12.5" fill="#78350F">Dominant &amp; active ingredient recall + 20–33% hidden almond allergen F1</text>
+
+  <g filter="url(#sh3)">
+    <rect x="640" y="214" width="588" height="72" rx="14" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
+  </g>
+  <text x="662" y="242" font-family="{FONT}" font-size="15" font-weight="800" fill="#5B21B6">B. 5 Held-Out Zero-Shot Foods (Unseen in Stages 1 &amp; 2)</text>
+  <text x="662" y="266" font-family="{FONT}" font-size="12.5" fill="#6D28D9">cashew · allspice · dill · lemon · broccoli → 5-way category &amp; nut safety</text>
+
+  <g filter="url(#sh3)">
+    <rect x="640" y="300" width="588" height="68" rx="14" fill="#FFFFFF" stroke="#0EA5E9" stroke-width="1.6"/>
+  </g>
+  <text x="662" y="328" font-family="{FONT}" font-size="15" font-weight="700" fill="#0369A1">C. Zero-Shot Edge Tool Calling (allergen_alert JSON)</text>
+  <text x="662" y="350" font-family="{FONT}" font-size="12.5" fill="#0284C7">Valid JSON schema rate + exact nut_detected accuracy on unseen odors</text>
+
+  <g filter="url(#sh3)">
+    <rect x="640" y="382" width="588" height="66" rx="14" fill="#0F172A" stroke="#334155" stroke-width="1.6"/>
+  </g>
+  <text x="662" y="409" font-family="{FONT}" font-size="15" font-weight="700" fill="#F8FAFC">D. 45-Way Base Food ID + 24-Layer LFM3 Logit Lens</text>
+  <text x="662" y="431" font-family="{FONT}" font-size="12.5" fill="#94A3B8">Traces exact layer where chemical vectors emerge as English food tokens</text>
+</svg>"""
     return svg, W, H
 
 
@@ -422,8 +354,8 @@ def main():
 
     specs = [
         ("01_end_to_end_pipeline", diagram_01_pipeline),
-        ("02_lfm3_adapter_injection", diagram_02_lfm3_hook),
-        ("03_training_and_benchmark_flow", diagram_03_firewall),
+        ("02_lfm3_adapter_injection", diagram_02_kl_and_lfm3),
+        ("03_training_and_benchmark_flow", diagram_03_showdown),
     ]
     for stem, builder in specs:
         svg_str, w, h = builder()
@@ -431,7 +363,7 @@ def main():
         png_p = out_dir / f"{stem}.png"
         svg_p.write_text(svg_str)
         svg_to_png_chrome(svg_p, png_p, w, h)
-        print(f"Generated clean blog diagram: {svg_p.name} + {png_p.name} ({w}x{h} @2x)")
+        print(f"Generated clean SmellNet 2.0 blog diagram: {svg_p.name} + {png_p.name} ({w}x{h} @2x)")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,52 @@
+# ScentLM 2.0 — Chemistry-Grounded Scent Transfer on DeweiFeng/SmellNet
+seed: 42
+
+dataset:
+  repo_id: "DeweiFeng/SmellNet"
+  window_len: 64
+  mox_channels: ["NO2", "C2H5OH", "VOC", "CO"]
+  # Subsampled window budgets (fast, balanced, ~$0.50 total Modal budget)
+  max_base_train_per_food: 45     # 45 * 50 = 2,250 windows
+  max_base_test_per_food: 10      # 10 * 50 = 500 windows
+  max_mix_train_windows: 2200     # balanced across all seen mixtures
+  max_mix_test_seen_windows: 400
+  max_mix_test_unseen_windows: 450
+  # 5 held-out base foods (1 per category) NEVER seen in Stage 2 LLM alignment!
+  held_out_foods:
+    - cashew      # nuts (tree-nut allergen!)
+    - allspice    # spices
+    - dill        # herbs
+    - lemon       # fruits (not in mixture_data odorants!)
+    - broccoli    # vegetables
+
+adapter:
+  # Ultra-compact ~2.0M-param adapter (~0.11% of LFM3-1.7B!)
+  in_channels: 12        # 4 raw MOX + 4 local-centered + 4 temporal derivative
+  encoder_d_model: 128
+  encoder_gru_layers: 2
+  gcms_pca_dim: 48       # centered L2-normalized GC-MS chemical space (99%+ variance)
+  num_odor_slots: 8
+  projector_d_latent: 256
+  projector_heads: 4
+  projector_layers: 2
+  projector_bottleneck: 512
+  llm_hidden_size: 2048
+
+stage1:
+  epochs: 50
+  batch_size: 64
+  lr: 1.5e-3
+  gcms_loss_weight: 2.5
+  base_cls_weight: 1.0
+  mix_kl_weight: 2.0
+
+stage2:
+  layers: [2, 12]
+  epochs: 8
+  batch_size: 16
+  grad_accum_steps: 2
+  encoder_lr: 6.0e-5
+  projector_lr: 4.0e-4
+  kl_temperature: 2.0
+  kl_weight: 0.7
+  ce_weight: 0.3

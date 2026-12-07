@@ -1,150 +1,73 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 680" width="1320" height="680">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 560" width="1280" height="560">
   <defs>
     <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#F8FAFC"/>
-      <stop offset="100%" stop-color="#F1F5F9"/>
+      <stop offset="100%" stop-color="#EFF6FF"/>
     </linearGradient>
     <filter id="sh2" x="-10%" y="-10%" width="120%" height="125%">
-      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.07"/>
+      <feDropShadow dx="0" dy="5" stdDeviation="8" flood-color="#0F172A" flood-opacity="0.06"/>
     </filter>
-    <marker id="arrE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
-    </marker>
-    <marker id="arrA" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
-      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#D97706"/>
-    </marker>
-    <marker id="arrB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <marker id="arB" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
       <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#2563EB"/>
+    </marker>
+    <marker id="arE" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669"/>
     </marker>
   </defs>
 
-  <rect width="1320" height="680" rx="20" fill="url(#bg2)"/>
+  <rect width="1280" height="560" rx="20" fill="url(#bg2)"/>
+  <text x="52" y="50" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#0F172A">Stage 2: Zero-Template Teacher–Student KL Distillation</text>
+  <text x="52" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14" fill="#64748B">Frozen LFM3-1.7B teaches itself: no hand-written sensory templates, only soft logit alignment + GC-MS anchor</text>
 
-  <!-- Title -->
-  <text x="48" y="48" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#0F172A">Where &amp; How the Olfactory Adapter Hooks into LFM3-1.7B</text>
-  <text x="48" y="72" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#64748B">Forward pre-hook injects 16 odor hidden states directly into LFM3's 24-layer tri-hybrid residual stream (100% frozen LLM)</text>
-
-  <!-- LEFT CARD: Trainable Olfactory Adapter -->
+  <!-- Teacher Card -->
   <g filter="url(#sh2)">
-    <rect x="48" y="106" width="350" height="524" rx="18" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
+    <rect x="52" y="106" width="540" height="120" rx="16" fill="#FFFFFF" stroke="#93C5FD" stroke-width="1.8"/>
   </g>
-  <rect x="70" y="126" width="176" height="24" rx="12" fill="#D1FAE5"/>
-  <text x="158" y="142" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#047857">TRAINABLE ADAPTER (~13M)</text>
+  <rect x="72" y="122" width="188" height="24" rx="12" fill="#DBEAFE"/>
+  <text x="166" y="138" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#1D4ED8">TEACHER · FROZEN LFM3</text>
+  <text x="276" y="139" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#64748B">torch.no_grad()</text>
+  <text x="72" y="172" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Input: Ground-Truth Composition Text</text>
+  <text x="72" y="196" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#2563EB">"80% orange and 20% almond" + Question</text>
+  <text x="72" y="216" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#64748B">Outputs soft next-token distribution p_T(τ = 2.0) on answer tokens</text>
 
-  <!-- Node 1 -->
-  <rect x="70" y="170" width="306" height="74" rx="12" fill="#F0F9FF" stroke="#7DD3FC" stroke-width="1.3"/>
-  <text x="88" y="198" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#0C4A6E">1. Raw E-Nose Waveform</text>
-  <text x="88" y="222" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#0369A1">[B, 32 steps, 96 ch]  (Abs + ΔR/R₀ + Δt)</text>
-
-  <line x1="223" y1="244" x2="223" y2="274" stroke="#059669" stroke-width="2.5" marker-end="url(#arrE)"/>
-
-  <!-- Node 2 -->
-  <rect x="70" y="280" width="306" height="80" rx="12" fill="#ECFDF5" stroke="#6EE7B7" stroke-width="1.3"/>
-  <text x="88" y="308" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#064E3B">2. Temporal Odor Encoder</text>
-  <text x="88" y="330" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#047857">Multi-scale 1D-CNN + 2-Layer BiGRU</text>
-  <text x="88" y="348" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#059669">Memory H ∈ ℝ^(B × 32 × 256)</text>
-
-  <line x1="223" y1="360" x2="223" y2="390" stroke="#059669" stroke-width="2.5" marker-end="url(#arrE)"/>
-
-  <!-- Node 3 -->
-  <rect x="70" y="396" width="306" height="86" rx="12" fill="#ECFDF5" stroke="#10B981" stroke-width="1.6"/>
-  <text x="88" y="424" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#064E3B">3. Perceiver Cross-Attention</text>
-  <text x="88" y="446" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#047857">16 learnable odor queries attend to H</text>
-  <text x="88" y="465" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#059669">Projects to [B, 16, 2048]</text>
-
-  <line x1="223" y1="482" x2="223" y2="512" stroke="#D97706" stroke-width="2.5" marker-end="url(#arrA)"/>
-
-  <!-- Node 4 -->
-  <rect x="70" y="518" width="306" height="86" rx="12" fill="#FEF3C7" stroke="#F59E0B" stroke-width="2"/>
-  <text x="88" y="546" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#78350F">4. Layer-L RMS Scaling</text>
-  <text x="88" y="568" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#92400E">Matches frozen residual stream norm</text>
-  <text x="88" y="587" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#B45309">e.g. target_rms(L14) = 0.080</text>
-
-  <!-- CENTER CARD: Frozen LFM3-1.7B 24-Layer Tri-Hybrid Stack -->
+  <!-- Student Card -->
   <g filter="url(#sh2)">
-    <rect x="495" y="106" width="380" height="524" rx="18" fill="#FFFFFF" stroke="#475569" stroke-width="2"/>
+    <rect x="52" y="250" width="540" height="124" rx="16" fill="#FFFFFF" stroke="#10B981" stroke-width="2"/>
   </g>
-  <text x="525" y="128" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#334155">FROZEN LFM3-1.7B (24 LAYERS · BOTTOM → TOP)</text>
+  <rect x="72" y="266" width="234" height="24" rx="12" fill="#D1FAE5"/>
+  <text x="189" y="282" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#047857">STUDENT · SAME FROZEN LFM3</text>
+  <text x="322" y="283" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" font-weight="700" fill="#059669">1.90M adapter trainable</text>
+  <text x="72" y="316" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700" fill="#0F172A">Input: Raw 4-ch MOX Waveform ONLY (Zero Food Text)</text>
+  <text x="72" y="340" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12.5" fill="#047857">[8 Odor Slots injected @ Layer L] + Same Question</text>
+  <text x="72" y="360" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#64748B">Gradients flow through frozen LFM3 back ONLY into the 1.90M adapter</text>
 
-  <!-- 24 Layer Stack -->
-  <rect x="525" y="578.0" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="588.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L00 · ShortConv</text>
-  <rect x="525" y="560.6" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="571.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L01 · ShortConv</text>
-  <rect x="525" y="543.2" width="320" height="14.0" rx="4.5" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="538" y="553.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="700" fill="#1E40AF">L02 · Full Attention</text>
-  <rect x="525" y="525.8" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="536.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L03 · ShortConv</text>
-  <rect x="525" y="508.4" width="320" height="14.0" rx="4.5" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="1"/><text x="538" y="518.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#5B21B6">L04 · Sliding Attn</text>
-  <rect x="525" y="491.0" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="501.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L05 · ShortConv</text>
-  <rect x="525" y="473.6" width="320" height="14.0" rx="4.5" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="538" y="484.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="700" fill="#1E40AF">L06 · Full Attention</text>
-  <rect x="525" y="456.2" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="466.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L07 · ShortConv</text>
-  <rect x="525" y="438.8" width="320" height="14.0" rx="4.5" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="1"/><text x="538" y="449.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#5B21B6">L08 · Sliding Attn</text>
-  <rect x="525" y="421.4" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="431.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L09 · ShortConv</text>
-  <rect x="525" y="404.0" width="320" height="14.0" rx="4.5" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="538" y="414.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="700" fill="#1E40AF">L10 · Full Attention</text>
-  <rect x="525" y="386.6" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="397.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L11 · ShortConv</text>
-  <rect x="525" y="369.2" width="320" height="14.0" rx="4.5" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="1"/><text x="538" y="379.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#5B21B6">L12 · Sliding Attn</text>
-  <rect x="525" y="351.8" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="362.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L13 · ShortConv</text>
-  <rect x="525" y="333.2" width="320" height="16.5" rx="4.5" fill="#F59E0B" stroke="#B45309" stroke-width="2"/><text x="538" y="346.1" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.0" font-weight="800" fill="#0F172A">L14 · FULL ATTENTION  ←  ODOR INJECTION HOOK</text>
-  <rect x="525" y="317.0" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="327.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L15 · ShortConv</text>
-  <rect x="525" y="299.6" width="320" height="14.0" rx="4.5" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="1"/><text x="538" y="310.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#5B21B6">L16 · Sliding Attn</text>
-  <rect x="525" y="282.2" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="292.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L17 · ShortConv</text>
-  <rect x="525" y="264.8" width="320" height="14.0" rx="4.5" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="538" y="275.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="700" fill="#1E40AF">L18 · Full Attention</text>
-  <rect x="525" y="247.4" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="257.8" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L19 · ShortConv</text>
-  <rect x="525" y="230.0" width="320" height="14.0" rx="4.5" fill="#EDE9FE" stroke="#8B5CF6" stroke-width="1"/><text x="538" y="240.4" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#5B21B6">L20 · Sliding Attn</text>
-  <rect x="525" y="212.6" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="223.0" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L21 · ShortConv</text>
-  <rect x="525" y="195.2" width="320" height="14.0" rx="4.5" fill="#DBEAFE" stroke="#3B82F6" stroke-width="1"/><text x="538" y="205.6" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="700" fill="#1E40AF">L22 · Full Attention</text>
-  <rect x="525" y="177.8" width="320" height="14.0" rx="4.5" fill="#F1F5F9" stroke="#CBD5E1" stroke-width="1"/><text x="538" y="188.2" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.0" font-weight="500" fill="#64748B">L23 · ShortConv</text>
-
-  <!-- Input token strip at bottom -->
-  <rect x="525" y="601" width="320" height="22" rx="6" fill="#0F172A"/>
-  <text x="685" y="616" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#E2E8F0">Prompt: [User] [16 odor slots] [Question?] ↑</text>
-
-  <!-- Output token bar at top -->
-  <rect x="525" y="138" width="320" height="22" rx="6" fill="#0F172A"/>
-  <text x="685" y="153" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#34D399">↑ LM Head → "Scene: dining hall · Material: bread"</text>
-
-  <!-- Dramatic Curved Injection Arrow from Adapter Node 4 -> Layer 14 -->
-  <path d="M 376 560 C 452 560 442 341.4 517 341.4" fill="none" stroke="#D97706" stroke-width="4" marker-end="url(#arrA)"/>
-  <rect x="394" y="424" width="114" height="36" rx="8" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.5"/>
-  <text x="451" y="440" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" font-weight="700" fill="#92400E">Pre-Hook</text>
-  <text x="451" y="453" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9.5" fill="#B45309">[B, 16, 2048]</text>
-
-  <!-- RIGHT COLUMN: 3 Crisp Explanatory Cards -->
-  <!-- Card A: How the Hook Works -->
+  <!-- Loss Card -->
   <g filter="url(#sh2)">
-    <rect x="920" y="106" width="352" height="176" rx="18" fill="#FFFFFF" stroke="#F59E0B" stroke-width="1.8"/>
+    <rect x="668" y="136" width="560" height="206" rx="18" fill="#0F172A" stroke="#334155" stroke-width="2"/>
   </g>
-  <text x="944" y="138" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#0F172A">Inside the Pre-Hook</text>
-  <rect x="944" y="152" width="304" height="72" rx="10" fill="#0F172A"/>
-  <text x="958" y="175" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#94A3B8"># Prefill only (seq_len &gt; 1)</text>
-  <text x="958" y="194" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#FBBF24">h = hidden_states.clone()</text>
-  <text x="958" y="213" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11.5" fill="#34D399">h[:, start:start+16] = z_odor</text>
-  <text x="944" y="246" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#475569">During decode (seq_len = 1), the hook is a</text>
-  <text x="944" y="264" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#475569">no-op — KV cache retains the smell vectors.</text>
+  <rect x="692" y="158" width="166" height="24" rx="12" fill="#1E293B" stroke="#FBBF24" stroke-width="1"/>
+  <text x="775" y="174" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FBBF24">DISTILLATION LOSS</text>
 
-  <!-- Card B: Why Tri-Hybrid Depth Matters -->
-  <g filter="url(#sh2)">
-    <rect x="920" y="302" width="352" height="164" rx="18" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8"/>
-  </g>
-  <text x="944" y="334" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#0F172A">Why Injection Depth Matters</text>
+  <text x="692" y="218" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15.5" font-weight="700" fill="#F8FAFC">L = 0.7 · KL(p_T ‖ p_S) · τ²</text>
+  <text x="716" y="246" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15.5" font-weight="700" fill="#38BDF8">+ 0.3 · CE(logits_S, y_T)</text>
+  <text x="716" y="274" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="15.5" font-weight="700" fill="#34D399">+ 0.25 · (1 − cos(g_pred, g_GCMS))</text>
+  <text x="692" y="314" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12.5" fill="#94A3B8">Computed strictly on answer tokens (zero VRAM blowup, zero human templates)</text>
 
-  <circle cx="954" cy="364" r="6" fill="#CBD5E1" stroke="#64748B"/>
-  <text x="970" y="368" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#334155"><tspan font-weight="700">ShortConv (k=7):</tspan> local 7-token reach only</text>
+  <!-- Arrows into Loss -->
+  <path d="M 592 166 C 630 166 630 210 660 210" fill="none" stroke="#2563EB" stroke-width="2.6" marker-end="url(#arB)"/>
+  <path d="M 592 312 C 630 312 630 264 660 264" fill="none" stroke="#059669" stroke-width="2.6" marker-end="url(#arE)"/>
 
-  <circle cx="954" cy="396" r="6" fill="#DDD6FE" stroke="#7C3AED"/>
-  <text x="970" y="400" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#334155"><tspan font-weight="700">Sliding Attn:</tspan> medium-range token mixing</text>
+  <!-- Bottom 24-layer LFM3 Tri-Hybrid Map -->
+  <text x="52" y="416" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="15" font-weight="700" fill="#0F172A">LFM3-1.7B Tri-Hybrid Architecture (24 Layers) — Injection Sites Tested: L02 (Early Full-Attn) &amp; L12 (Mid Sliding-Attn)</text>
+  <rect x="76" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="97.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L00</text><text x="97.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="123" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="144.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L01</text><text x="144.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="170" y="446" width="42" height="48" rx="7" fill="#F59E0B" stroke="#0F172A" stroke-width="2.2"/><text x="191.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L02</text><text x="191.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">full</text><text x="191.0" y="436" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="800" fill="#B45309">▼ HOOK</text><rect x="217" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="238.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L03</text><text x="238.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="264" y="446" width="42" height="48" rx="7" fill="#3B82F6" stroke="none" stroke-width="0"/><text x="285.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L04</text><text x="285.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">slid</text><rect x="311" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="332.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L05</text><text x="332.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="358" y="446" width="42" height="48" rx="7" fill="#8B5CF6" stroke="none" stroke-width="0"/><text x="379.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L06</text><text x="379.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">full</text><rect x="405" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="426.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L07</text><text x="426.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="452" y="446" width="42" height="48" rx="7" fill="#3B82F6" stroke="none" stroke-width="0"/><text x="473.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L08</text><text x="473.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">slid</text><rect x="499" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="520.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L09</text><text x="520.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="546" y="446" width="42" height="48" rx="7" fill="#8B5CF6" stroke="none" stroke-width="0"/><text x="567.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L10</text><text x="567.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">full</text><rect x="593" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="614.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L11</text><text x="614.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="640" y="446" width="42" height="48" rx="7" fill="#F59E0B" stroke="#0F172A" stroke-width="2.2"/><text x="661.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L12</text><text x="661.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">slid</text><text x="661.0" y="436" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="800" fill="#B45309">▼ HOOK</text><rect x="687" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="708.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L13</text><text x="708.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="734" y="446" width="42" height="48" rx="7" fill="#8B5CF6" stroke="none" stroke-width="0"/><text x="755.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L14</text><text x="755.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">full</text><rect x="781" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="802.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L15</text><text x="802.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="828" y="446" width="42" height="48" rx="7" fill="#3B82F6" stroke="none" stroke-width="0"/><text x="849.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L16</text><text x="849.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">slid</text><rect x="875" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="896.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L17</text><text x="896.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="922" y="446" width="42" height="48" rx="7" fill="#8B5CF6" stroke="none" stroke-width="0"/><text x="943.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L18</text><text x="943.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">full</text><rect x="969" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="990.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L19</text><text x="990.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="1016" y="446" width="42" height="48" rx="7" fill="#3B82F6" stroke="none" stroke-width="0"/><text x="1037.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L20</text><text x="1037.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">slid</text><rect x="1063" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="1084.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L21</text><text x="1084.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text><rect x="1110" y="446" width="42" height="48" rx="7" fill="#8B5CF6" stroke="none" stroke-width="0"/><text x="1131.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L22</text><text x="1131.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">full</text><rect x="1157" y="446" width="42" height="48" rx="7" fill="#64748B" stroke="none" stroke-width="0"/><text x="1178.0" y="467" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#FFFFFF">L23</text><text x="1178.0" y="484" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="9" fill="#F8FAFC">conv</text>
 
-  <circle cx="954" cy="428" r="6" fill="#BFDBFE" stroke="#2563EB"/>
-  <text x="970" y="432" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#0F172A"><tspan font-weight="700" fill="#1D4ED8">Full Attention:</tspan> global cross-modal hubs!</text>
-  <text x="970" y="451" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#64748B">Answer tokens attend straight back to odor slots.</text>
-
-  <!-- Card C: Frozen Guarantee -->
-  <g filter="url(#sh2)">
-    <rect x="920" y="486" width="352" height="144" rx="18" fill="#0F172A" stroke="#334155" stroke-width="1.5"/>
-  </g>
-  <text x="944" y="518" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="700" fill="#F8FAFC">Zero LLM Fine-Tuning</text>
-  <text x="944" y="544" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#CBD5E1">• All 1.73B LFM3 weights stay frozen</text>
-  <text x="944" y="568" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#CBD5E1">• Gradients flow back through L23 → L</text>
-  <text x="944" y="592" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="13" fill="#34D399">• Preserves 100% of world knowledge</text>
-  <text x="944" y="614" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#94A3B8">  for zero-shot reasoning on unseen prompts</text>
-
-  <!-- Connector from L14 to Card A -->
-  <path d="M 845 341.4 C 885 341.4 885 190 912 190" fill="none" stroke="#F59E0B" stroke-width="2.2" stroke-dasharray="5 4" marker-end="url(#arrA)"/>
+  <!-- Legend -->
+  <rect x="76" y="514" width="14" height="14" rx="3" fill="#64748B"/>
+  <text x="98" y="526" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#475569">ShortConv (13 layers)</text>
+  <rect x="260" y="514" width="14" height="14" rx="3" fill="#3B82F6"/>
+  <text x="282" y="526" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#475569">Sliding Attention W=256 (5 layers)</text>
+  <rect x="520" y="514" width="14" height="14" rx="3" fill="#8B5CF6"/>
+  <text x="542" y="526" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#475569">Full Attention (6 layers)</text>
+  <rect x="730" y="514" width="14" height="14" rx="3" fill="#F59E0B" stroke="#0F172A" stroke-width="1"/>
+  <text x="752" y="526" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700" fill="#92400E">Scent Injection Hook (L02, L12)</text>
 </svg>

@@ -1,0 +1,90 @@
+{
+  "injection_layer": 2,
+  "layer_rms": 0.023326348513364792,
+  "adapter_params": {
+    "encoder_params": 254911,
+    "projector_params": 1648065,
+    "total_adapter_params": 1902976
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.7933,
+      "train_kl": 0.6229,
+      "train_ce": 1.0803,
+      "train_gcms_anchor": 0.1328,
+      "learned_rms_scale": 0.02387
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.5451,
+      "train_kl": 0.3575,
+      "train_ce": 0.8715,
+      "train_gcms_anchor": 0.1336,
+      "learned_rms_scale": 0.02441
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.4813,
+      "train_kl": 0.2948,
+      "train_ce": 0.8114,
+      "train_gcms_anchor": 0.1259,
+      "learned_rms_scale": 0.02483
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.4527,
+      "train_kl": 0.2652,
+      "train_ce": 0.7803,
+      "train_gcms_anchor": 0.1319,
+      "learned_rms_scale": 0.02514
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.4312,
+      "train_kl": 0.2424,
+      "train_ce": 0.7669,
+      "train_gcms_anchor": 0.1258,
+      "learned_rms_scale": 0.02534
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.4171,
+      "train_kl": 0.2298,
+      "train_ce": 0.7492,
+      "train_gcms_anchor": 0.126,
+      "learned_rms_scale": 0.02544
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.402,
+      "train_kl": 0.2144,
+      "train_ce": 0.7386,
+      "train_gcms_anchor": 0.1213,
+      "learned_rms_scale": 0.02549
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.4022,
+      "train_kl": 0.216,
+      "train_ce": 0.7354,
+      "train_gcms_anchor": 0.1216,
+      "learned_rms_scale": 0.0255
+    }
+  ],
+  "sanity_generations": {
+    "seen_cinnamon": {
+      "gt": "cinnamon",
+      "gen": "I detect the **warm, sweet, spicy, and slightly nutty** aroma typical of cinnamon \u2014 often associated with:\n\n- **Cinnamon bark/peel** ("
+    },
+    "held_out_cashew": {
+      "gt": "cashew",
+      "gen": "The **nut** aroma is dominated by:\n\n- **Green, fresh nutty notes** (e.g., almond, walnut, hazelnut)\n- **Sweet,"
+    },
+    "unseen_almond20_coriander80": {
+      "gt": "80% coriander and 20% almond",
+      "gen": "The dominant odor is **clove** (allicin/thiosulfinates), with a secondary note of **almond** (nutty, buttery). The blend"
+    }
+  },
+  "checkpoint": "/vol/scentlm/smellnet/checkpoints/stage2_kl_L02.pt"
+}

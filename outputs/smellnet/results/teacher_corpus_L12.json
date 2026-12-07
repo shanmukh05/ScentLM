@@ -1,0 +1,611 @@
+{
+  "80% clove and 20% garlic": [
+    "The odor sample matches a **clove\u2013garlic blend** (e.g., a seasoned spice mix, garlic-infused oil with",
+    "The primary food aroma in this blend (80% clove, 20% garlic) is **clove** \u2014 it dominates by volume",
+    "The ground-truth aroma is a dominant **clove (Clove oil, eugenol-rich)** base with a secondary **garlic",
+    "Based on the ground-truth composition (80% clove, 20% garlic), the **dominant** ingredient is **clove",
+    "This odor profile \u2014 **80% clove (clove oil/essential oil)** and **20% garlic** \u2014 is characteristic of:"
+  ],
+  "50% cumin and 50% garlic": [
+    "The odor sample matches a **blend of ground cumin seeds and crushed garlic** (or garlic powder) at equal proportions, giving a",
+    "The primary food aroma in a blend of **50% cumin and 50% garlic** is dominated by **garlic**, which has",
+    "The aroma profile is a dominant, warm, pungent blend of earthy cumin (coriandrum sativum) and",
+    "Based on the typical odorant profile of **cumin (Cuminum cyminum)** and **garlic (Allium sat",
+    "The odor profile of **50% cumin + 50% garlic** is characteristic of:\n\n- **Spiced, pungent,"
+  ],
+  "80% almond and 20% banana": [
+    "The odor sample matches a **blend of ground almonds (80%) and ripe bananas (20%)**. This combination produces a characteristic aroma",
+    "The primary food aroma in this blend (80% almond, 20% banana) is **almond**, as it constitutes the dominant component",
+    "The ground-truth aroma is a dominant **almond** note (80%) with a subtle, sweet **banana** undertone (20",
+    "Based on the ground-truth composition (80% almond, 20% banana), the **dominant** aroma compounds would be those characteristic",
+    "The odor profile dominated by **almond** (80%) and **banana** (20%) points to a **nutty, sweet,"
+  ],
+  "pili nut": [
+    "**Pili nut (Pili) ground-truth aroma profile** is characterized by a dominant **green, grassy, and slightly sweet",
+    "The primary food aroma of **pili nut** (also known as *Pili* or *Pili nut*) is dominated by **",
+    "Pili nuts (Piliopsis pilosula) emit a complex aroma dominated by **green, grassy, and slightly sweet notes**",
+    "**Dominant ingredient:** *Pili* (a fruit/vegetable-like odor) is primarily associated with **pili nut",
+    "**Pili nut (Pili) aroma profile**\n\n- **Primary notes:** Earthy, slightly sweet, nutty, with a faint"
+  ],
+  "garlic": [
+    "**Garlic** is a single-ingredient aroma compound source, but its \"ground-truth\" odor profile is defined by a",
+    "The primary food aroma of **garlic** is dominated by **sulfur compounds**, particularly:\n\n- **Allicin** (the key",
+    "Garlic's ground-truth aroma is characterized by a dominant sulfurous, pungent odor (thiosulfinates like S-",
+    "**Dominant ingredient:** **Allicin** (from allium compounds) \u2014 the primary odorant, giving garlic its sharp, p",
+    "**Garlic** is identified by the characteristic **pungent, sulfurous, and sharp** aroma composed primarily of **allicin**, **"
+  ],
+  "cinnamon": [
+    "**Cinnamon (ground)** is primarily composed of:\n\n- **Vanillin** (~30\u201350% of total aroma compounds) \u2014 responsible",
+    "The primary food aroma of **cinnamon** (Cinnamomum spp.) is dominated by **cinnamaldehyde**, a",
+    "The ground-truth aroma profile for cinnamon is characterized by sweet, warm, spicy notes with dominant compounds like cinnamaldehyde (",
+    "**Dominant ingredient:** **Cinnamaldehyde** (the primary compound responsible for the characteristic warm, sweet-spicy aroma of",
+    "**Cinnamon (ground)** has a warm, sweet, spicy, and slightly bitter aroma with notes of clove, nutmeg"
+  ],
+  "pear": [
+    "**Pear (ground-truth aroma profile)** is characterized by a dominant **green, fruity ester** signature:\n\n- **Ethyl",
+    "The primary food aroma of **pear** (fruit) is dominated by **ethyl acetate**, with significant contributions from **acetaldehyde**,",
+    "Pear aroma is characterized by a sweet, fruity odor dominated by esters (e.g., ethyl butanoate, isoamyl",
+    "**Dominant ingredient:** Ethanol (alcohol) contributes the base, but for *pear* aroma specifically, the key odor",
+    "**Pear (ground-truth aroma profile):**\n\n- **Primary notes:** Green apple, ripe fruit, sweetness, mild floral hints"
+  ],
+  "orange": [
+    "**Orange (ground-truth aroma)** is characterized by a dominant **limonene** profile, with key volatiles including:",
+    "The primary aroma compound in fresh orange peel (orange fruit) is **limonene**, a monoterpene with a sharp,",
+    "The ground-truth aroma profile for **orange** is characterized by bright citrus notes\u2014primarily **limonene, (E)-",
+    "**Dominant ingredient:** **Limonene** (citrus monoterpene, ~60\u201380% of the odor profile",
+    "**Orange (fruit)** \u2014 the characteristic aroma is dominated by **limonene**, **linalool**, **citral** ("
+  ],
+  "80% almond and 20% garlic": [
+    "The odor sample matches a **blend of ground almonds (80%) and minced garlic (20%)**. This combination produces a characteristic",
+    "The primary food aroma in this blend (80% almond, 20% garlic) is **almond**, as it constitutes the dominant component",
+    "The ground-truth aroma is a dominant **almond** base (rich, nutty, sweet) with a sharp **garlic**",
+    "Based on the given ground-truth composition (80% almond, 20% garlic), the **dominant** ingredient is **almond",
+    "The odor profile dominated by **almond** (nutty, sweet, creamy) with a distinct **garlic** note (p"
+  ],
+  "oregano": [
+    "**Oregano (ground-truth aroma)** is characterized by a distinct blend of volatile compounds, primarily:\n\n- **Estragole /",
+    "The primary food aroma of **oregano** (Ocimum basilicum) is dominated by **thymol** and **carvac",
+    "Oregano emits a dominant, herbaceous aroma characterized by sharp, peppery, and slightly bitter notes with prominent esters (e",
+    "**Dominant ingredient:** **1,8-cineole (eucalyptol)** \u2014 the primary terpene responsible for or",
+    "**Oregano** is identified by the characteristic **herbaceous, slightly peppery, and resinous aroma** with dominant notes of"
+  ],
+  "sweet potato": [
+    "**Sweet potato (cooked, raw) ground-truth aroma profile** is characterized by:\n\n- **Primary volatile compounds:**",
+    "The primary food aroma of ground sweet potato (cooked, mashed) is dominated by **sweet, earthy, and buttery",
+    "Sweet potato emits a sweet, earthy, and slightly fruity aroma dominated by esters (e.g., ethyl butanoate",
+    "**Dominant ingredient:** **\u03b2-D-glucan** (sweet potato\u2019s primary sugar) contributes a mild, sweet base,",
+    "**Sweet potato (in its raw, cooked form)** has a characteristic aroma profile dominated by:\n\n- **Freshly baked/ro"
+  ],
+  "mint": [
+    "**Mint (Mentha \u00d7 piperita) ground-truth aroma profile** is characterized by:\n\n- **Primary volatile compounds**:",
+    "The primary food aroma in fresh mint (Mentha \u00d7 piperita) is **minty, grassy, and sharp**,",
+    "The ground-truth aroma profile for mint is dominated by fresh, grassy notes with high levels of menthol, methyl chavicol,",
+    "**Dominant ingredient:** **Menthol** (the primary compound responsible for the characteristic cooling, fresh mint scent).\n\n**Secondary",
+    "**Mint (Mentha \u00d7 piperita)** has the following characteristic ground-truth aroma profile:\n\n- **Primary notes:** Fresh"
+  ],
+  "cauliflower": [
+    "**Cauliflower (ground)** contains a characteristic aroma profile dominated by:\n\n- **Ethylic compounds**:  \n  - *Eth",
+    "The primary food aroma in ground-truth cauliflower is **green onion/onion-like** notes, dominated by **thiols",
+    "Cauliflower emits a pungent, grassy, and slightly sulfurous odor dominated by green leaf volatiles such as",
+    "**Dominant ingredient:**  \n- **Alkylated sulfur compounds**, especially **trimethyl sulfide (CH\u2083SCH\u2083",
+    "**Cauliflower (ground)** has a mild, fresh, slightly sweet, and vegetal aroma with notes of:\n\n- **Green"
+  ],
+  "asparagus": [
+    "**Asparagus (ground-truth aroma profile)** is characterized by a distinct green, grassy, and vegetal scent with specific",
+    "The primary food aroma of **asparagus** is dominated by **green, grassy notes**, with key volatiles including:\n\n-",
+    "Asparagus emits a green, grassy aroma dominated by **green leaf volatiles** such as (E)-2-he",
+    "**Dominant ingredient:** **Asparaginic acid** (the primary sulfur-containing compound responsible for the characteristic \"green\" odor",
+    "**Asparagus** has a distinct, fresh, grassy, and slightly sweet aroma with notes of **green onion**, **her"
+  ],
+  "chestnuts": [
+    "**Chestnut (ground) aroma composition**\n\nThe dominant odor compounds identified in ground\u2011chestnut aroma profiles include:\n\n- **Al",
+    "The primary food aroma of **chestnuts** (Castanea sativa) is dominated by **roasty, nutty, and sweet",
+    "Chestnut aroma is characterized by a sweet, nutty, and slightly caramel-like odor with dominant notes of toasty nuts, roasted",
+    "**Dominant ingredient:** **Chestnut oil (oleic acid, \u03b1-tocopherol)** \u2014 the primary volatile profile is",
+    "**Chestnut (Castor bean) aroma profile**\n\n- **Primary notes:** Nutty, sweet, caramel-like, with a"
+  ],
+  "coriander": [
+    "**Coriander (Coriandrum sativum) essential oil** is characterized by a distinct aroma profile dominated by:\n\n- **",
+    "The primary food aroma of **coriander** (cilantro) is dominated by **estragole** (3,4-d",
+    "Coriander (cilantro) has a bright, citrusy, slightly peppery aroma dominated by green notes such as **linal",
+    "**Dominant ingredient:** **Coriandrum sativum (coriander seed)** \u2014 the primary source of its characteristic aroma",
+    "**Coriander (Coriandrum sativum) aroma profile**\n\n- **Primary notes:** Fresh, citrusy, slightly pepper"
+  ],
+  "mandarin orange": [
+    "**Mandarin orange (Citrus reticulata) ground-truth aroma profile** is characterized by a dominant **limonene**",
+    "The primary aroma compound in ground-truth **mandarin orange** (Citrus reticulata) is **limonene**, with significant",
+    "Mandarin orange aroma is characterized by a sweet, citrusy odor dominated by esters (e.g., ethyl butanoate, ethyl",
+    "**Dominant ingredient:** **Limonene** (citrus terpene, ~60\u201380% of the odor profile)",
+    "**Mandarin Orange (Citrus *Mandarina* \u00d7 *Saccharum* species)** \u2014 ground-truth aroma profile:"
+  ],
+  "radish": [
+    "**Radish (raw, fresh)** ground-truth aroma profile is characterized by:\n\n- **Primary volatile compounds:**  \n  - *Eth",
+    "The primary food aroma of **radish** (raw, fresh) is dominated by **green onion/green pepper** notes, with key",
+    "The ground-truth aroma profile of radish is characterized by sharp, pungent green onion-like notes with dominant **green, grassy",
+    "**Radish (Raphanus sativus) ground-truth aroma profile**\n\n- **Dominant compound:** **(E)-\u03b1",
+    "**Radish (raw, sliced or pickled)** has a characteristic sharp, peppery, and slightly sour aroma with notes of **green"
+  ],
+  "brazil nut": [
+    "**Brazil nut (Brazil nut, *Bertholletia excelsa*)**\n\nThe ground-truth aroma profile of a **b",
+    "The primary food aroma of **brazil nuts** (br\u00e1s) is dominated by **terpenes**, especially **(E)-\u03b2-b",
+    "Brazil nuts emit a rich, earthy, nutty aroma dominated by **butter-like, toasted almond/peanut notes**",
+    "**Dominant ingredient:** Brazil nuts contain a complex aroma profile, but the **dominant primary aroma compound** is often associated with the",
+    "**Brazil nut (jugo de castanha-do-brasil)** has a distinctive, rich **nutty, creamy, and"
+  ],
+  "50% peach and 50% almond": [
+    "The odor sample is a **peach-almond blend** (50/50 by weight or volume), meaning it contains equal amounts of",
+    "The primary food aroma in a blend of 50% peach and 50% almond is **almond** (or more precisely,",
+    "The aroma profile features dominant sweet, fruity notes from ripe peach (e.g., esters like ethyl acetate, isoamyl acetate",
+    "**Dominant ingredient:** Peach (primary fruit volatile profile, e.g., esters like ethyl acetate, isoamyl acetate,",
+    "The odor profile of **50% peach + 50% almond** is characteristic of:\n\n- **Peach**: sweet, fruity"
+  ],
+  "strawberry": [
+    "**Strawberry (ground-truth aroma)** is characterized by a distinct bouquet of volatile compounds, primarily:\n\n- **Ethyl acetate**",
+    "The primary food aroma of **strawberry** (ground-truth) is dominated by **ethyl acetate**, but more characteristically, the",
+    "Strawberry aroma is characterized by a sweet, fruity odor dominated by esters (e.g., ethyl butanoate), alde",
+    "**Dominant ingredient:** **Strawberry esters**, particularly **(E)-\u03b1-ethyl 3-methylbutanoate** (",
+    "**Strawberry (ground-truth aroma profile):**\n\n- **Primary notes:** Sweet, fruity, floral, with bright citrus undert"
+  ],
+  "hazelnut": [
+    "**Hazelnut ground-truth aroma profile** is characterized by:\n\n- **Primary notes:** nutty, toasty, sweet,",
+    "The primary food aroma of **hazelnut** (ground-truth) is dominated by **hexanal**, a green, fresh,",
+    "The ground-truth hazelnut aroma is characterized by a sweet, nutty, toasty, and slightly buttery odor with dominant notes",
+    "**Dominant ingredient:** **\u03b1-pinene** (a monoterpene) is typically the primary contributor to a fresh,",
+    "**Hazelnut (ground)** ground-truth aroma profile is dominated by:\n\n- **Primary notes:** toasty, nutty,"
+  ],
+  "cumin": [
+    "**Answer:** The ground-truth aroma profile for **cumin (seed/spice)** is dominated by:\n\n- **Primary compounds**:",
+    "The primary food aroma of **cumin** (Cuminum cyminum) is dominated by **thioether compounds**, particularly",
+    "The ground-truth aroma profile of **cumin** is characterized by a dominant **warm, earthy, pungent, and",
+    "**Dominant ingredient:** **Cumin (Cuminum cyminum)** \u2014 the primary odor compound is **cuminaldehyde",
+    "**Cumin (cumin seeds/ground)** has a characteristic warm, earthy, slightly pungent aroma with notes of **nut"
+  ],
+  "nutmeg": [
+    "**Nutmeg (Myristicin, 6-Meethyldihydrothymol, etc.)**\n\nThe ground-tr",
+    "The primary food aroma of **nutmeg** (the spice) in ground form is dominated by **vanillin**, a key compound responsible",
+    "Nutmeg\u2019s ground-truth aroma is characterized by a dominant sweet, spicy, and slightly bitter note with prominent esters (e",
+    "**Dominant ingredient:** **Nutmeg oil (myristicin, 1,3-benzodioxole derivatives)** \u2014",
+    "**Nutmeg** is identified by a warm, sweet, spicy, and slightly bitter aroma with notes of **clove, cinnamon"
+  ],
+  "80% almond and 20% orange": [
+    "The odor sample matches a **blend of ground almonds (80%) and oranges (20%)** \u2014 likely a mixed snack, coating",
+    "The primary food aroma in this blend (80% almond, 20% orange) is **almond**, as it constitutes the dominant component",
+    "The ground-truth aroma profile is a dominant **almond** note (80%) with a prominent **orange** top/heartiness",
+    "Based on the ground-truth composition (80% almond, 20% orange), the **dominant** aroma compounds would be those characteristic",
+    "The odor profile (80% almond, 20% orange) is characteristic of **almond-flavored citrus desserts or pastries"
+  ],
+  "33% strawberry and 33% clove and 33% coriander": [
+    "The odor sample matches a **mixed-herb/spice blend** where:\n\n- **Strawberry (33%)** \u2192",
+    "The primary food aroma in this blend (33% each of strawberry, clove, and coriander) is **strawberry",
+    "The aroma profile is a balanced blend of sweet berry (strawberry), pungent spice (clove), and citrusy herb",
+    "Based on the given ground-truth composition (33% strawberry, 33% clove, 33% coriander), the",
+    "This blend is characteristic of **spiced, sweet-and-pungent savory dishes** where three distinct aromas dominate:\n\n- **St"
+  ],
+  "80% banana and 20% mango": [
+    "The odor sample matches a **banana-mango flavor blend** (or a single fruit product containing both). \n\n- **Banana**",
+    "The primary food aroma in this mixture (80% banana, 20% mango) is **banana**, as it constitutes the majority component",
+    "The aroma is dominated by sweet, caramel-like notes from ripe bananas (e.g., ethyl acetate, isoallyl acetate) with a",
+    "For a ground-truth blend of **80% banana** and **20% mango**, the dominant aroma compounds come primarily from:\n\n###",
+    "The dominant odor is that of **ripe banana** (sweet, creamy, fruity with notes of banana, green apple, and"
+  ],
+  "80% almond and 20% mango": [
+    "The odor sample matches a **blend of ground almonds (80%) and fresh mango (20%)**. This is a typical sensory",
+    "The primary food aroma in this blend (80% almond, 20% mango) is **almond**, as it constitutes the dominant",
+    "The ground-truth aroma is a dominant **almond** base (rich, nutty, with esters like ethyl acetate and lactones",
+    "Based on the ground-truth composition (80% almond, 20% mango), the **dominant** aroma compounds will be those",
+    "The odor profile dominated by **almond** (nutty, creamy, slightly sweet) with a **mango** accent (t"
+  ],
+  "50% almond and 50% cumin": [
+    "The odor sample is a **blend of ground almonds (50%) and ground cumin seeds (50%)**. \n\n- Almond",
+    "The primary food aroma in a blend of **50% almond** and **50% cumin** will be dominated by the stronger, more",
+    "The aroma profile features dominant nutty, creamy notes from almond (e.g., vanillin, lactones) blended with warm, earth",
+    "Based on the ground-truth blend of **50% almond** and **50% cumin**, the dominant aroma compounds come from:\n\n-",
+    "The odor profile from **50% almond + 50% cumin** is dominated by:\n\n- **Almond**: nutty, sweet"
+  ],
+  "tomato": [
+    "**Answer:** The ground-truth food aroma composition for **tomato** is characterized by a dominant **green, fruity, and acidic",
+    "The primary food aroma of fresh tomato is **ethyl acetate** (a fruity ester) along with **acetaldehyde**, **trans-",
+    "The ground-truth aroma profile of fresh tomato is dominated by **ethanol-derived esters** (e.g., ethyl butanoate,",
+    "**Dominant ingredient:** **Ethyl acetate** (often as ethyl butyrate or ethyl propionate) \u2014 but for tomato",
+    "**Tomato (raw, fresh)** has the following characteristic aroma compounds:\n\n- **Primary:** Ethyl acetate, 2-methylbutanal"
+  ],
+  "50% clove and 50% garlic": [
+    "The odor sample matches a **blend of ground cloves (Cinnamomum verum) and crushed garlic** \u2014 roughly equal",
+    "The primary food aroma in a blend of **50% clove** and **50% garlic** is dominated by the **clove**",
+    "The aroma profile is a dominant, warm, pungent blend of sweet, spicy, and savory notes characteristic of fermented or roasted",
+    "The aroma of **clove** (Syzygium aromaticum) is dominated by **eugenol**, **1,8-c",
+    "The odor is **clove-garlic** \u2014 a distinctive, warm, pungent aroma combining the sweet-spicy notes of cl"
+  ],
+  "almond": [
+    "**Almond (ground-truth aroma)** is characterized by a distinct profile dominated by:\n\n- **Primary volatiles:** \u03b1-pin",
+    "The primary food aroma of ground-truth **almond** is dominated by **hexanal**, a green, fresh, grassy aldehyde with",
+    "Almond's ground-truth aroma is characterized by a sweet, nutty base with dominant notes of caramel, toasty, and fru",
+    "**Dominant ingredient:** **Allyl acetate** (and related aldehydes like **hexanal**, **nonanal**)",
+    "**Almond (ground)** has a characteristic, warm, nutty aroma dominated by:\n\n- **Esters**: ethyl acetate, isoam"
+  ],
+  "clove": [
+    "**Clove (Syzygium aromaticum) essential oil** is characterized by a dominant **clove aldehyde** (4-methyl-",
+    "The primary food aroma of **clove** (Syzygium aromaticum) is dominated by **thymol** (a mon",
+    "Clove oil emits a dominant, sweet-bitter, spicy, and slightly medicinal odor characterized by compounds like eugenol,",
+    "**Dominant ingredient:** Clove oil (eugenol, primarily) \u2014 the primary odor compound is **eugenol**, which",
+    "**Clove (Syzygium aromaticum)** has a characteristic ground-truth aroma composed primarily of:\n\n- **Eugenol**"
+  ],
+  "80% clove and 20% orange": [
+    "The odor profile of **clove (Syzygium aromaticum)** is dominated by eugenol, methyl eugenol, and",
+    "The primary food aroma in this blend (80% clove, 20% orange) is **clove**, as it constitutes the majority",
+    "The ground-truth aroma is a dominant **clove (Clove oil, mainly eugenol)** base with a secondary **orange",
+    "Based on the ground-truth composition (80% clove, 20% orange), the **dominant** ingredient is **clove",
+    "This odor profile \u2014 **80% clove (clove oil/thymol derivatives) + 20% orange** \u2014 is characteristic"
+  ],
+  "80% mango and 20% almond": [
+    "The odor sample matches a **mango-almond blend** (or a flavor compound mixture) where:\n\n- **80% mango",
+    "The primary food aroma in this blend (80% mango, 20% almond) is **mango**, as it constitutes the dominant",
+    "The aroma profile features dominant sweet, fruity notes from ripe mango (e.g., esters like ethyl butanoate, limon",
+    "Based on the ground-truth composition (80% mango, 20% almond), the **dominant** aroma compounds would be those",
+    "The odor profile (80% mango, 20% almond) is characteristic of **mango-almond fusion desserts or snacks"
+  ],
+  "peanuts": [
+    "**Peanut flavor (ground-truth)** is characterized by a complex blend of volatile compounds, primarily:\n\n- **Alkylated",
+    "The primary food aroma in ground-truth peanut samples is **roasted/grilled nutty, toasty, and slightly bitter** notes",
+    "The ground-truth aroma profile of raw peanuts is characterized by a dominant sweet, nutty, and buttery base with prominent notes of",
+    "**Dominant ingredient:** **Alkylphenols / specific volatile compounds** \u2014 but for peanut aroma, the most characteristic dominant odor",
+    "**Peanut aroma profile (ground-truth):**\n\n- **Primary notes:** roasted, nutty, toasty, with a sweet"
+  ],
+  "50% orange and 50% almond": [
+    "The odor sample matches a **blend of orange extract (e.g., orange peel oil) and almond extract/almond flavoring**",
+    "The primary food aroma in a blend of **50% orange and 50% almond** is determined by which component dominates perception or has higher",
+    "The aroma profile features dominant citrus (orange) and nutty/floral notes (almond), evoking a blended, fresh-to",
+    "**Dominant ingredient:** **Orange** (primary terpenes like limonene, \u03b1-pinene, \u03b3-terpin",
+    "The odor profile of **50% orange + 50% almond** is characteristic of:\n\n- **Almond-flavored desserts or"
+  ],
+  "80% coriander and 20% orange": [
+    "The odor profile of **80% coriander (Coriandrum sativum) and 20% orange** is characteristic of",
+    "The primary food aroma in this blend (80% coriander, 20% orange) is **coriander** \u2014 specifically,",
+    "The ground-truth aroma is a dominant **coriander (cilantro) note at 80%** with a secondary **orange",
+    "Based on the given ground-truth composition (80% coriander, 20% orange), the **dominant** ingredient is **",
+    "This odor profile \u2014 **80% coriander (coriandrum sativum) + 20% orange** \u2014 is characteristic"
+  ],
+  "80% apple and 20% pear": [
+    "The odor sample matches a **mix of apples and pears** (80% apple, 20% pear) \u2014 i.e.,",
+    "The primary food aroma in this blend (80% apple, 20% pear) is **apple** \u2014 it dominates at 80%,",
+    "The ground-truth aroma profile is a dominant **apple** note (80%) with a secondary **pear** character (20%), characteristic",
+    "For a ground-truth blend of **80% apple** and **20% pear**, the dominant aroma compounds will be those characteristic of each",
+    "The dominant aroma profile (80% apple, 20% pear) points to a **fruit-based dessert or baked good** with strong sweet"
+  ],
+  "mugwort": [
+    "**Mugwort (Artemisia vulgaris)** is a herbaceous, slightly medicinal/earthy aroma found primarily as a flavoring",
+    "The primary food aroma of **mugwort** (Artemisia vulgaris) in culinary contexts is dominated by **estragole**",
+    "Mugwort (Artemisia vulgaris) emits a pungent, herbal, slightly medicinal odor dominated by **thioph",
+    "**Dominant ingredient:** Mugwort (Artemisia vulgaris) contributes its characteristic **herbaceous, slightly medicinal, and",
+    "**Mugwort (Artemisia absinthium)** has a characteristic **anise-like, licorice, and slightly medicinal or"
+  ],
+  "50% banana and 50% mango": [
+    "The odor sample is a **blend of equal parts banana and mango** \u2014 i.e., a mixed fruit flavor profile where:\n\n-",
+    "The primary food aroma in a 50/50 mixture of banana and mango is **banana** (or more precisely, the dominant odor",
+    "The aroma profile is a sweet, tropical blend featuring ripe banana esters (e.g., ethyl acetate, isoamyl acetate) paired with",
+    "For a blend of **50% banana** and **50% mango**, the dominant aroma compounds come from each fruit\u2019s primary volat",
+    "The odor profile from **50% banana + 50% mango** is dominated by:\n\n- **Banana**: sweet, cream"
+  ],
+  "mustard": [
+    "**Mustard (ground-truth aroma profile)** is characterized by a dominant **thiol/mercaptan** note from sulfur-containing",
+    "The primary food aroma in **mustard** (e.g., Dill, white/green mustard) is dominated by **thiols",
+    "Mustard has a sharp, pungent aroma dominated by **thioether compounds** (e.g., methyl mercaptan,",
+    "**Dominant ingredient:** **Mustard oil (glutathione-derived thioether compounds)** \u2014 specifically, the characteristic *",
+    "**Mustard (ground, raw)** has a sharp, pungent, spicy aroma dominated by:\n\n- **Acetic acid"
+  ],
+  "50% strawberry and 50% almond": [
+    "The odor sample is a **blend of 50% strawberry (fruit) and 50% almond (nut)** \u2014 i.e",
+    "The primary food aroma in a mixture of 50% strawberry and 50% almond is **almond** (or more precisely,",
+    "The aroma profile features dominant sweet, fruity notes from strawberries (e.g., ethylene glycol esters like ethyl acetate, phenylacetal",
+    "Based on the ground-truth composition of **50% strawberry** and **50% almond**, the dominant aroma compounds would be those characteristic",
+    "The odor profile of **50% strawberry + 50% almond** is dominated by:\n\n- **Strawberry**: sweet, fru"
+  ],
+  "walnuts": [
+    "**Walnut (ground) aroma profile**\n\nThe ground-truth odor of **walnuts (raw, ground)** is characterized by:",
+    "The primary food aroma of ground walnuts is dominated by **green, nutty esters**, particularly:\n\n- **(E)-\u03b1-ally",
+    "Walnut aroma is characterized by a sweet, nutty base with dominant esters (e.g., hexanal, hexenol),",
+    "**Dominant ingredient:** **\u03b1-pinene** (a monoterpene) is typically the primary contributor to the fresh,",
+    "**Walnut (Juglans spp.) ground aroma** is characterized by:\n\n- **Primary notes:** nutty, toasty,"
+  ],
+  "kiwi": [
+    "**Answer:** The ground-truth composition for a **kiwi (green) flavor/aroma** typically includes:\n\n- **Ethyl",
+    "The primary food aroma of **kiwi** (Citrus \u00d7 sinensis) is dominated by **green apple/green fruit notes**, with",
+    "The ground-truth aroma profile of kiwi is characterized by a sweet, tangy, and fruity scent dominated by esters (e",
+    "**Dominant ingredient:** **Ethyl acetate** (often with a strong **ethyl propionate**) \u2014 the primary odorants for",
+    "**Kiwi (Citrus \u00d7 sinensis) \u2013 ground-truth aroma profile**\n\n- **Dominant notes:** bright, fresh citrus"
+  ],
+  "chives": [
+    "**Chives (Allium schoenoprasum)** ground-truth aroma profile typically includes:\n\n- **Primary volatile compounds:**\n  -",
+    "The primary food aroma of **chives** (Allium schoenoprasum) is dominated by **thiols**, particularly:",
+    "Chives emit a fresh, green, onion-like aroma dominated by sulfur compounds (e.g., thiosulfinates) with notes of",
+    "**Dominant ingredient:** **Allicin** (from allium compounds) \u2014 the primary odorant, giving a sharp, pung",
+    "**Chives (Allium schoenoprasum)** have a characteristic **fresh, onion-like, slightly pungent green** aroma"
+  ],
+  "turnip": [
+    "**Turnip (raw, fresh)** has a characteristic odor profile dominated by:\n\n- **Primary compound:** *Ethyl acetate* (especially",
+    "The primary food aroma of ground-truth turnip (Brassica rapa) is **green onion/green pepper** notes, dominated",
+    "The ground-truth aroma profile of raw turnip is dominated by a sweet, pungent, and slightly bitter odor characterized by esters",
+    "**Turnip (raw, fresh)** \u2014 ground-truth aroma profile:\n\n- **Dominant:**  \n  - *Ethyl acetate",
+    "**Turnip (Brassica rapa)** has a characteristic **pungent, earthy, and slightly bitter** odor with notes of"
+  ],
+  "50% apple and 50% pear": [
+    "The odor profile of **50% apple + 50% pear** is characteristic of a **fruit-based flavor blend**, specifically resembling:\n\n-",
+    "The primary food aroma in a 50/50 mixture of apple and pear is **green apple** (also described as green pear or apple",
+    "The aroma is a sweet, fruity scent dominated by esters (e.g., ethyl acetate, propionate esters) and al",
+    "For a blend of **50% apple** and **50% pear**, the dominant aroma compounds will be those characteristic of each fruit, with",
+    "The odor profile from **50% apple + 50% pear** is dominated by:\n\n- **Apple**: green apple, cinnamon, fru"
+  ],
+  "cabbage": [
+    "**Cabbage (Brassica oleracea) ground-truth aroma profile**\n\nThe dominant odor compounds in fresh, raw cabbage include",
+    "The primary food aroma of **cabbage** (Brassica oleracea var. capitata) is dominated by **green,",
+    "The ground-truth aroma profile of raw cabbage is dominated by sharp, pungent sulfur compounds (e.g., ethanethiol, methyl",
+    "**Dominant ingredient:**  \n- **Ethyl acetate (EA)** \u2013 typically 20\u201340% of the odor profile, giving",
+    "**Cabbage (Brassica oleracea, raw)** has a characteristic **green, pungent, slightly sour aroma**"
+  ],
+  "saffron": [
+    "**Saffron (Crocus sativus stigmas)** is a spice with a distinctive, sweet, floral, and slightly",
+    "The primary food aroma of **saffron** (Crocus sativus stigmas) is dominated by **thioph",
+    "Saffron\u2019s ground-truth aroma is characterized by a complex blend of floral, sweet, and spicy notes\u2014dominated by **",
+    "**Dominant ingredient:** Saffran (the compound itself, primarily **aflavonoid saponins**, especially **saff",
+    "**Saffron (Crocus sativus stigmas)** has a distinctive, warm, floral, and slightly bitter aroma with"
+  ],
+  "angelica": [
+    "**Answer:** The odor sample is most likely **angelica root (Angelica sinensis) powder/ground leaves**, a traditional Chinese",
+    "The primary food aroma of **angelica** (Angelica sinensis) is dominated by **thiophenes**, particularly:\n\n-",
+    "Angelica (wild ginger) releases a pungent, spicy, and slightly medicinal aroma dominated by **thiophenes",
+    "**Dominant ingredient:** **Angelica sinensis (Wild ginger)** \u2014 the primary source of its characteristic aroma.\n\n**Secondary",
+    "**Angelica (e.g., *Angelica sinensis*, wild ginger or Chinese angelica)** produces a distinctive aroma characterized by"
+  ],
+  "50% pear and 50% almond": [
+    "The odor sample is a **blend of 50% pear (apple) and 50% almond** \u2014 i.e., it matches",
+    "The primary food aroma in a blend of 50% pear and 50% almond is **almond** (or more precisely, the",
+    "The aroma profile features sweet, creamy notes from ripe pears (e.g., esters like ethyl acetate, isoamyl acetate)",
+    "For a ground-truth blend of **50% pear** and **50% almond**, the dominant aroma compounds come from each fruit/aller",
+    "The odor is dominated by the **fruity, sweet, floral notes of ripe pear** (e.g., green apple-like, citrus"
+  ],
+  "80% pear and 20% apple": [
+    "The odor sample matches a **pear-flavored food** with a dominant component profile of **80% pears and 20%",
+    "The primary food aroma in this blend (80% pear, 20% apple) is **pear-derived**. Pear dominates the sensory profile",
+    "The aroma profile features dominant sweet, fruity volatiles such as ethyl acetate, isoamyl acetate (apple), and esters like",
+    "Based on the ground-truth composition (80% pear, 20% apple), the **dominant** aroma compounds would be those characteristic",
+    "The odor profile dominated by **pear** (80%) with a secondary **apple** note (20%) suggests the food is primarily **"
+  ],
+  "50% almond and 50% garlic": [
+    "The odor sample is a **blend of ground almonds (50%) and minced/ground garlic (50%)**. \n\n- Al",
+    "The primary food aroma in a blend of **50% almond** and **50% garlic** will be dominated by whichever component contributes more to",
+    "The aroma profile features dominant nutty, buttery notes from almond (e.g., lactones, aldehydes) blended with p",
+    "**Dominant ingredient:** Almond (primary, ~50% of the odor profile).\n\n**Secondary/contributing ingredients:**",
+    "The odor is dominated by **almond** (nutty, sweet, creamy) with a sharp, pungent **garlic"
+  ],
+  "50% orange and 50% clove": [
+    "The odor profile of **50% orange (Citrus limon) + 50% clove (Syzygium aromaticum)**",
+    "The primary food aroma in a mixture of **50% orange** and **50% clove** is determined by which component dominates perception or",
+    "The aroma profile is a balanced blend of bright citrus (orange) and sharp, pungent spice (clove), evoking a",
+    "The aroma of **50% orange + 50% clove** is a classic blend that combines the primary terpenes/phenols",
+    "This blend \u2014 **50% orange + 50% clove** \u2014 is characteristic of:\n\n- **Orange peel oil** (cit"
+  ],
+  "chamomile": [
+    "**Chamomile (Matricaria chamomilla) essential oil** is identified as the source.\n\nKey aroma constituents typically detected in",
+    "The primary food aroma in chamomile (as a ground-truth food sample) is dominated by **estragole** (3,",
+    "Chamomile\u2019s ground-truth aroma is characterized by a sweet, floral note with dominant esters (e.g., 6-n",
+    "**Dominant ingredient:** **Linalool** (a terpene alcohol, floral/floral-herbaceous) \u2014",
+    "**Chamomile (Matricaria chamomilla) aroma profile**\n\n- **Primary notes:** Sweet, floral, slightly citrusy"
+  ],
+  "apple": [
+    "**Answer:** The ground-truth food aroma composition for \"apple\" typically includes:\n\n- **Ethyl acetate** (ethyl acetoacet",
+    "The primary food aroma of **apple** (as a ground-truth reference) is dominated by **esters**, particularly:\n\n- **(E",
+    "The ground-truth apple aroma is characterized by a sweet, fruity odor dominated by esters (e.g., ethyl acetate), alde",
+    "**Dominant ingredient:** **Ethyl acetate (EA)** \u2014 typically 20\u201340% of the odor profile, giving a sharp",
+    "**Apple (ground-truth aroma profile)**  \n- **Dominant notes:** Green apple, sweet-citrus, fruity ester"
+  ],
+  "chervil": [
+    "**Chervil (Petroselinum crispum) essential oil** has a characteristic aroma profile dominated by:\n\n- **Primary compounds:**",
+    "The primary food aroma of **chervil** (a herb) is dominated by **green, grassy, and slightly peppery notes",
+    "Chervil emits a fresh, grassy, slightly peppery aroma dominated by green leaf notes (e.g., 2-methylbut",
+    "**Dominant ingredient:** **Chervil (anise-type, *Pimpinella chinensis*)** \u2014 the primary odor compound",
+    "**Chervil (an herb, *Dillipedium* or *Enasma*)** \u2014 ground-truth aroma profile:"
+  ],
+  "pistachios": [
+    "**Pistachio (ground) aroma profile** is characterized by:\n\n- **Primary notes:** green apple, almond, sweet vanilla,",
+    "The primary ground-truth aroma for **pistachios** (peanut-like, nutty, slightly sweet) is dominated by",
+    "The ground-truth aroma profile of pistachios features a dominant sweet, nutty, and slightly floral scent with prominent notes of green apple",
+    "**Dominant ingredient:** **Pistachio aldehyde (e.g., 2-acetyl-3-methylbutanal, or related",
+    "**Pistachio (ground) aroma profile**\n\n- **Primary notes:** Sweet, nutty, slightly sweet with hints of green apple"
+  ],
+  "mango": [
+    "**Mango (fresh, ripe)** is characterized by a complex aroma profile dominated by:\n\n- **Primary volatiles:**  \n  -",
+    "The primary food aroma of **mango** is dominated by **esters**, particularly:\n\n- **(E)-3,7-dimethyl",
+    "The ground-truth aroma profile of mango is characterized by sweet, fruity esters (e.g., ethyl butanoate, methyl",
+    "**Dominant ingredient:** **Methional (methyl 2,4-dimethyl-3,5-hexadien",
+    "**Mango (fresh, ripe)** has the following characteristic aroma compounds:\n\n- **Primary volatiles:** Limonene, ethyl acetate"
+  ],
+  "avocado": [
+    "**Avocado (ground-truth aroma profile)** is characterized by a dominant **green, buttery, creamy scent** with key",
+    "The primary food aroma of **avocado** (in its fresh, ripe form) is dominated by **green, fruity esters",
+    "The ground-truth aroma profile of avocado is characterized by a sweet, creamy base with green, grassy notes (ethyl acetate,",
+    "**Dominant ingredient:** **2-ethylhexyl acetate** (a fruity, green/avocado-like ester) is",
+    "**Avocado (ground-truth aroma profile):**\n\n- **Primary notes:** Ripe, creamy, buttery, with a"
+  ],
+  "cloves": [
+    "**Cloves (or a blend containing clove essential oil)** is identified as the primary source of the ground-truth aroma.\n\nKey volatile",
+    "The primary food aroma of **cloves** (Syzygium aromaticum) is dominated by **thymol** and **e",
+    "The ground-truth aroma profile of **cloves** is characterized by a dominant **thyme-like, sweet, spicy, and slightly",
+    "**Dominant ingredient:** **Clove oil** (primarily **eugenol**, ~70\u201380% of the odor)",
+    "**Cloves** produce a characteristic **spicy, sweet, and pungent** aroma dominated by:\n\n- **Eugenol**"
+  ],
+  "peach": [
+    "**Peach (ground-truth aroma profile)** is characterized by a dominant **ethyl acetate**, **isopropenyl acetate**, **",
+    "The primary food aroma of **peach** is dominated by **ethyl acetate**, but more characteristically, the dominant odorants in fresh ripe",
+    "The ground-truth aroma profile for peach is characterized by sweet, jammy fruit notes with dominant esters like ethyl acetate, isoam",
+    "**Dominant ingredient:** **Ethyl acetate** (often with a strong **ethyl propionate**) \u2014 the primary odorants for",
+    "**Peach (ground-truth aroma profile):**\n\n- **Primary notes:** ripe fruit, sweet, floral, with hints of jasmine"
+  ],
+  "ginger": [
+    "**Ginger (Zingiber officinale) essential oil / ground ginger flavor profile**\n\nThe characteristic aroma of **ground-ginger/ging",
+    "The primary food aroma of **ginger** (Zingiber officinale) is dominated by **thioether compounds**, particularly:\n\n-",
+    "The ground-truth aroma profile of fresh ginger is characterized by sharp, pungent notes of **clove-like (eugenol)**,",
+    "**Dominant ingredient:** **Gingerol** (the primary pungent compound, responsible for the sharp, spicy odor).",
+    "**Ginger (Zingiber officinale) \u2014 ground-truth aroma profile:**\n\n- **Primary notes:** Pungent, spicy"
+  ],
+  "star anise": [
+    "**Star anise (Illicium verum)** is a key spice whose characteristic aroma profile includes:\n\n- **Primary notes:** Licor",
+    "The primary food aroma of **star anise** (Illicium verum) is dominated by **anethole**, a key compound",
+    "Star anise releases a characteristic aroma dominated by **furanone, esters (e.g., ethyl 2-methylbutanoate),",
+    "**Star anise (Illicium verum)** is a spice with a characteristic licorice-like, sweet, and slightly medicinal aroma",
+    "**Star anise** is identified by its **distinctive licorice-like, sweet, and slightly medicinal aroma**. The primary volatile compounds"
+  ],
+  "brussel sprouts": [
+    "**Brussel sprouts (ground-truth aroma profile)** typically contains the following key volatiles:\n\n- **Eugenol**",
+    "The primary aroma compound in ground-truth brussel sprouts is **ethyl acetate** (often with significant contributions from **2-phen",
+    "Brussel sprouts emit a pungent, green, slightly bitter aroma dominated by **green leaf volatiles** such as (",
+    "**Dominant aroma compound:** (E)-\u03b2-ocimene, a monoterpene with a characteristic green, grassy",
+    "**Brussels sprouts** have a characteristic **green, grassy, and slightly bitter** aroma with notes of:\n\n- Fresh green"
+  ],
+  "80% clove and 20% almond": [
+    "The odor sample matches a **clove\u2013almond blend** (e.g., a spice mix, nutty/spicy flavoring",
+    "The primary food aroma in this blend (80% clove, 20% almond) is **clove**, as it constitutes the majority",
+    "The ground-truth aroma is a dominant **clove (Clove oil, mainly eugenol)** base with a secondary **almond",
+    "Based on the ground-truth composition (80% clove, 20% almond), the **dominant** ingredient is **clove",
+    "This odor profile \u2014 **80% clove (clove oil/essential oil notes)** with **20% almond** \u2014 is characteristic of"
+  ],
+  "potato": [
+    "**Answer:** The ground-truth food aroma composition for **potato** is characterized by a dominant **sulfur-containing compounds**, primarily",
+    "The primary food aroma of ground-truth potato is **ethyl mercaptan (EtMH)** \u2014 a sulfur-containing thiol responsible for the",
+    "The ground-truth aroma profile of a raw potato is dominated by **green, earthy, and sweet notes** (e.g.,",
+    "**Dominant ingredient:** **Ethyl acetate (EA)** \u2014 typically 10\u201330% of the odor profile, often as a",
+    "**Potato (raw, cooked)** has characteristic ground-truth aroma compounds including:\n\n- **Ethanol** (volatile alcohol)"
+  ],
+  "banana": [
+    "**Banana** is a fruit, so its ground-truth aroma composition consists of characteristic volatile compounds such as:\n\n- **Ethyl",
+    "The primary food aroma of **banana** is dominated by **ethyl vinyl ether (EVE)** and **2-furfuryl methyl ketone",
+    "Banana's ground-truth aroma is characterized by sweet, creamy, and fruity notes\u2014primarily due to compounds like",
+    "**Dominant ingredient:**  \n- **Ethyl acetate** (ethyl vinyl ether) \u2013 the primary volatile responsible for the sweet, fru",
+    "**Banana (ground-truth aroma profile)**  \n- **Dominant notes:** Sweet, creamy, fruity, with"
+  ],
+  "50% banana and 50% clove": [
+    "The odor sample is a **blend of 50% banana and 50% clove** (alligator pepper). \n\n- **",
+    "The primary food aroma in a mixture of 50% banana and 50% clove is **clove** (the dominant/most",
+    "The aroma is a sweet, creamy banana base (ethyl propyl sulfate, isoallyl acetate) blended with sharp, pungent",
+    "The aroma of **50% banana + 50% clove** is a classic \"banana-clove\" or \"cinnamon-banana",
+    "The odor is dominated by **banana** (sweet, caramel-like, fruity) with a sharp, pungent note from"
+  ],
+  "50% apple and 50% almond": [
+    "The odor sample is a **blend of equal parts apple and almond** \u2014 i.e., it contains roughly:\n\n- **Apple-derived vol",
+    "The primary food aroma in a blend of 50% apple and 50% almond is **almond** (or more precisely, the",
+    "The aroma profile features dominant esters and aldehydes characteristic of both fruit and nut volatiles\u2014primarily ethyl acetate, prop",
+    "For a ground-truth blend of **50% apple** and **50% almond**, the dominant aroma compounds come from each fruit/aller",
+    "The odor profile of **50% apple + 50% almond** is dominated by:\n\n- **Apple**: sweet, fruity, green"
+  ],
+  "50% peach and 50% strawberry": [
+    "The odor sample matches a **peach-strawberry blend** (e.g., a fruit-based confection, jam, or dessert).",
+    "The primary food aroma in a mixture of equal parts peach and strawberry is **strawberry** (or more precisely, the dominant",
+    "The aroma profile features dominant sweet, fruity volatiles such as esters (ethyl acetate, isoamyl acetate) and alde",
+    "For a ground-truth aroma of **50% peach + 50% strawberry**, the dominant aroma compounds come from the primary fruit",
+    "This blend (50% peach, 50% strawberry) is characteristic of **fresh fruit desserts** such as:\n\n- **"
+  ],
+  "80% garlic and 20% clove": [
+    "The odor sample matches a **garlic\u2013clove blend** (e.g., a seasoned spice mix, garlic-infused oil with",
+    "The primary food aroma in this mixture (80% garlic, 20% clove) is **garlic**, as it constitutes the majority",
+    "The ground-truth aroma is a dominant **garlic** note (80%) with a subtle **clove** accent (20%), characteristic",
+    "Based on the given ground-truth composition (80% garlic, 20% clove), the **dominant** aroma compound is that",
+    "The odor profile of **80% garlic + 20% clove** is dominated by the sharp, pungent sulfur compounds from garlic"
+  ],
+  "pecans": [
+    "**Pecans (ground)** ground-truth aroma profile is characterized by:\n\n- **Primary volatiles:** \u03b1-pinene,",
+    "The primary ground-truth aroma for **pecans** (peanut kernels) is dominated by:\n\n- **Alkylated",
+    "The ground-truth aroma profile of pecans is characterized by a dominant sweet, nutty, and buttery odor with prominent notes of to",
+    "**Dominant ingredient:** **Pecan aldehyde (e.g., 2-methylbutanal, 3-methylbutanal)** \u2014",
+    "**Pecan (ground) aroma profile**\n\n- **Primary notes:** toasted, nutty, sweet, caramelized, with"
+  ],
+  "50% mango and 50% almond": [
+    "The odor sample is a **blend of 50% mango extract (or mango flavor compound) and 50% almond extract",
+    "The primary food aroma in a blend of 50% mango and 50% almond is **almond** (or more precisely,",
+    "The aroma profile features sweet, fruity notes from ripe mango (e.g., esters like ethyl butanoate, limonene",
+    "Based on the ground-truth composition of **50% mango** and **50% almond**, the dominant aroma compounds would be those characteristic",
+    "The odor profile of **50% mango + 50% almond** is dominated by:\n\n- **Mango**: sweet, fruity"
+  ],
+  "50% almond and 50% clove": [
+    "The odor sample is a **blend of ground almonds and ground cloves** (or, more precisely, the volatile aroma compounds from",
+    "The primary food aroma in a blend of 50% almond and 50% clove is **clove** (allicin/th",
+    "The ground-truth aroma is a balanced blend of nutty, creamy notes from almond (e.g., vanillin, lactones)",
+    "The aroma of **50% almond + 50% clove** is a classic blend that combines the primary terpenes/aldehyd",
+    "The odor is dominated by **almond** (nutty, sweet, creamy) with a sharp, pungent **clove"
+  ],
+  "80% mango and 20% banana": [
+    "The odor sample matches a **mango-banana blend** (or a fruit-based product containing both mango and banana volatiles).",
+    "The primary food aroma in this mixture (80% mango, 20% banana) is **mango**, as it constitutes the dominant",
+    "The aroma profile features dominant sweet, fruity volatiles from ripe mango (e.g., limonene, estragole)",
+    "Based on the ground-truth composition (80% mango, 20% banana), the **dominant** aroma compounds would be those",
+    "The odor profile dominated by **mango (80%)** and **banana (20%)** points to a fruit-based product with strong sweet"
+  ],
+  "80% strawberry and 20% peach": [
+    "The odor sample matches a **strawberry-flavored fruit product** with a dominant 80% strawberry component and 20%",
+    "The primary food aroma in this mixture (80% strawberry, 20% peach) is **strawberry**, as it constitutes",
+    "The aroma profile is dominated by sweet, fruity volatiles characteristic of fresh berries\u2014specifically high levels of esters (e.g.,",
+    "Based on the ground-truth composition (80% strawberry, 20% peach), the **dominant** aroma compounds would be",
+    "The dominant aroma at **80% strawberry** with a secondary **peach** note strongly suggests:\n\n- **Primary fruit**: Straw"
+  ],
+  "pineapple": [
+    "**Pineapple** is a fruit, so its ground-truth aroma composition includes:\n\n- **Primary volatiles**:  \n  -",
+    "The primary food aroma of **pineapple** is dominated by **ethyl acetate**, but more characteristically, the dominant volatile compounds include:\n\n-",
+    "Pineapple's ground-truth aroma is characterized by bright, sweet citrus notes (limonene, citral) combined with tropical fruit",
+    "**Dominant ingredient:** **Ethyl acetate** (often as a blend with ethyl butyrate, isopropyl acetate)",
+    "**Pineapple (fresh, ripe)** has the following characteristic aroma compounds:\n\n- **Primary volatiles:** Limonene (~30"
+  ],
+  "80% banana and 20% almond": [
+    "The odor sample matches a **banana\u2013almond blend** (e.g., a mixed-fruit snack, nutty-banana flavoring",
+    "The primary food aroma in this mixture (80% banana, 20% almond) is **banana**, as it constitutes the majority component by",
+    "The aroma profile is dominated by sweet, creamy banana volatiles (e.g., 2-furfuryl methyl ketone, ethyl",
+    "Based on the ground-truth composition (80% banana, 20% almond), the **dominant** aroma compounds would be those characteristic",
+    "The dominant odor is that of **ripe banana** (sweet, caramel-like, fruity) with a secondary almond note (nut"
+  ],
+  "80% orange and 20% almond": [
+    "The odor sample matches a **mix of orange extract (e.g., orange zest, citrus oil) and almond extract/almond",
+    "The primary food aroma in this blend (80% orange, 20% almond) is **orange** \u2014 it dominates at 80",
+    "The ground-truth aroma is a dominant **orange** note (80%) with a subtle **almond** background (20%), characteristic",
+    "Based on the ground-truth composition (80% orange, 20% almond), the **dominant** aroma compound is likely a **",
+    "This odor profile \u2014 **80% orange, 20% almond** \u2014 is characteristic of:\n\n- **Citrus-flavored nut-based"
+  ],
+  "50% almond and 50% coriander": [
+    "The odor sample is a **blend of ground almonds (50%) and ground coriander seeds/leaves (50%)**.",
+    "The primary food aroma in a blend of **50% almond** and **50% coriander** would be dominated by the stronger,",
+    "The aroma is a balanced blend of nutty, creamy, and citrusy notes\u2014dominated by green, grassy coriander",
+    "Based on the ground-truth blend of **50% almond** and **50% coriander**, the dominant aroma compounds come from:",
+    "The odor profile of **50% almond + 50% coriander** is dominated by:\n\n- **Almond**: nutty,"
+  ],
+  "80% almond and 20% clove": [
+    "The odor sample matches a **blend of ground almonds (80%) and ground cloves (20%)**. This combination produces a characteristic",
+    "The primary food aroma in this blend (80% almond, 20% clove) is **almond**, as it constitutes the majority",
+    "The ground-truth aroma is a dominant **almond** base (rich, nutty, sweet) with a sharp, pungent",
+    "Based on the ground-truth composition (80% almond, 20% clove), the **dominant** aroma compound is that of",
+    "The odor profile dominated by **almond** (80%) with a distinct **clove** note (20%) is characteristic of:\n\n-"
+  ],
+  "50% apple and 50% banana": [
+    "The odor sample is a **blend of equal parts apple and banana** \u2014 i.e., a mixed fruit flavor profile where:\n\n- **",
+    "The primary food aroma in a blend of 50% apple and 50% banana is **banana** (or more precisely, the dominant",
+    "The aroma profile is a sweet, fruity scent dominated by esters (e.g., ethyl acetate, isoamyl acetate) from ripe",
+    "For a blend of **50% apple** and **50% banana**, the dominant aroma compounds come from each fruit\u2019s primary volatiles",
+    "The odor profile from **50% apple + 50% banana** is dominated by:\n\n- **Apple**: green/apple-like notes ("
+  ],
+  "50% banana and 50% almond": [
+    "The odor sample is a **blend of banana and almond** at equal proportions (50/50). This combination produces a characteristic aroma profile",
+    "The primary food aroma in a mixture of 50% banana and 50% almond is **banana** (the dominant odorant from banana",
+    "The aroma is a sweet, creamy, nutty-banana scent dominated by ripe banana esters (e.g., ethyl propion",
+    "**Dominant ingredient:** Banana (primary)  \n- Key volatiles: **Ethyl vinyl ether**, **2-furf",
+    "The odor is dominated by the **banana** component (sweet, caramel-like, fruity) with a secondary **almond**"
+  ],
+  "80% peach and 20% strawberry": [
+    "The odor sample matches a **peach-strawberry blend** where:\n\n- **Peach (80%)**: Dominant aroma compounds include",
+    "The primary food aroma in this blend (80% peach, 20% strawberry) is **peach**. It dominates due to",
+    "The aroma profile is dominated by sweet, fruity esters (primarily ethyl butanoate, ethyl hexanoate) with a hint",
+    "Based on the ground-truth composition (80% peach, 20% strawberry), the **dominant** aroma compounds would be",
+    "This profile (80% peach, 20% strawberry) corresponds to **ripe stone fruit or fresh berry-based desserts**"
+  ],
+  "60% clove and 30% orange and 10% almond": [
+    "The odor sample matches a **clove-almond-orange flavor profile** typical of:\n\n- **Clove (60%)**: Domin",
+    "The primary food aroma in this blend is **clove**, as it constitutes the largest proportion (60%) of the composition. Clove oil",
+    "The ground-truth aroma profile is a dominant **clove** note (60%), with secondary contributions from **orange** (30%)",
+    "Based on the given ground-truth composition (60% clove, 30% orange, 10% almond), the **dominant",
+    "This profile (60% clove, 30% orange, 10% almond) is characteristic of **spiced baked goods** or"
+  ]
+}

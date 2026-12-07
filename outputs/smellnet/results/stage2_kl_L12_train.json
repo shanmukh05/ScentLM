@@ -1,0 +1,90 @@
+{
+  "injection_layer": 12,
+  "layer_rms": 0.060437824577093124,
+  "adapter_params": {
+    "encoder_params": 254911,
+    "projector_params": 1648065,
+    "total_adapter_params": 1902976
+  },
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.4594,
+      "train_kl": 1.3038,
+      "train_ce": 1.6895,
+      "train_gcms_anchor": 0.1598,
+      "learned_rms_scale": 0.06228
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.0526,
+      "train_kl": 0.9182,
+      "train_ce": 1.2291,
+      "train_gcms_anchor": 0.1646,
+      "learned_rms_scale": 0.06385
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.9537,
+      "train_kl": 0.8221,
+      "train_ce": 1.1288,
+      "train_gcms_anchor": 0.1582,
+      "learned_rms_scale": 0.06514
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.9044,
+      "train_kl": 0.7717,
+      "train_ce": 1.0803,
+      "train_gcms_anchor": 0.1604,
+      "learned_rms_scale": 0.06603
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8721,
+      "train_kl": 0.7406,
+      "train_ce": 1.0461,
+      "train_gcms_anchor": 0.1594,
+      "learned_rms_scale": 0.06663
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.8489,
+      "train_kl": 0.7203,
+      "train_ce": 1.0189,
+      "train_gcms_anchor": 0.1558,
+      "learned_rms_scale": 0.06694
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.8363,
+      "train_kl": 0.7053,
+      "train_ce": 1.0138,
+      "train_gcms_anchor": 0.1539,
+      "learned_rms_scale": 0.06707
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.8279,
+      "train_kl": 0.7022,
+      "train_ce": 0.9927,
+      "train_gcms_anchor": 0.1545,
+      "learned_rms_scale": 0.06712
+    }
+  ],
+  "sanity_generations": {
+    "seen_cinnamon": {
+      "gt": "cinnamon",
+      "gen": "**Cinnamon (cinnamaldehyde)** is the dominant primary aroma compound detected on the ground truth reference.\n\n- **Key odorants:**  \n  - **Cinnam"
+    },
+    "held_out_cashew": {
+      "gt": "cashew",
+      "gen": "**Ground truth for ground-truth (peanut) aroma profile:**\n\n- **Primary dominant odorants:**  \n  - **(E)-\u03b1-Terpineol** \u2013"
+    },
+    "unseen_almond20_coriander80": {
+      "gt": "80% coriander and 20% almond",
+      "gen": "The dominant aroma is **apple** (primary) with a strong **pear/green apple** note. The 50% apple contribution means the scent profile leans toward apples"
+    }
+  },
+  "checkpoint": "/vol/scentlm/smellnet/checkpoints/stage2_kl_L12.pt"
+}
