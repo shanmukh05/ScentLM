@@ -1,0 +1,46 @@
+# Scent Transfer (Stage 1 + Stage 2 + LFM3 Tri-Hybrid Layer Sweep)
+stage1:
+  encoder_type: "cnn_bigru"
+  d_model: 256
+  num_gru_layers: 2
+  dropout: 0.2
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  epochs: 45
+  batch_size: 64
+  label_smoothing: 0.05
+  augment_noise_std: 0.03
+  augment_channel_drop: 0.08
+  # Strictly supervised targets only (zero-shot attributes are NEVER trained on)
+  loss_weights:
+    scene: 1.0
+    material: 1.5
+    object: 1.5
+
+stage2:
+  num_odor_slots: 16
+  projector_heads: 8
+  projector_layers: 2
+  projector_dropout: 0.1
+  injection_layer: 14          # Default mid-late full_attention layer (also swept below)
+  rms_match_scale: true
+  encoder_lr: 8.0e-5
+  projector_lr: 4.0e-4
+  weight_decay: 1.0e-2
+  warmup_ratio: 0.08
+  epochs: 12
+  batch_size: 16
+  grad_accum_steps: 2
+  max_grad_norm: 1.0
+  # Layer sweep covering Layer 0 (soft-prompt), conv, sliding_attention, and full_attention
+  layer_sweep: [0, 2, 6, 10, 12, 13, 14, 15, 16, 18, 22]
+
+eval:
+  # Strictly held-out zero-shot semantic transfer probes (never seen in Stage 1 or Stage 2)
+  zero_shot_attributes:
+    - indoor
+    - material_state
+    - material_composition
+    - material_form
+  num_qualitative_samples: 5
+  interpolation_steps: 9

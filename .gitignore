@@ -1,0 +1,25 @@
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+
+# Node / Web viewer
+viewer/node_modules/
+viewer/dist/
+
+# Large model / data caches
+.cache/
+wandb/
+outputs/checkpoints/
+outputs/cache/
+
+# OS
+.DS_Store

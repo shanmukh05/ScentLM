@@ -1,0 +1,89 @@
+<mxfile host="app.diagrams.net" agent="ScentLM" version="24.7.17">
+  <diagram id="benchmark-and-zeroshot" name="03 - Benchmark Suite &amp; Zero-Shot Verification Protocol">
+    <mxGraphModel dx="1480" dy="880" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="860" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <mxCell id="t0" value="&lt;b&gt;ScentLM Evaluation Matrix: Official NY Smells Benchmarks + Sanity Controls + Zero-Shot Semantic Transfer&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F172A;strokeColor=#334155;fontColor=#F8FAFC;fontSize=16;align=center;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1520" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- Splits Bar -->
+        <mxCell id="sp_obj" value="&lt;b&gt;Split 1: split_objectlevel (Official NY Smells Default)&lt;/b&gt;&lt;br&gt;Unseen object instances in test (5,898 train / 1,036 test)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0284C7;fontSize=12;align=center;" vertex="1" parent="1">
+          <mxGeometry x="40" y="95" width="740" height="55" as="geometry" />
+        </mxCell>
+        <mxCell id="sp_ses" value="&lt;b&gt;Split 2: split_session (Hard Sensor-Drift Split)&lt;/b&gt;&lt;br&gt;Unseen days &amp;amp; sessions in test — tests robustness against polymer drift" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontSize=12;align=center;" vertex="1" parent="1">
+          <mxGeometry x="820" y="95" width="740" height="55" as="geometry" />
+        </mxCell>
+
+        <!-- Track 1 -->
+        <mxCell id="tr1" value="&lt;b&gt;TRACK A · Official Paper Benchmarks&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#475569;strokeWidth=2;verticalAlign=top;spacingTop=8;fontSize=12;" vertex="1" parent="1">
+          <mxGeometry x="40" y="180" width="355" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="tr1_1" value="&lt;b&gt;1. Smellprint MLP&lt;/b&gt;&lt;br&gt;Hand-crafted 32-d vector&lt;br&gt;(Classical floor)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="225" width="315" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="tr1_2" value="&lt;b&gt;2. Raw 1D-CNN Classifier&lt;/b&gt;&lt;br&gt;End-to-end on (sample_raw, baseline_raw)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="305" width="315" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="tr1_3" value="&lt;b&gt;3. Raw Temporal Transformer&lt;/b&gt;&lt;br&gt;Strongest supervised raw baseline" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="385" width="315" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="tr1_4" value="&lt;b&gt;4. Pretrained COIP + Linear Probe&lt;/b&gt;&lt;br&gt;cvlab/new-york-smells-coip&lt;br&gt;(Official paper reference numbers)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#DBEAFE;strokeColor=#2563EB;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="60" y="465" width="315" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Track 2 -->
+        <mxCell id="tr2" value="&lt;b&gt;TRACK B · Scientific Sanity Controls&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF2F2;strokeColor=#DC2626;strokeWidth=2;verticalAlign=top;spacingTop=8;fontSize=12;fontColor=#991B1B;" vertex="1" parent="1">
+          <mxGeometry x="425" y="180" width="355" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="tr2_1" value="&lt;b&gt;5. Text-Only LFM3-1.7B&lt;/b&gt;&lt;br&gt;No olfactory signal injected&lt;br&gt;(Measures pure LLM text prior)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="445" y="225" width="315" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="tr2_2" value="&lt;b&gt;6. Shuffled-Smell Kill Switch&lt;/b&gt;&lt;br&gt;Randomly permutes test sensors&lt;br&gt;(Must collapse to chance — proves no leakage)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=1.5;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="445" y="305" width="315" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="tr2_3" value="&lt;b&gt;7. Serialized-Stats Prompt&lt;/b&gt;&lt;br&gt;Pastes 32 sensor means as text tokens&lt;br&gt;(Proves latent injection &amp;gt; text numbers)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="445" y="395" width="315" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="tr2_4" value="&lt;b&gt;8. Env-Only Ablation&lt;/b&gt;&lt;br&gt;Temp + Humidity + PID only (no polymers)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#DC2626;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="445" y="480" width="315" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- Track 3 -->
+        <mxCell id="tr3" value="&lt;b&gt;TRACK C · Scent Transfer &amp;amp; Layer Sweep&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;strokeWidth=2;verticalAlign=top;spacingTop=8;fontSize=12;fontColor=#047857;" vertex="1" parent="1">
+          <mxGeometry x="810" y="180" width="355" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="tr3_1" value="&lt;b&gt;9. Layer-0 Soft-Prompt Adapter&lt;/b&gt;&lt;br&gt;Injects K=16 odor tokens at embedding layer&lt;br&gt;(Standard VLM/multimodal baseline)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#059669;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="830" y="225" width="315" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="tr3_2" value="&lt;b&gt;10. Mid-Layer Tri-Hybrid Sweep&lt;/b&gt;&lt;br&gt;L ∈ {2, 6, 10, 12, 13, 14, 15, 16, 18, 22}&lt;br&gt;Compares Conv vs. Sliding vs. Full Attn&lt;br&gt;All runs tracked identically in W&amp;amp;B" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1FAE5;strokeColor=#059669;strokeWidth=2;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="830" y="315" width="315" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="tr3_3" value="&lt;b&gt;Supervised Benchmark Metrics&lt;/b&gt;&lt;br&gt;• Scene (8): Top-1 Acc (matches paper)&lt;br&gt;• Material (51): Balanced Acc + Top-1/Top-5&lt;br&gt;• Object (49): Balanced Acc + Top-1/Top-5" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#059669;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="830" y="435" width="315" height="110" as="geometry" />
+        </mxCell>
+
+        <!-- Track 4 -->
+        <mxCell id="tr4" value="&lt;b&gt;TRACK D · Zero-Shot Transfer &amp;amp; Probing&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;strokeWidth=2;verticalAlign=top;spacingTop=8;fontSize=12;fontColor=#C2410C;" vertex="1" parent="1">
+          <mxGeometry x="1195" y="180" width="365" height="390" as="geometry" />
+        </mxCell>
+        <mxCell id="tr4_1" value="&lt;b&gt;Strictly Held-Out Attributes&lt;/b&gt;&lt;br&gt;(NEVER seen in Stage 1 or Stage 2 training)&lt;br&gt;• indoor (indoors / outdoors)&lt;br&gt;• material_state (biotic / abiotic)&lt;br&gt;• material_composition (metal/organic/...)&lt;br&gt;• material_form (ferrous/botanical/...)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEDD5;strokeColor=#EA580C;strokeWidth=1.5;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="1215" y="225" width="325" height="135" as="geometry" />
+        </mxCell>
+        <mxCell id="tr4_2" value="&lt;b&gt;Logit Lens &amp;amp; Attention Analysis&lt;/b&gt;&lt;br&gt;• Layer-by-layer token emergence (L → 23)&lt;br&gt;• Attention mass on 16 odor slots&lt;br&gt;• Latent Scent Mixing (α ∈ [0, 1])" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#EA580C;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="1215" y="375" width="325" height="90" as="geometry" />
+        </mxCell>
+        <mxCell id="tr4_3" value="&lt;b&gt;Blog Artifacts &amp;amp; Web Viewer Bundle&lt;/b&gt;&lt;br&gt;outputs/figures/*.png,svg · outputs/tables/*.md&lt;br&gt;viewer/public/data/demo_bundle.json" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F172A;strokeColor=#38BDF8;fontColor=#F8FAFC;fontSize=11;" vertex="1" parent="1">
+          <mxGeometry x="1215" y="480" width="325" height="65" as="geometry" />
+        </mxCell>
+
+        <!-- Connecting synthesis bar -->
+        <mxCell id="bot" value="&lt;b&gt;Key Scientific Proof:&lt;/b&gt;  Scent Transfer matches/beats raw supervised benchmarks on Scene/Object/Material  +  unlocks Zero-Shot Semantic Reasoning that closed-set classifiers cannot perform  +  collapses under Shuffled-Smell control." style="rounded=1;whiteSpace=wrap;html=1;fillColor=#1E293B;strokeColor=#38BDF8;fontColor=#F8FAFC;fontSize=12;align=center;" vertex="1" parent="1">
+          <mxGeometry x="40" y="600" width="1520" height="50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

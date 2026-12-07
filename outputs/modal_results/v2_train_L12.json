@@ -1,0 +1,170 @@
+{
+  "version": "v2",
+  "injection_layer": 12,
+  "layer_type": "sliding_attention",
+  "best_val_loss": 1.1438,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.2213,
+      "val_loss": 1.8291,
+      "rms": 0.0596
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.3764,
+      "val_loss": 1.7449,
+      "rms": 0.0628
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.2151,
+      "val_loss": 1.6225,
+      "rms": 0.0649
+    },
+    {
+      "epoch": 4,
+      "train_loss": 1.0956,
+      "val_loss": 1.4559,
+      "rms": 0.0664
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.9597,
+      "val_loss": 1.3468,
+      "rms": 0.0673
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.8236,
+      "val_loss": 1.2226,
+      "rms": 0.0677
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.7309,
+      "val_loss": 1.1481,
+      "rms": 0.0678
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.6819,
+      "val_loss": 1.1438,
+      "rms": 0.0679
+    }
+  ],
+  "evolution_snapshots": [
+    {
+      "epoch": 4,
+      "samples": [
+        {
+          "test_idx": 254,
+          "location": "Apartment Setting 1: Kitchen",
+          "ground_truth": "apartment | glass | coffee or tea",
+          "prediction": "The dominant scent profile here reflects lived-in residential air with mildly greasy kitchen air with a hint of lingering ambient moisture. Sensory notes point toward clean dry pavement on steel."
+        },
+        {
+          "test_idx": 36,
+          "location": "Mudd Pizza Shop",
+          "ground_truth": "dining hall | steel | pizza",
+          "prediction": "The dominant notes here carry a crisp, slightly warm plastic with a subtle metallic undertone, matching the cold hallway corridor in a shared space. Sensory-wise, the air feels clean and neutral, which makes the absence of background scent strongly suggestive of a kitchen setting. In the right context, this would appear as a sleek metal surface carrying a faint hint of food (nutritional) from a dining area."
+        },
+        {
+          "test_idx": 4,
+          "location": "Upper Campus West Lawns",
+          "ground_truth": "campus outdoors | tree bark | plant shrub",
+          "prediction": "I detect a scent profile typical of a campus outdoors environment, marked by open breezy air carrying light botanical and ambient city notes. The dominant chemical signature suggests fresh green leaf or grass-like foliage among these characteristics."
+        },
+        {
+          "test_idx": 38,
+          "location": "Avery Library 2",
+          "ground_truth": "library | paper | book",
+          "prediction": "The dominant note here is dry, slightly dusty air rich with aged paper and wooden grain undertones, suggesting a library or archive setting. Surface-level cues point toward a quiet, well-lit space where dry, neutral air carries faint dry, lightly scented wood fibers from surrounding surfaces. The overall impression aligns with a calm, scholarly ambiance."
+        },
+        {
+          "test_idx": 24,
+          "location": "NWC Building 2",
+          "ground_truth": "campus building | steel | metal fixture",
+          "prediction": "I detect a crisp, neutral, slightly warm plastic surface bearing faint metallic undertones with a subtle background air of hallway hallway."
+        }
+      ]
+    },
+    {
+      "epoch": 8,
+      "samples": [
+        {
+          "test_idx": 254,
+          "location": "Apartment Setting 1: Kitchen",
+          "ground_truth": "apartment | glass | coffee or tea",
+          "prediction": "The dominant scent profile reflects lived-in residential air with mild domestic warmth and everyday household traces, matching a apartment setting. Surface-level plastic (thin poly) at the base provides a smooth, neutral background that carries light, dry, slightly sweet food residue, consistent with package or container. In the surrounding atmosphere, the sensor picks up gentle living activity marked by coolness and dryness."
+        },
+        {
+          "test_idx": 36,
+          "location": "Mudd Pizza Shop",
+          "ground_truth": "dining hall | steel | pizza",
+          "prediction": "The dominant cues point to a warm cafeteria air with a crisp, faintly metallic undertone, consistent with food made from metal. Layered underneath is a savory, smooth, slightly woody paper aroma, which aligns with kitchenware made of plastic. In the background, the sensor picks up dry neutral surface notes from an office setting, suggesting it lands on a desk or table near other people."
+        },
+        {
+          "test_idx": 4,
+          "location": "Upper Campus West Lawns",
+          "ground_truth": "campus outdoors | tree bark | plant shrub",
+          "prediction": "The dominant cues here point toward a plant bark or bark-like texture, suggested by the rough, earthy, slightly dry and mineralaceous scent. Sensory qualities include a crisp, fresh green leaf or branch aroma (leaf). In the background, the ambient atmosphere feels like it occurs on a campus outdoors, marked by open breezy air carrying light botanical fragrance."
+        },
+        {
+          "test_idx": 38,
+          "location": "Avery Library 2",
+          "ground_truth": "library | paper | book",
+          "prediction": "The dominant cues here are dry, drypaper with a light, smooth, slightly dusty page aroma, which fits well within a library setting. Layer-wise, the follow-up scent suggests a context where quiet concentration matters most, making the scene feel familiar and academic rather than noisy. In the background, the chemical profile points toward paper made from paper fiber (paper)."
+        },
+        {
+          "test_idx": 24,
+          "location": "NWC Building 2",
+          "ground_truth": "campus building | steel | metal fixture",
+          "prediction": "This scent carries a light, smooth, slightly warm plastic packaging note, most likely made of thermoplastic (thermoplastic)."
+        }
+      ]
+    }
+  ],
+  "real_tasks": {
+    "scene": {
+      "top1": 95.38,
+      "bal_acc": 84.43,
+      "top5": 99.23,
+      "macro_f1": 84.66
+    },
+    "material": {
+      "top1": 18.5,
+      "bal_acc": 5.62,
+      "top5": 45.28,
+      "macro_f1": 4.6
+    },
+    "object": {
+      "top1": 12.31,
+      "bal_acc": 7.39,
+      "top5": 39.23,
+      "macro_f1": 5.93
+    }
+  },
+  "real_composite": 36.13,
+  "shuffled_tasks": {
+    "scene": {
+      "top1": 20.67,
+      "bal_acc": 14.16,
+      "top5": 86.0,
+      "macro_f1": 14.61
+    },
+    "material": {
+      "top1": 14.77,
+      "bal_acc": 4.8,
+      "top5": 29.53,
+      "macro_f1": 2.73
+    },
+    "object": {
+      "top1": 2.67,
+      "bal_acc": 1.33,
+      "top5": 9.33,
+      "macro_f1": 0.98
+    }
+  },
+  "shuffled_composite": 8.93
+}

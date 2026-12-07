@@ -1,0 +1,48 @@
+seed: 42
+
+dataset:
+  repo_id: "cvlab/new-york-smells"
+  config: "olfaction"
+  primary_split: "split_objectlevel"
+  secondary_split: "split_session"
+  seq_len: 32
+  num_sensors: 32
+  use_derivative: true
+  use_env_features: false
+  eps: 1.0e-5
+
+model:
+  base_model_id: "LiquidAI/LFM3-1.7B"
+  hidden_size: 2048
+  num_layers: 24
+  layer_types:
+    - conv
+    - conv
+    - full_attention
+    - conv
+    - sliding_attention
+    - conv
+    - full_attention
+    - conv
+    - sliding_attention
+    - conv
+    - full_attention
+    - conv
+    - sliding_attention
+    - conv
+    - full_attention
+    - conv
+    - sliding_attention
+    - conv
+    - full_attention
+    - conv
+    - sliding_attention
+    - conv
+    - full_attention
+    - conv
+
+paths:
+  outputs_dir: "outputs"
+  figures_dir: "outputs/figures"
+  tables_dir: "outputs/tables"
+  viewer_data_dir: "viewer/public/data"

@@ -1,0 +1,30 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "scentlm"
+version = "0.1.0"
+description = "Scent Transfer: Mid-layer olfactory injection into frozen LiquidAI/LFM3-1.7B"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "datasets>=3.2.0",
+    "huggingface-hub>=0.28.0",
+    "matplotlib>=3.9.0",
+    "modal>=0.73.0",
+    "numpy>=1.26.0",
+    "pandas>=2.2.0",
+    "python-dotenv>=1.0.1",
+    "pyyaml>=6.0.2",
+    "scikit-learn>=1.5.0",
+    "scipy>=1.14.0",
+    "seaborn>=0.13.2",
+    "torch>=2.5.0",
+    "tqdm>=4.67.0",
+    "umap-learn>=0.5.7",
+    "wandb>=0.19.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/scentlm"]

@@ -1,0 +1,149 @@
+{
+  "n_total": 6934,
+  "splits": {
+    "split_objectlevel": {
+      "train": 5868,
+      "null": 30,
+      "test": 1036
+    },
+    "split_session": {
+      "train": 6134,
+      "test": 770,
+      "null": 30
+    },
+    "split_uniform": {
+      "train": 5868,
+      "test": 1036,
+      "null": 30
+    }
+  },
+  "num_classes": {
+    "scene": 8,
+    "material": 51,
+    "object": 49
+  },
+  "zero_shot_attributes": {
+    "indoor": {
+      "non_empty": 6904,
+      "unique_classes": 2,
+      "top_values": [
+        [
+          "indoors",
+          5004
+        ],
+        [
+          "outdoors",
+          1900
+        ]
+      ]
+    },
+    "material_state": {
+      "non_empty": 6904,
+      "unique_classes": 3,
+      "top_values": [
+        [
+          "abiotic",
+          3750
+        ],
+        [
+          "biotic",
+          3104
+        ],
+        [
+          "unlabeled",
+          50
+        ]
+      ]
+    },
+    "material_composition": {
+      "non_empty": 6904,
+      "unique_classes": 7,
+      "top_values": [
+        [
+          "derivative",
+          2122
+        ],
+        [
+          "polymer",
+          1602
+        ],
+        [
+          "metal",
+          1260
+        ],
+        [
+          "natural",
+          982
+        ],
+        [
+          "ceramic",
+          722
+        ],
+        [
+          "rock",
+          166
+        ],
+        [
+          "unlabeled",
+          50
+        ]
+      ]
+    },
+    "material_form": {
+      "non_empty": 6904,
+      "unique_classes": 14,
+      "top_values": [
+        [
+          "wood",
+          1758
+        ],
+        [
+          "plastic",
+          1276
+        ],
+        [
+          "ferrous",
+          974
+        ],
+        [
+          "vegetation",
+          858
+        ],
+        [
+          "decorative",
+          542
+        ],
+        [
+          "textile",
+          326
+        ],
+        [
+          "non-ferrous",
+          286
+        ],
+        [
+          "food",
+          258
+        ],
+        [
+          "structural",
+          180
+        ],
+        [
+          "solid mass",
+          160
+        ],
+        [
+          "terrain",
+          124
+        ],
+        [
+          "animal hide",
+          106
+        ]
+      ]
+    }
+  },
+  "num_sessions": 59,
+  "num_locations": 37
+}

@@ -1,0 +1,123 @@
+<mxfile host="app.diagrams.net" agent="ScentLM" version="24.7.17">
+  <diagram id="end-to-end-pipeline" name="01 - End-to-End Scent Transfer Pipeline">
+    <mxGraphModel dx="1480" dy="900" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="920" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+
+        <!-- Title Banner -->
+        <mxCell id="title" value="&lt;b&gt;ScentLM: End-to-End Scent Transfer Pipeline&lt;/b&gt;&lt;br&gt;&lt;font style=&quot;font-size:12px;color:#475569;&quot;&gt;Raw Cyranose 320 E-Nose Signals → Two-Stage Olfactory Adapter → Mid-Layer Injection into Frozen LFM3-1.7B → Benchmarks, Zero-Shot Transfer &amp;amp; Demo&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F172A;strokeColor=#334155;fontColor=#F8FAFC;fontSize=18;align=center;verticalAlign=middle;arcSize=8;" vertex="1" parent="1">
+          <mxGeometry x="40" y="20" width="1520" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Phase 1 Container -->
+        <mxCell id="p1_bg" value="&lt;b&gt;STEP 1 · RAW OLFACTORY DATA &amp;amp; PREPROCESSING&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F0F9FF;strokeColor=#0284C7;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontColor=#0369A1;fontSize=12;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="40" y="115" width="320" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_ds" value="&lt;b&gt;cvlab/new-york-smells&lt;/b&gt;&lt;br&gt;(olfaction config, ~44 MB)&lt;br&gt;• 5,898 train / 1,036 test&lt;br&gt;• Cyranose 320 (32 polymer sensors)&lt;br&gt;• Official splits: objectlevel &amp;amp; session" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="155" width="280" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_raw" value="&lt;b&gt;Raw Sensor Traces&lt;/b&gt;&lt;br&gt;• baseline_raw: (T_b, 32)&lt;br&gt;• sample_raw: (T_s, 32)&lt;br&gt;• No hand-crafted smellprint shortcut" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#E0F2FE;strokeColor=#0369A1;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="285" width="280" height="85" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_norm" value="&lt;b&gt;Baseline Normalization + Kinetics&lt;/b&gt;&lt;br&gt;1. ΔR/R₀ = (sample - μ_base) / (|μ_base| + ε)&lt;br&gt;2. Temporal derivative Δt = x_t - x_{t-1}&lt;br&gt;3. Train-split per-channel z-score&lt;br&gt;4. Resample/pad → X ∈ ℝ^(32 × 64)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#0284C7;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="60" y="395" width="280" height="105" as="geometry" />
+        </mxCell>
+        <mxCell id="p1_eda" value="&lt;b&gt;Before-Training Analysis&lt;/b&gt;&lt;br&gt;01_before_training_eda.py&lt;br&gt;Waveforms · ΔR/R₀ heatmaps · Session drift" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="60" y="525" width="280" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Phase 2 Container -->
+        <mxCell id="p2_bg" value="&lt;b&gt;STEP 2 · STAGE 1 ENCODER PRETRAINING&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F5F3FF;strokeColor=#7C3AED;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontColor=#6D28D9;fontSize=12;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="400" y="115" width="320" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_enc" value="&lt;b&gt;Olfactory Temporal Encoder&lt;/b&gt;&lt;br&gt;(~2.1M params)&lt;br&gt;• Multi-Scale 1D-CNN (k=3, 5, 7)&lt;br&gt;• 2-Layer Bidirectional GRU (d=256)&lt;br&gt;• Temporal states H ∈ ℝ^(32 × 256)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#7C3AED;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="420" y="160" width="280" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_obj" value="&lt;b&gt;Multi-Task Supervised Loss&lt;/b&gt;&lt;br&gt;(Analogous to Thought Transfer CTC)&lt;br&gt;• Scene (8 classes)&lt;br&gt;• Material (51 classes)&lt;br&gt;• Object (49 classes)&lt;br&gt;+ Gaussian jitter &amp;amp; sensor dropout" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#EDE9FE;strokeColor=#7C3AED;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="420" y="295" width="280" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_wall" value="&lt;b&gt;STRICT ZERO-SHOT FIREWALL&lt;/b&gt;&lt;br&gt;NEVER trained on:&lt;br&gt;indoor · material_state · composition · form" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEE2E2;strokeColor=#DC2626;strokeWidth=2;fontColor=#991B1B;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="420" y="435" width="280" height="75" as="geometry" />
+        </mxCell>
+        <mxCell id="p2_bench" value="&lt;b&gt;Official NY Smells Benchmarks&lt;/b&gt;&lt;br&gt;Smellprint MLP · Raw CNN · Raw Transformer&lt;br&gt;Pretrained COIP Linear Probe" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#64748B;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="420" y="525" width="280" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Phase 3 Container -->
+        <mxCell id="p3_bg" value="&lt;b&gt;STEP 3 · STAGE 2 SCENT TRANSFER (MODAL L4)&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#ECFDF5;strokeColor=#059669;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontColor=#047857;fontSize=12;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="760" y="115" width="380" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_proj" value="&lt;b&gt;Cross-Attention Perceiver Projector&lt;/b&gt;&lt;br&gt;(~6.3M params · Trainable)&lt;br&gt;• K=16 learnable odor queries&lt;br&gt;• 2-layer Cross-Attn over encoder states H&lt;br&gt;• Projects to Z_odor ∈ ℝ^(16 × 2048)&lt;br&gt;• RMS-norm scaled to Layer L residual stream" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#059669;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="780" y="155" width="340" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_lfm" value="&lt;b&gt;Frozen LiquidAI/LFM3-1.7B (100% Frozen)&lt;/b&gt;&lt;br&gt;24-Layer Tri-Hybrid: 13 Conv + 5 Sliding + 6 Full Attn&lt;br&gt;&lt;br&gt;Forward Pre-Hook on model.model.layers[L]:&lt;br&gt;Overwrites 16 &amp;lt;|odor_pad|&amp;gt; slots mid-network&lt;br&gt;Layer Sweep: L ∈ {0, 2, 6, 10, 12, 13, 14, 15, 16, 18, 22}" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#D1FAE5;strokeColor=#047857;strokeWidth=2;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="780" y="295" width="340" height="125" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_loss" value="&lt;b&gt;End-to-End Causal LM Loss&lt;/b&gt;&lt;br&gt;Gradients flow through frozen layers 23 → L → Projector → Encoder&lt;br&gt;Logged live to W&amp;amp;B (loss, acc, grad norms, epoch smell table)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#059669;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="780" y="440" width="340" height="70" as="geometry" />
+        </mxCell>
+        <mxCell id="p3_dur" value="&lt;b&gt;During-Training Analysis&lt;/b&gt;&lt;br&gt;02_during_training_wandb.py&lt;br&gt;Layer-sweep curve · Epoch text evolution" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="780" y="525" width="340" height="70" as="geometry" />
+        </mxCell>
+
+        <!-- Phase 4 Container -->
+        <mxCell id="p4_bg" value="&lt;b&gt;STEP 4 · EVAL, INTERPRETABILITY &amp;amp; X DEMO&lt;/b&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFF7ED;strokeColor=#EA580C;strokeWidth=2;verticalAlign=top;align=left;spacingLeft=12;spacingTop=8;fontColor=#C2410C;fontSize=12;arcSize=6;" vertex="1" parent="1">
+          <mxGeometry x="1180" y="115" width="380" height="500" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_zs" value="&lt;b&gt;Quantitative Zero-Shot Semantic Transfer&lt;/b&gt;&lt;br&gt;Prompts never seen during training:&lt;br&gt;• Indoors vs. Outdoors (indoor)&lt;br&gt;• Biotic vs. Abiotic (material_state)&lt;br&gt;• Composition &amp;amp; Form (metal/organic/mineral)&lt;br&gt;• Shuffled-Smell sanity check (drops to chance)" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#EA580C;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="1200" y="155" width="340" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_interp" value="&lt;b&gt;Mechanistic Interpretability&lt;/b&gt;&lt;br&gt;• Logit Lens (Layers L → 23): when smells become words&lt;br&gt;• Attention-to-Odor-Slot heatmaps (Full Attn heads)&lt;br&gt;• Latent Scent Interpolation: (1-α)z_A + αz_B&lt;br&gt;• UMAP: Raw vs. Stage 1 vs. Layer-L space" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FFEDD5;strokeColor=#EA580C;fontSize=11;align=left;spacingLeft=10;" vertex="1" parent="1">
+          <mxGeometry x="1200" y="295" width="340" height="115" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_after" value="&lt;b&gt;After-Training Blog Report&lt;/b&gt;&lt;br&gt;03_after_training_report.py → PNG/SVG figures + MD tables" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#FEF3C7;strokeColor=#D97706;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1200" y="430" width="340" height="65" as="geometry" />
+        </mxCell>
+        <mxCell id="p4_web" value="&lt;b&gt;Interactive X Demo Web Viewer (viewer/)&lt;/b&gt;&lt;br&gt;Sniff-oscope · 24-Layer Brain Slice · Smell Mixer&lt;br&gt;Blind Zero-Shot Probe · Scramble Kill-Switch · NYC UMAP" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#0F172A;strokeColor=#38BDF8;strokeWidth=2;fontColor=#F8FAFC;fontSize=11;align=center;" vertex="1" parent="1">
+          <mxGeometry x="1200" y="515" width="340" height="80" as="geometry" />
+        </mxCell>
+
+        <!-- Bottom Infrastructure Bar -->
+        <mxCell id="infra" value="&lt;b&gt;Infrastructure &amp;amp; Reproducibility:&lt;/b&gt;   Modal NVIDIA L4 (24GB bf16, ~$0.80/hr) + Persistent Volume (/vol/scentlm)   |   Weights &amp;amp; Biases Tracking   |   Full Docs under docs/" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#F1F5F9;strokeColor=#94A3B8;fontColor=#1E293B;fontSize=12;align=center;" vertex="1" parent="1">
+          <mxGeometry x="40" y="645" width="1520" height="45" as="geometry" />
+        </mxCell>
+
+        <!-- Connecting Arrows -->
+        <mxCell id="e1" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#0284C7;" edge="1" parent="1" source="p1_ds" target="p1_raw">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#0284C7;" edge="1" parent="1" source="p1_raw" target="p1_norm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e3" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2.5;strokeColor=#475569;" edge="1" parent="1" source="p1_norm" target="p2_enc">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e4" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#7C3AED;" edge="1" parent="1" source="p2_enc" target="p2_obj">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e5" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2.5;strokeColor=#475569;" edge="1" parent="1" source="p2_enc" target="p3_proj">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e6" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#059669;" edge="1" parent="1" source="p3_proj" target="p3_lfm">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e7" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#059669;" edge="1" parent="1" source="p3_lfm" target="p3_loss">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e8" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2.5;strokeColor=#475569;" edge="1" parent="1" source="p3_lfm" target="p4_zs">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e9" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#EA580C;" edge="1" parent="1" source="p4_zs" target="p4_interp">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e10" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#EA580C;" edge="1" parent="1" source="p4_interp" target="p4_after">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e11" style="edgeStyle=orthogonalEdgeStyle;rounded=1;strokeWidth=2;strokeColor=#0284C7;" edge="1" parent="1" source="p4_after" target="p4_web">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

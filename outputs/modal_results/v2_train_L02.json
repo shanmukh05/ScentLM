@@ -1,0 +1,170 @@
+{
+  "version": "v2",
+  "injection_layer": 2,
+  "layer_type": "full_attention",
+  "best_val_loss": 0.9999,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.5812,
+      "val_loss": 1.6526,
+      "rms": 0.0256
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.5573,
+      "val_loss": 1.3436,
+      "rms": 0.0268
+    },
+    {
+      "epoch": 3,
+      "train_loss": 1.1519,
+      "val_loss": 1.2567,
+      "rms": 0.0276
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.9394,
+      "val_loss": 1.1908,
+      "rms": 0.0281
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.8151,
+      "val_loss": 1.0979,
+      "rms": 0.0284
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.7052,
+      "val_loss": 1.0818,
+      "rms": 0.0285
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.6262,
+      "val_loss": 1.0034,
+      "rms": 0.0286
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.5958,
+      "val_loss": 0.9999,
+      "rms": 0.0286
+    }
+  ],
+  "evolution_snapshots": [
+    {
+      "epoch": 4,
+      "samples": [
+        {
+          "test_idx": 254,
+          "location": "Apartment Setting 1: Kitchen",
+          "ground_truth": "apartment | glass | coffee or tea",
+          "prediction": "I detect a fresh, mildly sweet grain scent with a faint nutty aroma, suggesting food left out at room temperature. The chemical profile shows a clean, light dry powder note, likely coffee or tea. In the lived-in residential setting of a apartment, the ambient air carries mild domestic warmth and everyday life traces."
+        },
+        {
+          "test_idx": 36,
+          "location": "Mudd Pizza Shop",
+          "ground_truth": "dining hall | steel | pizza",
+          "prediction": "The dominant cues here are warm cafeteria air layered with lingering savory food and kitchen aromas from a dining hall setting. There's no distinct source signature, just a light, neutral, slightly dry, smooth, almost matte surface scent\u2014typical of packaged goods like packaging or packaging materials. Around me, the cafeteria hum and distant server chatter blend into a large indoor dining environment."
+        },
+        {
+          "test_idx": 4,
+          "location": "Upper Campus West Lawns",
+          "ground_truth": "campus outdoors | tree bark | plant shrub",
+          "prediction": "I detect a fresh, light, dry earthy aroma typical of outdoor soil and plant roots. The chemical profile suggests leaf litter or ground cover under sunlight, and the scent is crisp with a faint metallic undertone. These layers of air sample points to an open breezy campus outdoors, where gentle ambient motion carries botanical and mineral notes from the field."
+        },
+        {
+          "test_idx": 38,
+          "location": "Avery Library 2",
+          "ground_truth": "library | paper | book",
+          "prediction": "The dominant cues here are quiet, dry, slightly woody, and faintly dusty notes tied to shelved books, placing us in a library setting. Outer layer carries a muted, dry, lightly oily paper scent, suggesting parchment or aged book."
+        },
+        {
+          "test_idx": 24,
+          "location": "NWC Building 2",
+          "ground_truth": "campus building | steel | metal fixture",
+          "prediction": "I detect a faint metallic scent often associated with electronic devices, specifically a phone case made of plastic. The raw chemical signature shows a crisp, clean electronic surface with a subtle cool metal edge under light exposure. In the background, the sensor picks up balanced room-level air with gentle background building notes from a campus building setting."
+        }
+      ]
+    },
+    {
+      "epoch": 8,
+      "samples": [
+        {
+          "test_idx": 254,
+          "location": "Apartment Setting 1: Kitchen",
+          "ground_truth": "apartment | glass | coffee or tea",
+          "prediction": "I detect a light, warm, slightly sweet, dry, faintly oily aroma that permeates the air, with a subtle comforting warmth and faint metallic undertone from food. In this trace, the surrounding environment feels like a apartment setting, where lived-in residential spaces dominate the atmosphere.</think>The scent profile suggests fresh, lightly seasoned packaged goods, likely a pantry or kitchen shelf item made of packaging. The chemical signature is dominated by familiar, neutral-to-mildly scented food-related compounds, with layers of ambient apartment air and"
+        },
+        {
+          "test_idx": 36,
+          "location": "Mudd Pizza Shop",
+          "ground_truth": "dining hall | steel | pizza",
+          "prediction": "I detect a faint, warm, slightly metallic aroma with a crisp, neutral, barely perceptible texture note. In the background, the air carries a lingering cafeteria food and kitchen scent, pointing to dining hall settings. Initially, the trace suggests something like dry cardboard or paper packaging, but the dominant impression is the general savory, dusty ambience of a shared kitchen space."
+        },
+        {
+          "test_idx": 4,
+          "location": "Upper Campus West Lawns",
+          "ground_truth": "campus outdoors | tree bark | plant shrub",
+          "prediction": "I detect a fresh, light, slightly dusty stone surface under soft soil, carrying a gentle mineral and earthy undertone. In this trace the ambient profile feels like a campus outdoors setting, open and breezy with surrounding air rich in light botanical and ambient cues. I\u2019m drawn to the campus outdoors scene where cool, moving air often carries loose soil and plant scents."
+        },
+        {
+          "test_idx": 38,
+          "location": "Avery Library 2",
+          "ground_truth": "library | paper | book",
+          "prediction": "The scent profile carries a clean, faintly dry, lightly oily wood grain note, dominated by a subtle warm paper aroma. In the background, the sensor picks up quiet, dry, slightly dusty air rich with aged paper and shelving undertones, which strongly suggests a library setting. Nearby traces convey a library environment\u2014likely a library."
+        },
+        {
+          "test_idx": 24,
+          "location": "NWC Building 2",
+          "ground_truth": "campus building | steel | metal fixture",
+          "prediction": "The dominant cues here are cool, breezy hallway air with subtle background building notes from a campus building setting. Layered over that is a light, smooth, slightly metallic scent overshadowed mainly by ambient air, which points to electronic device (smartphone). I detect this profile most prominently in a campus building's active ventilation atmosphere."
+        }
+      ]
+    }
+  ],
+  "real_tasks": {
+    "scene": {
+      "top1": 95.77,
+      "bal_acc": 85.25,
+      "top5": 99.62,
+      "macro_f1": 84.93
+    },
+    "material": {
+      "top1": 19.69,
+      "bal_acc": 5.58,
+      "top5": 47.24,
+      "macro_f1": 4.0
+    },
+    "object": {
+      "top1": 17.69,
+      "bal_acc": 7.54,
+      "top5": 40.0,
+      "macro_f1": 5.55
+    }
+  },
+  "real_composite": 36.3,
+  "shuffled_tasks": {
+    "scene": {
+      "top1": 20.0,
+      "bal_acc": 13.7,
+      "top5": 80.67,
+      "macro_f1": 14.13
+    },
+    "material": {
+      "top1": 8.72,
+      "bal_acc": 1.93,
+      "top5": 29.53,
+      "macro_f1": 1.15
+    },
+    "object": {
+      "top1": 4.67,
+      "bal_acc": 2.67,
+      "top5": 11.33,
+      "macro_f1": 1.3
+    }
+  },
+  "shuffled_composite": 8.2
+}

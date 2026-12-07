@@ -1,0 +1,206 @@
+{
+  "layer": 2,
+  "split_col": "split_objectlevel",
+  "layer_type": "full_attention",
+  "initial_layer_rms": 0.0256,
+  "best_val_loss": 0.5968,
+  "real_tasks": {
+    "scene": {
+      "top1": 95.0,
+      "bal_acc": 84.66,
+      "top5": 99.23,
+      "macro_f1": 87.91
+    },
+    "material": {
+      "top1": 23.62,
+      "bal_acc": 7.83,
+      "top5": 54.33,
+      "macro_f1": 6.67
+    },
+    "object": {
+      "top1": 17.69,
+      "bal_acc": 14.87,
+      "top5": 45.0,
+      "macro_f1": 11.62
+    }
+  },
+  "real_composite": 39.23,
+  "shuffled_tasks": {
+    "scene": {
+      "top1": 20.0,
+      "bal_acc": 13.88,
+      "top5": 74.0,
+      "macro_f1": 14.48
+    },
+    "material": {
+      "top1": 9.4,
+      "bal_acc": 2.0,
+      "top5": 34.23,
+      "macro_f1": 1.49
+    },
+    "object": {
+      "top1": 2.67,
+      "bal_acc": 1.95,
+      "top5": 14.67,
+      "macro_f1": 1.36
+    }
+  },
+  "shuffled_composite": 7.98,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 2.1575,
+      "val_loss": 0.8668,
+      "proj_grad_norm": 2.5358,
+      "enc_grad_norm": 1.1398,
+      "learned_rms_scale": 0.0269
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.898,
+      "val_loss": 0.7193,
+      "proj_grad_norm": 2.5375,
+      "enc_grad_norm": 2.3561,
+      "learned_rms_scale": 0.0282
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.7104,
+      "val_loss": 0.6572,
+      "proj_grad_norm": 1.825,
+      "enc_grad_norm": 1.3278,
+      "learned_rms_scale": 0.0291
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.5945,
+      "val_loss": 0.6115,
+      "proj_grad_norm": 2.2977,
+      "enc_grad_norm": 6.2786,
+      "learned_rms_scale": 0.0295
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.5007,
+      "val_loss": 0.6018,
+      "proj_grad_norm": 3.0124,
+      "enc_grad_norm": 1.9492,
+      "learned_rms_scale": 0.0296
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.461,
+      "val_loss": 0.5968,
+      "proj_grad_norm": 1.7579,
+      "enc_grad_norm": 1.218,
+      "learned_rms_scale": 0.0296
+    }
+  ],
+  "evolution_snapshots": [
+    {
+      "epoch": 0,
+      "samples": [
+        {
+          "test_idx": 254,
+          "location": "Apartment Setting 1: Kitchen",
+          "ground_truth": "Scene: apartment. Material: glass. Object: coffee or tea.",
+          "prediction": "We###################################"
+        },
+        {
+          "test_idx": 36,
+          "location": "Mudd Pizza Shop",
+          "ground_truth": "Scene: dining hall. Material: steel. Object: pizza.",
+          "prediction": "We###################################"
+        },
+        {
+          "test_idx": 4,
+          "location": "Upper Campus West Lawns",
+          "ground_truth": "Scene: campus outdoors. Material: tree bark. Object: plant shrub.",
+          "prediction": "We###################################"
+        },
+        {
+          "test_idx": 38,
+          "location": "Avery Library 2",
+          "ground_truth": "Scene: library. Material: paper. Object: book.",
+          "prediction": "We###################################"
+        },
+        {
+          "test_idx": 24,
+          "location": "NWC Building 2",
+          "ground_truth": "Scene: campus building. Material: steel. Object: metal fixture.",
+          "prediction": "We###################################"
+        }
+      ]
+    },
+    {
+      "epoch": 3,
+      "samples": [
+        {
+          "test_idx": 254,
+          "location": "Apartment Setting 1: Kitchen",
+          "ground_truth": "Scene: apartment. Material: glass. Object: coffee or tea.",
+          "prediction": "SceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneScene"
+        },
+        {
+          "test_idx": 36,
+          "location": "Mudd Pizza Shop",
+          "ground_truth": "Scene: dining hall. Material: steel. Object: pizza.",
+          "prediction": "SceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneScene"
+        },
+        {
+          "test_idx": 4,
+          "location": "Upper Campus West Lawns",
+          "ground_truth": "Scene: campus outdoors. Material: tree bark. Object: plant shrub.",
+          "prediction": "SceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneScene"
+        },
+        {
+          "test_idx": 38,
+          "location": "Avery Library 2",
+          "ground_truth": "Scene: library. Material: paper. Object: book.",
+          "prediction": "SceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneScene"
+        },
+        {
+          "test_idx": 24,
+          "location": "NWC Building 2",
+          "ground_truth": "Scene: campus building. Material: steel. Object: metal fixture.",
+          "prediction": "SceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneScene"
+        }
+      ]
+    },
+    {
+      "epoch": 6,
+      "samples": [
+        {
+          "test_idx": 254,
+          "location": "Apartment Setting 1: Kitchen",
+          "ground_truth": "Scene: apartment. Material: glass. Object: coffee or tea.",
+          "prediction": "SceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneScene"
+        },
+        {
+          "test_idx": 36,
+          "location": "Mudd Pizza Shop",
+          "ground_truth": "Scene: dining hall. Material: steel. Object: pizza.",
+          "prediction": "SceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneScene"
+        },
+        {
+          "test_idx": 4,
+          "location": "Upper Campus West Lawns",
+          "ground_truth": "Scene: campus outdoors. Material: tree bark. Object: plant shrub.",
+          "prediction": "SceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneScene"
+        },
+        {
+          "test_idx": 38,
+          "location": "Avery Library 2",
+          "ground_truth": "Scene: library. Material: paper. Object: book.",
+          "prediction": "SceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneScene"
+        },
+        {
+          "test_idx": 24,
+          "location": "NWC Building 2",
+          "ground_truth": "Scene: campus building. Material: steel. Object: metal fixture.",
+          "prediction": "SceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneSceneScene"
+        }
+      ]
+    }
+  ]
+}

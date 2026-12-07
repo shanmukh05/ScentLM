@@ -1,0 +1,206 @@
+{
+  "layer": 22,
+  "split_col": "split_objectlevel",
+  "layer_type": "full_attention",
+  "initial_layer_rms": 0.2154,
+  "best_val_loss": 1.9224,
+  "real_tasks": {
+    "scene": {
+      "top1": 95.77,
+      "bal_acc": 85.61,
+      "top5": 100.0,
+      "macro_f1": 84.92
+    },
+    "material": {
+      "top1": 13.39,
+      "bal_acc": 4.55,
+      "top5": 25.2,
+      "macro_f1": 2.16
+    },
+    "object": {
+      "top1": 3.08,
+      "bal_acc": 3.51,
+      "top5": 14.23,
+      "macro_f1": 2.72
+    }
+  },
+  "real_composite": 34.61,
+  "shuffled_tasks": {
+    "scene": {
+      "top1": 21.33,
+      "bal_acc": 14.62,
+      "top5": 68.0,
+      "macro_f1": 15.21
+    },
+    "material": {
+      "top1": 12.08,
+      "bal_acc": 2.4,
+      "top5": 22.15,
+      "macro_f1": 1.1
+    },
+    "object": {
+      "top1": 0.67,
+      "bal_acc": 0.32,
+      "top5": 7.33,
+      "macro_f1": 0.34
+    }
+  },
+  "shuffled_composite": 8.02,
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 3.6049,
+      "val_loss": 2.1032,
+      "proj_grad_norm": 2.8368,
+      "enc_grad_norm": 1.1882,
+      "learned_rms_scale": 0.2261
+    },
+    {
+      "epoch": 2,
+      "train_loss": 2.8324,
+      "val_loss": 2.0026,
+      "proj_grad_norm": 3.0502,
+      "enc_grad_norm": 0.4825,
+      "learned_rms_scale": 0.242
+    },
+    {
+      "epoch": 3,
+      "train_loss": 2.7674,
+      "val_loss": 2.0287,
+      "proj_grad_norm": 1.7722,
+      "enc_grad_norm": 0.4981,
+      "learned_rms_scale": 0.2453
+    },
+    {
+      "epoch": 4,
+      "train_loss": 2.6489,
+      "val_loss": 1.9224,
+      "proj_grad_norm": 2.3819,
+      "enc_grad_norm": 0.6595,
+      "learned_rms_scale": 0.2454
+    },
+    {
+      "epoch": 5,
+      "train_loss": 2.6411,
+      "val_loss": 1.9351,
+      "proj_grad_norm": 3.3293,
+      "enc_grad_norm": 0.9848,
+      "learned_rms_scale": 0.2452
+    },
+    {
+      "epoch": 6,
+      "train_loss": 2.6032,
+      "val_loss": 1.9303,
+      "proj_grad_norm": 2.0493,
+      "enc_grad_norm": 0.5997,
+      "learned_rms_scale": 0.2452
+    }
+  ],
+  "evolution_snapshots": [
+    {
+      "epoch": 0,
+      "samples": [
+        {
+          "test_idx": 254,
+          "location": "Apartment Setting 1: Kitchen",
+          "ground_truth": "Scene: apartment. Material: glass. Object: coffee or tea.",
+          "prediction": "We###################################"
+        },
+        {
+          "test_idx": 36,
+          "location": "Mudd Pizza Shop",
+          "ground_truth": "Scene: dining hall. Material: steel. Object: pizza.",
+          "prediction": "We###################################"
+        },
+        {
+          "test_idx": 4,
+          "location": "Upper Campus West Lawns",
+          "ground_truth": "Scene: campus outdoors. Material: tree bark. Object: plant shrub.",
+          "prediction": "We###################################"
+        },
+        {
+          "test_idx": 38,
+          "location": "Avery Library 2",
+          "ground_truth": "Scene: library. Material: paper. Object: book.",
+          "prediction": "We###################################"
+        },
+        {
+          "test_idx": 24,
+          "location": "NWC Building 2",
+          "ground_truth": "Scene: campus building. Material: steel. Object: metal fixture.",
+          "prediction": "We###################################"
+        }
+      ]
+    },
+    {
+      "epoch": 3,
+      "samples": [
+        {
+          "test_idx": 254,
+          "location": "Apartment Setting 1: Kitchen",
+          "ground_truth": "Scene: apartment. Material: glass. Object: coffee or tea.",
+          "prediction": "The random##################################"
+        },
+        {
+          "test_idx": 36,
+          "location": "Mudd Pizza Shop",
+          "ground_truth": "Scene: dining hall. Material: steel. Object: pizza.",
+          "prediction": "The random##################################"
+        },
+        {
+          "test_idx": 4,
+          "location": "Upper Campus West Lawns",
+          "ground_truth": "Scene: campus outdoors. Material: tree bark. Object: plant shrub.",
+          "prediction": "The random##################################"
+        },
+        {
+          "test_idx": 38,
+          "location": "Avery Library 2",
+          "ground_truth": "Scene: library. Material: paper. Object: book.",
+          "prediction": "The random##################################"
+        },
+        {
+          "test_idx": 24,
+          "location": "NWC Building 2",
+          "ground_truth": "Scene: campus building. Material: steel. Object: metal fixture.",
+          "prediction": "The random##################################"
+        }
+      ]
+    },
+    {
+      "epoch": 6,
+      "samples": [
+        {
+          "test_idx": 254,
+          "location": "Apartment Setting 1: Kitchen",
+          "ground_truth": "Scene: apartment. Material: glass. Object: coffee or tea.",
+          "prediction": "The random##################################"
+        },
+        {
+          "test_idx": 36,
+          "location": "Mudd Pizza Shop",
+          "ground_truth": "Scene: dining hall. Material: steel. Object: pizza.",
+          "prediction": "The random##################################"
+        },
+        {
+          "test_idx": 4,
+          "location": "Upper Campus West Lawns",
+          "ground_truth": "Scene: campus outdoors. Material: tree bark. Object: plant shrub.",
+          "prediction": "The random##################################"
+        },
+        {
+          "test_idx": 38,
+          "location": "Avery Library 2",
+          "ground_truth": "Scene: library. Material: paper. Object: book.",
+          "prediction": "library###################################"
+        },
+        {
+          "test_idx": 24,
+          "location": "NWC Building 2",
+          "ground_truth": "Scene: campus building. Material: steel. Object: metal fixture.",
+          "prediction": "The random##################################"
+        }
+      ]
+    }
+  ]
+}

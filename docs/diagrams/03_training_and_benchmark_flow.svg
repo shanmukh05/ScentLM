@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 480" width="1280" height="480">
+  <defs>
+    <linearGradient id="bg3" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8FAFC"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+    <filter id="sh3" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#0F172A" flood-opacity="0.07"/>
+    </filter>
+    <marker id="arrDark" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+  </defs>
+
+  <rect width="1280" height="480" rx="20" fill="url(#bg3)"/>
+
+  <text x="52" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800" fill="#0F172A">Evaluation &amp; Zero-Shot Verification Protocol</text>
+  <text x="52" y="76" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="13.5" fill="#64748B">How we prove LFM3-1.7B genuinely reads raw chemistry rather than guessing from text priors</text>
+
+  <!-- LEFT: Training Labels Only -->
+  <g filter="url(#sh3)">
+    <rect x="52" y="114" width="320" height="314" rx="18" fill="#FFFFFF" stroke="#059669" stroke-width="2"/>
+  </g>
+  <rect x="74" y="136" width="150" height="24" rx="12" fill="#D1FAE5"/>
+  <text x="149" y="152" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700" fill="#047857">TRAINING ONLY SEES</text>
+  <text x="74" y="190" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="18" font-weight="700" fill="#0F172A">3 Supervised Targets</text>
+
+  <rect x="74" y="212" width="276" height="52" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="92" y="236" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700" fill="#065F46">Scene (8 classes)</text>
+  <text x="92" y="254" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#047857">dining hall, library, outdoors…</text>
+
+  <rect x="74" y="276" width="276" height="52" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="92" y="300" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700" fill="#065F46">Material (51 classes)</text>
+  <text x="92" y="318" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#047857">steel, timber, foliage, bread…</text>
+
+  <rect x="74" y="340" width="276" height="52" rx="12" fill="#ECFDF5" stroke="#A7F3D0"/>
+  <text x="92" y="364" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="700" fill="#065F46">Object (49 classes)</text>
+  <text x="92" y="382" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="11.5" fill="#047857">coffee/tea, pizza, book, shrub…</text>
+
+  <!-- CENTER: Zero-Shot Firewall Divider -->
+  <line x1="432" y1="110" x2="432" y2="434" stroke="#DC2626" stroke-width="3" stroke-dasharray="9 7"/>
+  <rect x="380" y="244" width="104" height="48" rx="10" fill="#FEE2E2" stroke="#DC2626" stroke-width="2"/>
+  <text x="432" y="264" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="800" fill="#991B1B">ZERO-SHOT</text>
+  <text x="432" y="280" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="800" fill="#991B1B">FIREWALL</text>
+
+  <!-- RIGHT: 3 Clean Verification Pillars -->
+  <!-- Pillar 1 -->
+  <g filter="url(#sh3)">
+    <rect x="506" y="114" width="722" height="92" rx="16" fill="#FFFFFF" stroke="#3B82F6" stroke-width="1.8"/>
+  </g>
+  <rect x="528" y="132" width="150" height="24" rx="12" fill="#DBEAFE"/>
+  <text x="603" y="148" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#1D4ED8">1 · PAPER BENCHMARKS</text>
+  <text x="528" y="184" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#0F172A">Compare apples-to-apples against Smellprint MLP, Raw CNN, Raw Transformer &amp; Official COIP</text>
+
+  <!-- Pillar 2 -->
+  <g filter="url(#sh3)">
+    <rect x="506" y="224" width="722" height="96" rx="16" fill="#FFFFFF" stroke="#8B5CF6" stroke-width="1.8"/>
+  </g>
+  <rect x="528" y="242" width="218" height="24" rx="12" fill="#EDE9FE"/>
+  <text x="637" y="258" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#6D28D9">2 · BLIND ZERO-SHOT TRANSFER</text>
+  <text x="528" y="290" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14" font-weight="600" fill="#0F172A">Held-out labels never trained on:  Indoors/Outdoors · Biotic/Abiotic · Composition · Form</text>
+  <text x="528" y="309" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="12" fill="#64748B">Plus Logit Lens emergence (L0 → L23) and Latent Scent Mixing between two NYC smells</text>
+
+  <!-- Pillar 3 -->
+  <g filter="url(#sh3)">
+    <rect x="506" y="338" width="722" height="90" rx="16" fill="#FEF2F2" stroke="#EF4444" stroke-width="1.8"/>
+  </g>
+  <rect x="528" y="356" width="174" height="24" rx="12" fill="#FEE2E2"/>
+  <text x="615" y="372" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#B91C1C">3 · SANITY KILL-SWITCHES</text>
+  <text x="528" y="406" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', Roboto, sans-serif" font-size="14.5" font-weight="600" fill="#7F1D1D">Shuffled-Smell · Text-Only Prior · Serialized Numbers · Env-Only (Temp/RH/PID) · Session Drift</text>
+</svg>

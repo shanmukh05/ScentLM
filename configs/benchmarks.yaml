@@ -1,0 +1,52 @@
+# Official cvlab/new-york-smells benchmark comparison configurations
+splits:
+  - split_objectlevel
+  - split_session
+
+tasks:
+  - scene       # 8 classes
+  - material    # 51 classes
+  - object      # 49 classes
+
+models:
+  smellprint_mlp:
+    hidden_dims: [256, 128]
+    dropout: 0.2
+    lr: 1.0e-3
+    weight_decay: 1.0e-4
+    epochs: 40
+    batch_size: 64
+
+  raw_cnn:
+    channels: [64, 128, 256]
+    kernel_sizes: [3, 5, 7]
+    dropout: 0.25
+    lr: 1.0e-3
+    weight_decay: 1.0e-4
+    epochs: 50
+    batch_size: 64
+
+  raw_transformer:
+    d_model: 128
+    nhead: 4
+    num_layers: 3
+    dim_feedforward: 256
+    dropout: 0.2
+    lr: 8.0e-4
+    weight_decay: 1.0e-4
+    epochs: 50
+    batch_size: 64
+
+  env_only_mlp:
+    hidden_dims: [64, 64]
+    dropout: 0.1
+    lr: 1.0e-3
+    epochs: 40
+    batch_size: 64
+
+  coip_linear_probe:
+    repo_id: "cvlab/new-york-smells-coip"
+    lr: 5.0e-3
+    weight_decay: 1.0e-4
+    epochs: 50
+    batch_size: 128
