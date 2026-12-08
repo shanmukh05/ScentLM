@@ -22,8 +22,29 @@ from huggingface_hub import snapshot_download
 from sklearn.decomposition import PCA
 from torch.utils.data import Dataset
 
-from scentlm.data.preprocessing import ChannelStandardizer
 from scentlm.env import load_project_env
+
+
+@dataclass
+class ChannelStandardizer:
+    """Leak-free per-channel mean/std standardizer fit strictly on training data."""
+
+    mean: np.ndarray
+    std: np.ndarray
+
+    @classmethod
+    def fit(cls, x: np.ndarray, eps: float = 1e-5) -> "ChannelStandardizer":
+        axes = tuple(range(x.ndim - 1))
+        mean = x.mean(axis=axes, keepdims=False).astype(np.float32)
+        std = x.std(axis=axes, keepdims=False).astype(np.float32)
+        std = np.where(std < eps, 1.0, std).astype(np.float32)
+        return cls(mean=mean, std=std)
+
+    def transform(self, x: np.ndarray, clip: float = 10.0) -> np.ndarray:
+        out = (x - self.mean) / self.std
+        if clip is not None:
+            out = np.clip(out, -clip, clip)
+        return out.astype(np.float32)
 
 
 # 5 canonical food categories (10 foods each = 50 foods total)
